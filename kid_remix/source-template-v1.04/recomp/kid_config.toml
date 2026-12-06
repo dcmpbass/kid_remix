@@ -1,0 +1,37 @@
+# v1.00 — Killer is Dead (USA) retail CRT (setjmp/longjmp), C++ EH handlers,
+# shared thunk entry point, and exact switch table override.
+#
+# CRT:
+# - 0x82DDE3B0 = setjmp (leaf assembly, checks _setjmp_hook, saves f14-f31, r14-r31, v14-v31, cr, lr to [r3])
+# - 0x82DDE090 = longjmp (checks [r3+312], restores callee-saved state from [r7])
+#
+# EH:
+# - 62 SEH handler-bearing .pdata records use __imp____C_specific_handler (0x830F43CC, xboxkrnl ordinal 421),
+#   recognized natively by ReXGlue phase_scan.cpp.
+# - 10 C++ EH (0x19930522) .pdata records use handler thunk 0x82DDE8D8.
+# - 1 CRT guard handler record (0x82DEF5CC, data=0) uses handler 0x82DEF5F0 (same pattern as 0day 0x821901BC/0x821901E0).
+setjmp_address = 0x82DDE3B0
+longjmp_address = 0x82DDE090
+
+[analysis]
+exception_handler_funcs = [0x82DDE8D8, 0x82DEF5F0]
+
+[functions]
+# Shared 4-byte MI trampoline (b 0x82DABA48) referenced by 8 vtable slots and tail-branched
+# from sub_82D61498, sub_82DB0850, and sub_82DB0858. Without this entry, sub_82DB0850 absorbs
+# 0x82DB0860 as a local label and leaves sub_82D61498 pending with 1 unresolved jump.
+"0x82DB0860" = { size = 4 }
+
+# sub_82A99500 (bctr at 0x82A99558): mr r31,r4; cmplwi cr6,r4,18; bgt cr6,0x82a999c8.
+# Automatic detector could not link the r4 compare to the r31 index and read 1 trailing
+# zero halfword after the 19-entry u16 table, emitting 20 cases instead of 19.
+[[switch_tables]]
+address = 0x82A99558
+register = 31
+labels = [
+  0x82A9955C, 0x82A9957C, 0x82A995A8, 0x82A995C0,
+  0x82A99624, 0x82A99648, 0x82A99698, 0x82A99738,
+  0x82A997C0, 0x82A99820, 0x82A99880, 0x82A998B4,
+  0x82A998F8, 0x82A99924, 0x82A9994C, 0x82A99974,
+  0x82A999A8, 0x82A99728, 0x82A99738,
+]

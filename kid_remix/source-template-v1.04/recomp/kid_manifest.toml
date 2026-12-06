@@ -1,0 +1,15 @@
+# v1.01 -- Portable staged manifest; paths resolve relative to this file.
+# v1.03 — Killer is Dead (USA) retail XEX, title 565707D6, media 3E830B80, version 0.0.0.6.
+# Audited board starts + CRT (setjmp/longjmp) + C++ EH handlers + shared thunk + exact switch override.
+# game_root pointed at extracted retail disc (../game).
+
+[project]
+name = "kid"
+sdk_version = "0.13.0"
+game_root = "../game"
+hook_sources = ["src"]
+
+[entrypoint]
+file_path = "../game/default.xex"
+out_directory_path = "generated/default"
+includes = ["kid_board_entries.toml", "kid_config.toml"]

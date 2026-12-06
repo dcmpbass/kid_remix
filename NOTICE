@@ -1,0 +1,7 @@
+# kid_remix NOTICE v1.01
+
+See [THIRD-PARTY-NOTICES v1.05](common/THIRD-PARTY-NOTICES-v1.05.md) for the
+ReXGlue/Xenia, FFmpeg, libmspack, SDL and other notices for the Jammy v1.06
+runtime. See [LICENSE](LICENSE) for the project license scope and
+[the SDK source manifest](common/sdk-source-manifest-v1.02.json) for
+corresponding source, SDK modifications and relink material.

@@ -1,0 +1,7 @@
+{
+  "version": "1.00",
+  "note": "Full-image SHA-256 of the owner-supplied retail dumps each port was extracted from (port notes name these images). Computed 2026-12-04. Installer ISO mode may accept exactly these.",
+  "captam_remix": {"title": "Captain America: Super Soldier (USA, Europe)", "bytes": 7838695424, "sha256": "f3de79e4e25e7bc9b1ac1b7522f7576ecdd6316204a630cb451246e9019a8e41"},
+  "im2_remix": {"title": "Iron Man 2 (USA, Europe) (En,Fr,De,Es,It)", "bytes": 7838695424, "sha256": "5f305063480bbf610115700736e3b5c45efee5ea4404e4d449e2ebd8dadcc3c9"},
+  "kid_remix": {"title": "Killer Is Dead (USA)", "bytes": 8738846720, "sha256": "92238a37854349d7be3ccd03e4095bf5974e26c92657b91ef4a84d42525f9914"}
+}

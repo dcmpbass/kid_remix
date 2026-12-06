@@ -1,0 +1,25 @@
+{
+  "version": "v1.01",
+  "component": "libmspack",
+  "license": "LGPL-2.1-only for linked lzxd.c",
+  "version_description": "1.11",
+  "sdk_pin": "f160828dc5e17be9bcb54c059794009bcaeb0514",
+  "sdk_path": "thirdparty/libmspack",
+  "source_repository": "https://github.com/kyz/libmspack.git",
+  "revision": "305907723a4e7ab2018e58040059ffb5e77db837",
+  "tree": "27c425c514e0e39996ef6302436d021976d5cb05",
+  "archive": {
+    "filename": "libmspack-305907723a4e7ab2018e58040059ffb5e77db837.tar.gz",
+    "sha256": "2a61eb1578e5ca6cc8847ed1f32981f86dad4bdf3004a1afc6970786d810e7c1",
+    "bytes": 405961,
+    "tracked_files": 319,
+    "generated_from": "git archive of exact pinned commit, compressed with gzip -n -9"
+  },
+  "compiled_source": "libmspack/mspack/lzxd.c",
+  "original_notice": "libmspack/COPYING.LIB",
+  "local_source_patches": [],
+  "sdk_linkage": "mspack static archive into librexfilesystem.so",
+  "relink_script": "relink_libmspack_v1_00.sh",
+  "sdk_source_manifest": "../sdk-source-manifest-v1.00.json",
+  "combined_work_material": "The pinned SDK and its build inputs and applied patches, including librexfilesystem source and link inputs. See sdk-source-manifest-v1.00.json."
+}

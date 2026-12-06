@@ -1,0 +1,143 @@
+{
+  "version": "v1.02",
+  "sdk": "sdk-release-jammy-v1.06",
+  "sdk_repository": "https://github.com/rexglue/rexglue-sdk.git",
+  "sdk_revision": "f160828dc5e17be9bcb54c059794009bcaeb0514",
+  "submodules": {
+    "thirdparty/FFmpeg": "0604b464c7cb4ebc94940cf1f324a3b26b87717c",
+    "thirdparty/Vulkan-Headers": "9fbc2a782ee3f8a4db64e7d991e23da75e893f44",
+    "thirdparty/VulkanMemoryAllocator": "0f1a757da579831283413295cc7f3b47eb521c77",
+    "thirdparty/catch2": "88abf9bf325c798c33f54f6b9220ef885b267f4f",
+    "thirdparty/cli11": "bfffd37e1f804ca4fae1caae106935791696b6a9",
+    "thirdparty/excrypt": "088094585aee1694cdeef9a9330d29d14aef9203",
+    "thirdparty/glslang": "f4f1d8a352ca1908943aea2ad8c54b39b4879080",
+    "thirdparty/imgui": "6d910d5487d11ca567b61c7824b0c78c569d62f0",
+    "thirdparty/inja": "7d1b4600b68595085a949743331c2e5673f511ea",
+    "thirdparty/libmspack": "305907723a4e7ab2018e58040059ffb5e77db837",
+    "thirdparty/sdl3": "147a8ee32dbf9ac02f3794964490687b6bbda1bc",
+    "thirdparty/simde": "71fd833d9666141edcd1d3c109a80e228303d8d7",
+    "thirdparty/simde/test/munit": "da8f73412998e4f1adf1100dc187533a51af77fd",
+    "thirdparty/spdlog": "79524ddd08a4ec981b7fea76afd08ee05f83755d",
+    "thirdparty/tlsf": "deff9ab509341f264addbd3c8ada533678591905",
+    "thirdparty/tomlplusplus": "30172438cee64926dc41fdd9c11fb3ba5b2ba9de",
+    "thirdparty/tracy": "05cceee0df3b8d7c6fa87e9638af311dbabc63cb",
+    "thirdparty/xxHash": "e626a72bc2321cd320e953a0ccf1584cad60f363"
+  },
+  "target": {
+    "configuration": "Release",
+    "platform": "Linux x86-64-v2",
+    "glibc_floor": "2.35",
+    "cxx_runtime": "LLVM 21.1.8",
+    "ffmpeg_shared": true
+  },
+  "abi_record": {
+    "path": "sdk-release-jammy-v1.06/lib/REMIX-SDK-ABI-v1.00.txt",
+    "sha256": "16ee1b13e9a61332a107277b383617eea4b6fb39dd5b0b999b93191b673b3d76"
+  },
+  "applied_patches": [
+    {
+      "path": "common/sdk-patches-v1.02/01-manifest-stamp-comment.patch",
+      "sha256": "623f81a50d7a5ff68f4ba1b94b026dbfad5a3d1bf0018c76aa0e0286bfd3b3fa"
+    },
+    {
+      "path": "common/sdk-patches-v1.02/02-common-content-deduplication.patch",
+      "sha256": "d192d1f3dfe86bba45de6f00f4a407c9fd3dc9f2e28e650dc57425b1b16598c5"
+    },
+    {
+      "path": "common/sdk-patches-v1.02/03-xam-thread-stop.patch",
+      "sha256": "dd43de345687fc91bdec87dcfed0c44a519b06b4dc779dc42116e9ab1ea005bd"
+    },
+    {
+      "path": "common/sdk-patches-v1.02/04-posix-mutant-registry-lifetime.patch",
+      "sha256": "b3558f83e9a13418f8611a0a9517bd133f1ac1c4481e78e30a7d419c5d38a687"
+    },
+    {
+      "path": "common/sdk-patches-v1.02/05-vulkan-stencil-transfer.patch",
+      "sha256": "720ea19c73e6ad6b25229a21296d3e9e208741990b7d99dfac670834b1219da8"
+    },
+    {
+      "path": "common/sdk-patches-v1.02/06-physical-file-read.patch",
+      "sha256": "9d6c01e6954d1034879146a110a692b51a493edd099b58769142481c81824ba5"
+    },
+    {
+      "path": "common/sdk-patches-v1.02/07-thread-name-lock.patch",
+      "sha256": "43a8559414be456d58121525ac98977f398b5c2abfe4fdb75ceda89900f1c22a",
+      "modification": "Serializes startup and guest renaming of SDK kernel threads and returns locked name snapshots to readers."
+    },
+    {
+      "path": "common/sdk-patches-v1.02/08-threadstop-visibility.patch",
+      "sha256": "f3eab0f945e37510554162a2d3b6d0c909f5257ece9746596b5d91dfb5d899c1",
+      "modification": "Exports ThreadStop type information across SDK shared libraries so the kernel catches exceptions thrown in other modules."
+    },
+    {
+      "path": "common/sdk-provenance-v1.00/pe32-reader-v1.00.patch",
+      "sha256": "585c7d7855d00e2f64ee0339425f993a9e7a87fe6f4af72fe5e7bbccb7ec3eb4"
+    },
+    {
+      "path": "common/ffmpeg-lgpl-v1.00/sdk-shared-ffmpeg-v1.01.patch",
+      "sha256": "9f585fe441e26617282b61a19c3a6444521e3fa63034459f8c28eab5bd32d514"
+    }
+  ],
+  "abi_inputs": {
+    "cmake/toolchain-jammy-x86-64-v2_v1_04.cmake": "db6bbea54461fe3340bf4582bd94c15696cd3027149965e405de3eca701052ec",
+    "sysroot-jammy/fetch_list_v1_00.tsv": "4b0580d67b70de96ee43dd80a949591f55e8c55eccc4f0c90166b8cb6d60ca22",
+    "sdk-release-jammy-v1.06/include/rex/version.h": "283165ff055e73c530c20ed634995c9d8b9ffd4f435565d21a5bad6fc8133f33"
+  },
+  "build_and_relink_material": {
+    "common/bootstrap_sdk_v1_09.sh": "1cf34330c4789e431e17ca00525784c09bdac8363a39181cad74f312e7fd2199",
+    "common/build_llvm_runtimes_v1_00.sh": "a20e966cf4f5fcac18542f3cf3ec55a92dce7a186b57189556d4037c95cc97f9",
+    "sysroot-jammy/fetch_debs_v1_01.sh": "15e9ae17fc69eabfbbf3e58f51cdd048fc11520ca66c10bbaa3e90a50db09ea0",
+    "sysroot-jammy/assemble_sysroot_v1_00.sh": "5c3878c9727ab51c1f12011a13a67bffc64469db24676510e3bd54f9495e5fe6",
+    "tools/jammy_wayland_scanner_v1_00.sh": "a293cc69d1e34ee8b68782fe870001e2e6f659c70368f0b0f8c16a2c00a715d4",
+    "common/ffmpeg-lgpl-v1.00/build_ffmpeg_v1_00.sh": "d5c5283ffb0fccb52f1ca46d77bf486e7ba67eb0a52834a03a2060c3948c0d09",
+    "common/libmspack-lgpl-v1.00/relink_libmspack_v1_00.sh": "e166e15cbf018104a83841b1c36f86f5dc5e6eb4391a36064c2010479c492d83",
+    "common/libmspack-lgpl-v1.00/COPYING.LIB-v1.00.txt": "a190dc9c8043755d90f8b0a75fa66b9e42d4af4c980bf5ddc633f0124db3cee7",
+    "common/ffmpeg-lgpl-v1.00/source-manifest-v1.02.json": "7634ef018112424773cf407b6cb6088f6c0dd5f9eded701cc1752d5164ebcdf6",
+    "common/libmspack-lgpl-v1.00/source-manifest-v1.01.json": "94fae1951dace12c4c1272d7029873aa4312c2aef7e8e7cdfd39bdf472b76ddf",
+    "common/ffmpeg-lgpl-v1.00/sdk-overlay-v1.01/bsf_list.c": "b80789c4ea547e3d10312127571e2fd19b0a0a992c76ab6d114253b60385073e",
+    "common/ffmpeg-lgpl-v1.00/sdk-overlay-v1.01/codec_list.c": "39e40c6245e9451dd129d8c7a278ed984e822548e780defbee2fdee1f3ada583",
+    "common/ffmpeg-lgpl-v1.00/sdk-overlay-v1.01/parser_list.c": "7d6bfcedfd21e786e7c07087073874d75df111d173a7e50feb65661d6badacab"
+  },
+  "source_archives": {
+    "sources/ffmpeg-0604b464.provider.tar.gz": {
+      "sha256": "cb05b8b2a0ea051150bd70bc98091cd1e27f92f5000b48bbfe3828b0e89d4991",
+      "bytes": 13842847
+    },
+    "common/libmspack-lgpl-v1.00/libmspack-305907723a4e7ab2018e58040059ffb5e77db837.tar.gz": {
+      "sha256": "2a61eb1578e5ca6cc8847ed1f32981f86dad4bdf3004a1afc6970786d810e7c1",
+      "bytes": 405961
+    },
+    "sources/llvm-project-21.1.8.src.tar.xz": {
+      "sha256": "4633a23617fa31a3ea51242586ea7fb1da7140e426bd62fc164261fe036aa142",
+      "bytes": 158958576
+    }
+  },
+  "llvm_runtime_license": {
+    "path": "sdk-release-jammy-v1.06/lib/LLVM-RUNTIMES-LICENSE.txt",
+    "sha256": "fe5cb7d8100fc40b5a8d9200af4f9d188ac239ca9157e8e0444bb4f781399282"
+  },
+  "optional_developer_patches": [
+    {
+      "path": "common/sdk-patches-v1.02/09-wavtee.patch",
+      "sha256": "6f04d515896a7ec6493bfc5f1f9752d23378e4e6f24fac6236045d9833f58c7b",
+      "modification": "Adds the WAV capture diagnostic to developer builds.",
+      "bootstrap_flags": [
+        "--wavtee"
+      ]
+    },
+    {
+      "path": "common/sdk-patches-v1.02/10-wavstats.patch",
+      "sha256": "445632ed5aa43bc56ce54565c8257a45546a036711f6798e5fb3e88df4328a40",
+      "modification": "Adds WAV capture statistics to developer builds.",
+      "bootstrap_flags": [
+        "--wavtee",
+        "--wavstats"
+      ]
+    }
+  ],
+  "pre_redaction_sha256": {
+    "cmake/toolchain-jammy-x86-64-v2_v1_04.cmake": "6fc4f8240c204837d6b565a9da45716a1272eaffb45f980a7f1301d56360f034",
+    "common/bootstrap_sdk_v1_09.sh": "87b916f93270dfd3259772509d2ac26a913cdf25ad575b693a7a9d78fba8101f",
+    "sysroot-jammy/fetch_debs_v1_01.sh": "749729e93fd28e3a550cd90a254a6be574d67b7a495d3451ffc742dffa52ccd8"
+  }
+}

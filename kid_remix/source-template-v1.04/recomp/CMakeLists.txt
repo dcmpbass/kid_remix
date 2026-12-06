@@ -1,0 +1,25 @@
+# v1.02 — Build the locally regenerated title with the installed ReXGlue SDK.
+cmake_minimum_required(VERSION 3.25)
+project(kid LANGUAGES CXX)
+
+set(CMAKE_CXX_STANDARD 23)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+find_package(rexglue 0.13.0 REQUIRED CONFIG)
+
+rexglue_project(kid OUTPUT_DIR generated/default)
+add_executable(kid src/main.cpp src/shutdown_guard.cpp)
+rexglue_setup_target(kid)
+
+option(KID_SWAPIN "Enable the reviewed integer overrides" OFF)
+option(KID_SWAPIN_FLOAT "Enable the reviewed floating-point overrides" OFF)
+set(KID_SWAPIN_FILE "" CACHE FILEPATH "Reviewed integer override source")
+set(KID_SWAPIN_FLOAT_FILE "" CACHE FILEPATH "Reviewed floating-point override source")
+if(KID_SWAPIN_FLOAT AND NOT KID_SWAPIN)
+    message(FATAL_ERROR "KID_SWAPIN_FLOAT requires KID_SWAPIN")
+endif()
+if(KID_SWAPIN)
+    target_sources(kid_recompiled PRIVATE "${KID_SWAPIN_FILE}")
+endif()
+if(KID_SWAPIN_FLOAT)
+    target_sources(kid_recompiled PRIVATE "${KID_SWAPIN_FLOAT_FILE}")
+endif()
