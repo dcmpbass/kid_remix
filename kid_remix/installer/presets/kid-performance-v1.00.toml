@@ -1,0 +1,7 @@
+# v1.00 — Killer Is Dead, performance.
+# Load as a complete SDK config or merge these keys into an existing [gpu] table.
+[gpu]
+resolution_scale_x = 1
+resolution_scale_y = 1
+anisotropic_override = 3
+vsync = true

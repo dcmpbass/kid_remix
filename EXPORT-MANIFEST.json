@@ -1,10 +1,16 @@
 {
   "files": [
     {
-      "bytes": 1791,
+      "bytes": 259,
+      "mode": "0644",
+      "path": "CHANGELOG.md",
+      "sha256": "2cd7901e312dd02adf7096e4c9b48832aa03ce63c7a945e5b7c516671235b19d"
+    },
+    {
+      "bytes": 1768,
       "mode": "0644",
       "path": "LICENSE",
-      "sha256": "cb29515f05923fa14ead98dde88df1570fe0d91372829bd01f0c4d19361ef51c"
+      "sha256": "9ec51d38a4f27989152e38a71750cb2d1f48fc8188bceac906ac867c81224d4a"
     },
     {
       "bytes": 375,
@@ -13,10 +19,10 @@
       "sha256": "64b198ba6a691118ff8315d63106b9b1020c5806306c9faec86bbf1a55ba9926"
     },
     {
-      "bytes": 1563,
+      "bytes": 2435,
       "mode": "0644",
       "path": "README.md",
-      "sha256": "5c511167c3a37f6608cb46c826b3b98a0b09eeadbfe481e79a97ad4229c9ee9b"
+      "sha256": "88afd9dccaa0cc202a4a465c4a6c2b08875618914c38b1ca655e4ed4bb088bc9"
     },
     {
       "bytes": 4102,
@@ -67,10 +73,16 @@
       "sha256": "7634ef018112424773cf407b6cb6088f6c0dd5f9eded701cc1752d5164ebcdf6"
     },
     {
-      "bytes": 7990,
+      "bytes": 7663,
       "mode": "0755",
-      "path": "common/install_owned_disc_v1_09.sh",
-      "sha256": "6e63ce4e31fee1754a81f80c47969764e7254a7e5ef718992631d2cadd0f978c"
+      "path": "common/install_owned_disc_v1_10.sh",
+      "sha256": "0ec584671d86953cad468432917506e91134c510de5533bb3092d2fe07c1b996"
+    },
+    {
+      "bytes": 1239,
+      "mode": "0755",
+      "path": "common/launch_v1_01.sh",
+      "sha256": "2662f7a71b46d51a78b93e5e460f99298030601ff7835b5cdda9665a03f633aa"
     },
     {
       "bytes": 26430,
@@ -97,16 +109,88 @@
       "sha256": "4a3dd82f5a54a242a068c57c18d207629569b17e32540ef3736b0a30c2a49444"
     },
     {
-      "bytes": 500,
-      "mode": "0755",
-      "path": "kid_remix/installer/install_v1_11.sh",
-      "sha256": "47e1ab825e6dc4647c77b445f774b3ce5e0e84d8bf4545a29c0cace6c36b1942"
+      "bytes": 168,
+      "mode": "0644",
+      "path": "decomp/LICENSE",
+      "sha256": "84ffa02896c22b53cde588ddf41e147fd3992f4d3c21f8c95884160164231cd4"
     },
     {
-      "bytes": 537,
+      "bytes": 762,
       "mode": "0644",
-      "path": "kid_remix/installer/override-sha256-v1.03.txt",
-      "sha256": "5f368bb05c6fc0341711357182d0a1d0a9298ba4636176694650b7bc89a64558"
+      "path": "decomp/PROVENANCE-v1.03.txt",
+      "sha256": "eb3a4a0e25fbad011c60b69c807000a815d7eea4134c041186306f222529ff6b"
+    },
+    {
+      "bytes": 49025,
+      "mode": "0644",
+      "path": "decomp/kid-float-names-v1.00.json",
+      "sha256": "05c246f49ed51f4275831197fd0daf946d20efa0c9c64e8ffb8cc540214380a0"
+    },
+    {
+      "bytes": 593288,
+      "mode": "0644",
+      "path": "decomp/kid-integer-names-v1.00.json",
+      "sha256": "3c75d2885e1e9be5edcc1890671016b0e25cdf2c930e6c402cf78145bc8891ab"
+    },
+    {
+      "bytes": 969126,
+      "mode": "0644",
+      "path": "decomp/kid_overrides_float_v1_04.cpp",
+      "sha256": "2b9ca84ab5d0632823d5786574bbb32752b8179f147982e476454ec76ff5492c"
+    },
+    {
+      "bytes": 1363580,
+      "mode": "0644",
+      "path": "decomp/kid_overrides_float_v1_04.json",
+      "sha256": "89822cad9dfcb91579b63f038c699323aa5134ebb2088b37fdbb6a7b78aec10d"
+    },
+    {
+      "bytes": 13627267,
+      "mode": "0644",
+      "path": "decomp/kid_overrides_v1_06.cpp",
+      "sha256": "d565069e1e2f0142c5a9fc6c2eda4f9b6a9fd09183a5bd266725449ba2a4bd5d"
+    },
+    {
+      "bytes": 13081004,
+      "mode": "0644",
+      "path": "decomp/kid_overrides_v1_06.json",
+      "sha256": "e717c747a691e43cb8c42770c21142644555b175dbeea44cfd2ead7f5c3acad9"
+    },
+    {
+      "bytes": 2025,
+      "mode": "0644",
+      "path": "decomp/manifest-v1.03.json",
+      "sha256": "59819223f27e82dd6e1a45efd1f0154cb8c6ab0394342c0da958c58b6204dd9b"
+    },
+    {
+      "bytes": 809,
+      "mode": "0644",
+      "path": "decomp/override-sha256-v1.03.txt",
+      "sha256": "ab201f0aeee5278a1302ca681e4452f492855d09370bc0aecf11baf5898402d5"
+    },
+    {
+      "bytes": 480,
+      "mode": "0755",
+      "path": "kid_remix/installer/install_v1_12.sh",
+      "sha256": "1b812d845e3a8e5abef751f6cde77e94603a17b19737ac762ad46ed0d0e20ff4"
+    },
+    {
+      "bytes": 809,
+      "mode": "0644",
+      "path": "kid_remix/installer/override-sha256-v1.04.txt",
+      "sha256": "ab201f0aeee5278a1302ca681e4452f492855d09370bc0aecf11baf5898402d5"
+    },
+    {
+      "bytes": 213,
+      "mode": "0644",
+      "path": "kid_remix/installer/presets/kid-performance-v1.00.toml",
+      "sha256": "9d919664609b82182291601925161837b07bd5f703d12cc0fe98d47fdc1592f7"
+    },
+    {
+      "bytes": 209,
+      "mode": "0644",
+      "path": "kid_remix/installer/presets/kid-quality-v1.00.toml",
+      "sha256": "90900e719150c8f4dfb5aad85cb38a99800e16fd6cd75ecb40644057964f0bca"
     },
     {
       "bytes": 242,
@@ -155,48 +239,6 @@
       "mode": "0644",
       "path": "kid_remix/source-template-v1.04/recomp/src/shutdown_guard.h",
       "sha256": "4651fa07e8bef13ec7446a4ec2fb9a2ab44cfe40445bd60c16bb4449c07d10d2"
-    },
-    {
-      "bytes": 1826,
-      "mode": "0644",
-      "path": "override-publish-v1.02/kid/PROVENANCE",
-      "sha256": "44a4f8afadf21edf6385b178d279f5796aedf87e3ccb1ce88f6bd5081eb987ca"
-    },
-    {
-      "bytes": 936155,
-      "mode": "0644",
-      "path": "override-publish-v1.02/kid/kid_overrides_float_v1_02.cpp",
-      "sha256": "91bb12b0a9471b78062e78178fd756871ad63be8ac3e141e62bbec6996167dc8"
-    },
-    {
-      "bytes": 1382925,
-      "mode": "0644",
-      "path": "override-publish-v1.02/kid/kid_overrides_float_v1_02.json",
-      "sha256": "9374df9d46734c790332455a4d4bab4dd1154d4a59fd0c9fb17fdbfab2e81c85"
-    },
-    {
-      "bytes": 12809765,
-      "mode": "0644",
-      "path": "override-publish-v1.02/kid/kid_overrides_v1_05.cpp",
-      "sha256": "75b779601e22412ff360d6bc581f2ab48660e277a83df7aefa2008f071d05ace"
-    },
-    {
-      "bytes": 12781820,
-      "mode": "0644",
-      "path": "override-publish-v1.02/kid/kid_overrides_v1_05.json",
-      "sha256": "7f1a3c25dc4f82564d5a7869cc58560a5084a4cfb5bd2c5bf41db9cce4b1eeda"
-    },
-    {
-      "bytes": 2324,
-      "mode": "0644",
-      "path": "override-publish-v1.02/kid/manifest-v1.02.json",
-      "sha256": "e1e6d42bae507d3b2d4c1f55c05858f2d293748e7b73040d91286addd5c070d1"
-    },
-    {
-      "bytes": 537,
-      "mode": "0644",
-      "path": "override-publish-v1.02/kid/override-sha256-v1.02.txt",
-      "sha256": "5f368bb05c6fc0341711357182d0a1d0a9298ba4636176694650b7bc89a64558"
     }
   ],
   "rewrites": [],
@@ -205,10 +247,10 @@
     "exact_line_allows": [],
     "exception_lines": 0,
     "status": "clean",
-    "text_files": 33
+    "text_files": 40
   },
-  "source_commit_time": 1796428802,
-  "source_head": "96067d7eeaaca85a59a16cbc53513043a5c25e8a",
-  "toml_sha256": "ddd62f388f2487002167aa760da3920ae5410058632e0761a2996d4293f4f23a",
-  "tool_version": "v1.04"
+  "source_commit_time": 1796428803,
+  "source_head": "c769a1804db9515d2b956ba7b97348a3e5c77e73",
+  "toml_sha256": "b6be30d8f5cd2c591b661641061288539f7e265378f6d9f2a98c6e16d98103f4",
+  "tool_version": "v1.05"
 }

@@ -1,4 +1,4 @@
-# Remix distribution licenses v1.00
+# Remix distribution licenses v1.01
 
 The MIT license below applies to the authored installer and runtime glue.
 SDK-derived template material and the ReXGlue/Xenia runtime retain their
@@ -6,9 +6,8 @@ upstream BSD-3-Clause terms. Bundled dependencies retain their individual
 terms in `common/THIRD-PARTY-NOTICES-v1.03.md`, including LGPL for the FFmpeg
 and libmspack libraries and the LLVM runtime license.
 
-The overrides and their inventories are provided for interoperability and
-preservation only. No license is granted beyond that, and the MIT grant does
-not apply to `override-publish-v1.02/`.
+The decompilation and its sidecars are provided for interoperability and preservation only.
+No license is granted beyond that. The MIT grant does not apply to decomp/.
 
 Use an owned base disc. The project contains no game data. It is an
 independent project with no affiliation with the original rights holders.

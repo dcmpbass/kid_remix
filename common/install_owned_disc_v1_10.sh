@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# v1.09 — Local regeneration from a title-specific, hash-pinned retail input.
+# v1.10 — Local regeneration from a title-specific, hash-pinned retail input.
 set -euo pipefail
 die() { printf '%s\n' "$*" >&2; exit 1; }
 resolve_tool() {
@@ -17,7 +17,7 @@ integer=$4
 floating=$5
 shift 5
 case $title in
-    kid) override_checksums=$installer/override-sha256-v1.03.txt ;;
+    kid) override_checksums=$installer/override-sha256-v1.04.txt ;;
     capam) override_checksums=$installer/override-sha256-v1.01.txt ;;
     im2) override_checksums=$installer/override-sha256-v1.01.txt ;;
     *) die "Unknown title: $title" ;;
@@ -28,9 +28,9 @@ descriptor=$installer/supported-disc-v1.00.json
 usage() {
     local entrypoint
     case $title in
-        capam) entrypoint=install_v1_09.sh ;;
-        im2) entrypoint=install_v1_10.sh ;;
-        kid) entrypoint=install_v1_11.sh ;;
+        capam) entrypoint=install_v1_10.sh ;;
+        im2) entrypoint=install_v1_11.sh ;;
+        kid) entrypoint=install_v1_12.sh ;;
     esac
     printf 'Usage: %s (--disc-dir DIR | --iso FILE) [--verify-only | --output NEW_DIR] [--sdk %s] [--overrides-dir DIR]\n' "$entrypoint" SDK_PREFIX
     printf 'Title: %s. With --verify-only, writes no files.\n' "$public"
@@ -164,19 +164,12 @@ while IFS= read -r library; do
         cp -L -- "$runtime/$library" "$output/$library"
     fi
 done < "$root/common/runtime-files-v1.00.txt"
-cat > "$output/launch.sh" <<'LAUNCH'
-#!/usr/bin/env bash
-# v1.00 — Launch from the private local installation.
-set -euo pipefail
-here=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)
-[[ ! -e $here/.install-incomplete ]] || { echo 'Installation incomplete.' >&2; exit 1; }
-IFS= read -r executable < "$here/.title"
-mkdir -p -- "$here/state/logs" "$here/cache"
-cd -- "$here"
-exec "$here/$executable" "$@" --game_data_root="$here/game" \
-    --user_data_root="$here/state" --cache_root="$here/cache" --app.log_root="$here/state/logs"
-LAUNCH
+install -m 700 -- "$root/common/launch_v1_01.sh" "$output/launch.sh"
+mkdir -- "$output/presets"
+for preset in performance quality; do
+    file=$title-$preset-v1.00.toml
+    install -m 600 -- "$installer/presets/$file" "$output/presets/$file"
+done
 printf '%s\n' "$title" > "$output/.title"
-chmod +x "$output/launch.sh"
 unlink "$output/.install-incomplete"
 printf 'Run %s/launch.sh\n' "$output"

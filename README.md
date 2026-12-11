@@ -22,15 +22,37 @@ Use the same sysroot and LLVM runtimes. The installer defaults to the
 Set `CXX` to a Clang 21 executable name or path to override `clang++-21`.
 
 ```bash
-bash kid_remix/installer/install_v1_11.sh --iso ./owned.iso --verify-only
-bash kid_remix/installer/install_v1_11.sh --iso ./owned.iso \
-  --sdk ./sdk-release-jammy-v1.06 --overrides-dir ./override-publish-v1.02/kid \
+bash kid_remix/installer/install_v1_12.sh --iso ./owned.iso --verify-only
+bash kid_remix/installer/install_v1_12.sh --iso ./owned.iso \
+  --sdk ./sdk-release-jammy-v1.06 --overrides-dir ./decomp \
   --output ./local-install
 ./local-install/launch.sh
 ```
+
+## Settings
+
+Place the preset selector first when launching.
+
+```bash
+./local-install/launch.sh --preset original
+./local-install/launch.sh --preset performance
+./local-install/launch.sh --preset quality
+```
+
+`original` is the default and uses the runtime settings you already use.
+`performance` selects 1x rendering and 4x anisotropic filtering.
+`quality` selects 2x rendering and 16x anisotropic filtering. Both opt-in
+presets enable VSync. The runtime’s 2x Vulkan scaling is experimental.
+The presets leave the guest frame cap and aspect ratio in place. Support
+for 60 fps and widescreen is still pending.
+
+The opt-in presets load a versioned TOML from `local-install/presets/`.
+If you use a custom TOML, merge the preset’s `[gpu]` keys into it and
+launch with the `original` preset and your existing `--config_file` flag.
 
 ## Legal and credits
 
 The game is generated and compiled locally from the owned disc. See
 [LICENSE](LICENSE) and [NOTICE](NOTICE) for permissions and credits.
+See [decomp/LICENSE](decomp/LICENSE) for the override terms.
 This independent project is unaffiliated with the original rights holders.

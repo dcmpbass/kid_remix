@@ -1,0 +1,69 @@
+{
+  "version": "v1.03",
+  "title": "kid_remix",
+  "layout": "decomp/",
+  "counts": {
+    "integer": 17973,
+    "float": 1480
+  },
+  "total_functions": 19453,
+  "address_overlap": 0,
+  "generated_bodies_compared": 19453,
+  "generated_equivalents": 0,
+  "excluded_after_validation": [
+    "824C0F38"
+  ],
+  "validation": "600 s gameplay, exit 0, 18191 presents and 40 frame dumps.",
+  "files": [
+    {
+      "file": "LICENSE",
+      "bytes": 168,
+      "sha256": "84ffa02896c22b53cde588ddf41e147fd3992f4d3c21f8c95884160164231cd4"
+    },
+    {
+      "file": "PROVENANCE-v1.03.txt",
+      "bytes": 762,
+      "sha256": "eb3a4a0e25fbad011c60b69c807000a815d7eea4134c041186306f222529ff6b"
+    },
+    {
+      "file": "kid-float-names-v1.00.json",
+      "bytes": 49025,
+      "sha256": "05c246f49ed51f4275831197fd0daf946d20efa0c9c64e8ffb8cc540214380a0"
+    },
+    {
+      "file": "kid-integer-names-v1.00.json",
+      "bytes": 593288,
+      "sha256": "3c75d2885e1e9be5edcc1890671016b0e25cdf2c930e6c402cf78145bc8891ab"
+    },
+    {
+      "file": "kid_overrides_float_v1_04.cpp",
+      "bytes": 969126,
+      "sha256": "2b9ca84ab5d0632823d5786574bbb32752b8179f147982e476454ec76ff5492c"
+    },
+    {
+      "file": "kid_overrides_float_v1_04.json",
+      "bytes": 1363580,
+      "sha256": "89822cad9dfcb91579b63f038c699323aa5134ebb2088b37fdbb6a7b78aec10d"
+    },
+    {
+      "file": "kid_overrides_v1_06.cpp",
+      "bytes": 13627267,
+      "sha256": "d565069e1e2f0142c5a9fc6c2eda4f9b6a9fd09183a5bd266725449ba2a4bd5d"
+    },
+    {
+      "file": "kid_overrides_v1_06.json",
+      "bytes": 13081004,
+      "sha256": "e717c747a691e43cb8c42770c21142644555b175dbeea44cfd2ead7f5c3acad9"
+    }
+  ],
+  "cpp_equivalence": [
+    {
+      "source": "kid_overrides_v1_06.cpp",
+      "comment_stripped_sha256": "0bbd32fc6542c0b5647a9b71fbc1da13cf26b89d6410c74b8107f6c316bdc810"
+    },
+    {
+      "source": "kid_overrides_float_v1_04.cpp",
+      "comment_stripped_sha256": "04a05e7ba67b51b2db30d21d11db6b56cb3288f432fb11af99b5631efe570308"
+    }
+  ]
+}
