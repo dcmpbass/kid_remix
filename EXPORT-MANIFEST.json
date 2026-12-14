@@ -1,10 +1,16 @@
 {
   "files": [
     {
-      "bytes": 259,
+      "bytes": 546,
+      "mode": "0644",
+      "path": ".recomp.json",
+      "sha256": "8b2ff770c0c23faa9338db53070f267258f46f6ffa62d2280f38b32d910355fe"
+    },
+    {
+      "bytes": 329,
       "mode": "0644",
       "path": "CHANGELOG.md",
-      "sha256": "2cd7901e312dd02adf7096e4c9b48832aa03ce63c7a945e5b7c516671235b19d"
+      "sha256": "580187f0b161e05bbfcdd380a5192a1fa1287b6fc841dd6cfd4325603ea25377"
     },
     {
       "bytes": 1768,
@@ -247,10 +253,10 @@
     "exact_line_allows": [],
     "exception_lines": 0,
     "status": "clean",
-    "text_files": 40
+    "text_files": 41
   },
-  "source_commit_time": 1796428803,
-  "source_head": "c769a1804db9515d2b956ba7b97348a3e5c77e73",
-  "toml_sha256": "b6be30d8f5cd2c591b661641061288539f7e265378f6d9f2a98c6e16d98103f4",
-  "tool_version": "v1.05"
+  "source_commit_time": 1796428804,
+  "source_head": "e48462b2524067206e4446cab4350c419aff29a8",
+  "toml_sha256": "08b1e92409d44b1bcd5f286bd1a30392b0c27db7dafde8485d95d8fd81a710db",
+  "tool_version": "v1.06"
 }

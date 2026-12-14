@@ -1,0 +1,20 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Killer Is Dead",
+  "system": "Xbox 360",
+  "type": [
+    "recomp",
+    "decomp"
+  ],
+  "status": "released",
+  "project": "kid_remix",
+  "toolchain": "ReXGlue",
+  "targets": [
+    "Linux"
+  ],
+  "approach": "ReXGlue static recompilation, with part of the game's code replaced by decompiled C.",
+  "original": {
+    "region": "USA"
+  },
+  "notes": "Reaches gameplay on Linux x86-64. A 60 fps option is in testing. Build from your own retail disc; v0.2.0 ships the runtime package."
+}
