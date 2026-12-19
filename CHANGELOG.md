@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.4.0
+
+- Updated the override set to 20,150 integer and 1,666 floating-point functions (21,816 total), with new address maps and updated installer checksums.
+- Reserved a launcher entry for ultrawide. Ultrawide and 60 fps are still being tested and are not offered in this release.
+- Added the launcher option `--print-command`.
+- Added CONTRIBUTING.md and a maintainers section to the README.
+
 ## v0.3.0
 
 - Added the recomp.fyi project listing in `.recomp.json`.

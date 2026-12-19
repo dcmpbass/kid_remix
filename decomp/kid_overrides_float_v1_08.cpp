@@ -1,6 +1,6 @@
 // The decompilation and its sidecars are provided for interoperability and preservation only.
 // No license is granted beyond that. The MIT grant does not apply to decomp/.
-// kid_overrides_float_v1_04.cpp v1.04 — KiD resnap3 production promotion.
+// kid_overrides_float_v1_08.cpp — KiD matched-source refresh.
 #include "kid_pch.h"
 #include <atomic>
 #include <cmath>
@@ -477,6 +477,117 @@ extern "C" void sub_826E9968(PPCContext& __restrict ctx, uint8_t* base);
 extern "C" void sub_82B63DB0(PPCContext& __restrict ctx, uint8_t* base);
 extern "C" void sub_82FD0A40(PPCContext& __restrict ctx, uint8_t* base);
 extern "C" void sub_82FF91F8(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82260218(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82260630(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82269C58(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_822CD630(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_822CE788(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_822CED50(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_823882A8(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_823A84C8(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_823C4C08(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_823CF110(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_823CF2C0(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82408070(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82412300(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_824323C0(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_824B5180(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_824CD4A0(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82504CD0(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_825A3F58(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_825A62B0(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_825B5BF8(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82794BF8(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82795198(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82855C70(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_828880D0(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82888210(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82888560(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82B168D0(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82B1ED18(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82B1EE60(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82B5C458(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82B62728(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82B627C8(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82B63740(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82B64870(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82B64940(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82B64A10(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82B64C30(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82BC2458(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82BC2528(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82BC25F8(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82BF0B98(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82C04470(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82C0B2A8(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82CD9218(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82D0D440(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82D1E518(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82D7E0F8(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82D8E848(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82DD6478(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82E1D108(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82E1E078(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82E1E310(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82E24C88(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82E30D68(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82E31D60(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82EB0FC0(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82F1CB50(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82F26318(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82F27EB8(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82F28220(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82F29A00(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82F2C5A8(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82F648A8(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82F68070(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82F6F1A0(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82F71138(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82F7A978(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82FFD6A0(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82FFE0C8(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82FFE178(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82FFE230(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82FFE328(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82283688(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_822A7A98(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_822CC168(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_822DC520(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82367E18(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82427830(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_824A3AD0(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_8259E600(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_825C0E90(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82649E80(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82649F10(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82654598(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_826B0520(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_826B0970(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82794E58(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_828AA6F8(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82B66618(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82B8D420(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82C024B0(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82C04700(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82C1F190(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82CDC120(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82D0CB48(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82E24B60(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82E24C48(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82E2E5C0(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82E2EA00(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82E86090(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82E8CA50(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82EB1068(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82ECF168(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82EFEF48(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82F49208(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82F70958(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82F7D518(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82FAAE38(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82FAB068(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_82FF0418(PPCContext& __restrict ctx, uint8_t* base);
+extern "C" void sub_83045370(PPCContext& __restrict ctx, uint8_t* base);
 
 // Guest address 0x82261B70
 extern "C" void sub_82261B70(PPCContext& __restrict ctx, uint8_t* base) {
@@ -526,11 +637,7 @@ extern "C" void sub_8227F318(PPCContext& __restrict ctx, uint8_t* base) {
   }
 }
 // Guest address 0x82281EA0
-#if defined(KID_RESNAP2_SHADOW)
-extern "C" void kid_resnap2_plain_82281EA0(PPCContext& __restrict ctx, uint8_t* base) {
-#else
 extern "C" void sub_82281EA0(PPCContext& __restrict ctx, uint8_t* base) {
-#endif
 #pragma clang fp contract(off)
   ctx.fpscr.DisableFlushMode();
   uint32_t a0_a = (uint32_t)ctx.r3.u64;
@@ -553,11 +660,7 @@ extern "C" void sub_82281EA0(PPCContext& __restrict ctx, uint8_t* base) {
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
 // Guest address 0x82281F70
-#if defined(KID_RESNAP2_SHADOW)
-extern "C" void kid_resnap2_plain_82281F70(PPCContext& __restrict ctx, uint8_t* base) {
-#else
 extern "C" void sub_82281F70(PPCContext& __restrict ctx, uint8_t* base) {
-#endif
 #pragma clang fp contract(off)
   ctx.fpscr.DisableFlushMode();
   uint32_t a0_self = (uint32_t)ctx.r3.u64;
@@ -575,6 +678,31 @@ extern "C" void sub_82281F70(PPCContext& __restrict ctx, uint8_t* base) {
       {
         (void)(({ uint32_t _c2 = v2_p; double _c3 = a1_f; double _c4 = sw_lfs(REX_LOAD_U32((((uint32_t)((0x820A07E0U) + (uint32_t)(((int32_t)0x2CULL))))))); ctx.r3.u64 = (uint64_t)_c2; ctx.f1.f64 = _c3; ctx.f2.f64 = _c4; ctx.lr = 0x82281FB4u; sub_826C6610(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
       }
+    }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82283620
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82283620(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82283620(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  int32_t a0_a = (int32_t)ctx.r3.u64;
+  const uint64_t a0_a__raw = ctx.r3.u64;
+  uint32_t a1_b = (uint32_t)ctx.r4.u64;
+  double a2_c = ctx.f1.f64;
+  double a3_d = ctx.f2.f64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    (void)(({ ctx.lr = 0x82283648u; sub_824A3AD0(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    if (((uint8_t)(((uint32_t)(a1_b)) != ((uint32_t)(((uint32_t)(((int32_t)0x0ULL))))))))
+    {
+      (void)(({ int32_t _c1 = a0_a; double _c2 = sw_lfs(REX_LOAD_U32((((uint32_t)((0x820A07E0U) + (uint32_t)(((int32_t)0x2CULL))))))); double _c3 = a3_d; ctx.r3.u64 = a0_a__raw; ctx.f1.f64 = _c2; ctx.f2.f64 = _c3; ctx.lr = 0x82283668u; sub_82283688(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
     }
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
@@ -633,6 +761,31 @@ extern "C" void sub_822A2848(PPCContext& __restrict ctx, uint8_t* base) {
     { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(((int32_t)0x1ULL)); return; }
   }
 }
+// Guest address 0x822A67E8
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_822A67E8(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_822A67E8(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_arg0__raw = ctx.r3.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 96u;  // original frame: stwu r1,-96(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v1_self = a0_arg0;
+    if (((uint8_t)(((uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((v1_self) + 76u)))))) != ((uint32_t)(((uint32_t)(((int32_t)0x0ULL))))))))
+    {
+      uint32_t v2_ptr = ({ uint32_t _c1 = a0_arg0; ctx.r3.u64 = a0_arg0__raw; ctx.lr = 0x822A680Cu; sub_822A7A98(ctx, base); ctx.fpscr.DisableFlushMode(); (uint32_t)ctx.r3.u64; });
+      uint32_t v3_obj = ((uint32_t)REX_LOAD_U32(v2_ptr));
+      (void)(({ uint32_t _c2 = v2_ptr; uint32_t _c3 = ((uint32_t)REX_LOAD_U32(((uint32_t)((v1_self) + 76u)))); double _c4 = sw_lfs(REX_LOAD_U32(((uint32_t)((0x820A07E0U) + (uint32_t)(((int32_t)0xBULL)) * 4u)))); double _c5 = sw_lfs(REX_LOAD_U32(((uint32_t)((0x820A07E0U) + (uint32_t)(((int32_t)0xBULL)) * 4u)))); int32_t _c6 = ((int32_t)0x0ULL); uint32_t _f7 = ((uint32_t)REX_LOAD_U32(((uint32_t)((v3_obj) + 296u)))); ctx.r3.u64 = (uint64_t)_c2; ctx.r4.u64 = (uint64_t)_c3; ctx.f1.f64 = _c4; ctx.f2.f64 = _c5; ctx.r7.s64 = (int64_t)_c6; ctx.ctr.u64 = _f7; ctx.lr = 0x822A6834u; REX_CALL_INDIRECT_FUNC(_f7); ctx.fpscr.DisableFlushMode(); (void)0; }));
+      REX_STORE_U32(((uint32_t)((v1_self) + 76u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x822B96D0
 extern "C" void sub_822B96D0(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -687,11 +840,7 @@ extern "C" void sub_822BFF68(PPCContext& __restrict ctx, uint8_t* base) {
   }
 }
 // Guest address 0x822C00E0
-#if defined(KID_RESNAP2_SHADOW)
-extern "C" void kid_resnap2_plain_822C00E0(PPCContext& __restrict ctx, uint8_t* base) {
-#else
 extern "C" void sub_822C00E0(PPCContext& __restrict ctx, uint8_t* base) {
-#endif
 #pragma clang fp contract(off)
   ctx.fpscr.DisableFlushMode();
   uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
@@ -740,6 +889,31 @@ extern "C" void sub_822C15B0(PPCContext& __restrict ctx, uint8_t* base) {
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
+// Guest address 0x822C3990
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_822C3990(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_822C3990(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 96u;  // original frame: stwu r1,-96(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v1_self = a0_arg0;
+    uint32_t v2_ptr0 = ((uint32_t)(((uint32_t)((v1_self) + 188u))));
+    (void)(({ uint32_t _c1 = v2_ptr0; uint32_t _f2 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v2_ptr0) + 0u))))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)))); ctx.r3.u64 = (uint64_t)_c1; ctx.ctr.u64 = _f2; ctx.lr = 0x822C39B8u; REX_CALL_INDIRECT_FUNC(_f2); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    uint32_t v3_ptr1 = ((uint32_t)(((uint32_t)((v1_self) + 488u))));
+    (void)(({ uint32_t _c3 = v3_ptr1; uint32_t _f4 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v3_ptr1) + 0u))))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)))); ctx.r3.u64 = (uint64_t)_c3; ctx.ctr.u64 = _f4; ctx.lr = 0x822C39B8u; REX_CALL_INDIRECT_FUNC(_f4); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    uint32_t v4_ptr2 = ((uint32_t)REX_LOAD_U32(((uint32_t)((v1_self) + 160u))));
+    double v5_value = sw_lfs(REX_LOAD_U32(((uint32_t)((0x820A07E0U) + 44u))));
+    REX_STORE_U32(((uint32_t)((v4_ptr2) + 0u)), sw_stfs(v5_value));
+    REX_STORE_U32(((uint32_t)((v4_ptr2) + 4u)), sw_stfs(v5_value));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x822CC2F8
 extern "C" void sub_822CC2F8(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -747,6 +921,40 @@ extern "C" void sub_822CC2F8(PPCContext& __restrict ctx, uint8_t* base) {
   {
     { ctx.f1.f64 = sw_lfd(REX_LOAD_U64(((uint32_t)((0x820A07E0U) + 480u)))); return; }
   }
+}
+// Guest address 0x822CE6F8
+extern "C" void sub_822CE6F8(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_s = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_s__raw = ctx.r3.u64;
+  double a1_x = ctx.f1.f64;
+  uint32_t a2_out = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  const uint32_t fp = (uint32_t)sp0 - 112u;  // r1 inside the body; frame objects live at fp+off
+  {
+    uint32_t v3_base = 0x820A07E0U;
+    REX_STORE_U32(((uint32_t)(fp + 80)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v3_base) + 44u))))));
+    double v4_a0;
+    double v5_a1;
+    double v6_a2;
+    double v7_b0;
+    double v8_b1;
+    double v9_b2;
+    (void)(({ uint32_t _c1 = a0_s; double _c2 = a1_x; uint32_t _c3 = ((uint32_t)(((uint32_t)(fp + 84)))); uint32_t _c4 = ((uint32_t)(((uint32_t)(fp + 88)))); uint32_t _c5 = ((uint32_t)(((uint32_t)(fp + 80)))); ctx.r3.u64 = a0_s__raw; ctx.f1.f64 = _c2; ctx.r5.u64 = (uint64_t)_c3; ctx.r6.u64 = (uint64_t)_c4; ctx.r7.u64 = (uint64_t)_c5; ctx.lr = 0x822CE72Cu; sub_822CE788(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    (void)((v5_a1 = (sw_lfs(REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)(fp + 84))))) + 4u)))))));
+    (void)((v6_a2 = (sw_lfs(REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)(fp + 84))))) + 8u)))))));
+    (void)((v4_a0 = (sw_lfs(REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)(fp + 84))))) + 0u)))))));
+    (void)((v8_b1 = (sw_lfs(REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)(fp + 88))))) + 4u)))))));
+    (void)((v9_b2 = (sw_lfs(REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)(fp + 88))))) + 8u)))))));
+    (void)((v7_b0 = (sw_lfs(REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)(fp + 88))))) + 0u)))))));
+    REX_STORE_U32(((uint32_t)((a2_out) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), sw_stfs(sw_rs(std::fma((sw_rs((v9_b2 - v6_a2))), sw_lfs(REX_LOAD_U32(((uint32_t)(fp + 80)))), (v6_a2)))));
+    REX_STORE_U32(((uint32_t)((a2_out) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), sw_stfs(sw_rs(std::fma((sw_rs((v8_b1 - v5_a1))), sw_lfs(REX_LOAD_U32(((uint32_t)(fp + 80)))), (v5_a1)))));
+    REX_STORE_U32(((uint32_t)((a2_out) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), sw_stfs(sw_rs(std::fma((sw_rs((v7_b0 - v4_a0))), sw_lfs(REX_LOAD_U32(((uint32_t)(fp + 80)))), (v4_a0)))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
 // Guest address 0x82318BE0
 extern "C" void sub_82318BE0(PPCContext& __restrict ctx, uint8_t* base) {
@@ -765,6 +973,41 @@ extern "C" void sub_82318BE0(PPCContext& __restrict ctx, uint8_t* base) {
     REX_STORE_U32(((uint32_t)((a0_dst) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x1ULL)) * 4u))))));
     REX_STORE_U32(((uint32_t)((a0_dst) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x2ULL)) * 4u))))));
     { uint32_t _rv = a0_dst; ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.u64 = (uint64_t)(uint32_t)(uint32_t)(_rv); return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x8232FA30
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_8232FA30(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_8232FA30(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v2_self = a0_arg0;
+    int32_t v3_value = ((int32_t)REX_LOAD_U32(((uint32_t)((v2_self) + 4u))));
+    int32_t v4_value1 = ((int32_t)REX_LOAD_U32(((uint32_t)((v2_self) + 8u))));
+    int32_t v5_value2 = ((int32_t)((uint32_t)((int32_t)(v3_value)) + (uint32_t)((int32_t)(((int32_t)0x1ULL)))));
+    REX_STORE_U32(((uint32_t)((v2_self) + 4u)), (uint32_t)(int32_t)(v5_value2));
+    if (((uint8_t)(((int32_t)(v5_value2)) > ((int32_t)(v4_value1)))))
+    {
+      uint32_t v6_ptr = ({ uint32_t _c1 = ((uint32_t)(v5_value2)); uint32_t _c2 = ((uint32_t)(v4_value1)); int32_t _c3 = ((int32_t)0x8ULL); ctx.r3.u64 = (uint64_t)_c1; ctx.r4.u64 = (uint64_t)_c2; ctx.r5.s64 = (int64_t)_c3; ctx.lr = 0x8232FA64u; sub_822CC168(ctx, base); ctx.fpscr.DisableFlushMode(); (uint32_t)ctx.r3.u64; });
+      REX_STORE_U32(((uint32_t)((v2_self) + 8u)), (uint32_t)(int32_t)(((int32_t)(v6_ptr))));
+      (void)(({ uint32_t _c4 = v2_self; uint32_t _c5 = v6_ptr; int32_t _c6 = ((int32_t)0x8ULL); ctx.r3.u64 = (uint64_t)_c4; ctx.r4.u64 = (uint64_t)_c5; ctx.r5.s64 = (int64_t)_c6; ctx.lr = 0x8232FA78u; sub_82260218(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    }
+    uint32_t v7_ptr = ((uint32_t)REX_LOAD_U32(((uint32_t)((v2_self) + 0u))));
+    uint32_t v8_ptr1 = ((uint32_t)((v7_ptr) + (uint32_t)(((uint32_t)(v3_value))) * 8u));
+    if (((uint8_t)(((uint32_t)(v8_ptr1)) != ((uint32_t)(((uint32_t)(((int32_t)0x0ULL))))))))
+    {
+      REX_STORE_U64(v8_ptr1, sw_stfd(sw_lfd(REX_LOAD_U64(a1_arg1))));
+    }
+    { uint32_t _rv = ((uint32_t)(v3_value)); ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.u64 = (uint64_t)(uint32_t)(uint32_t)(_rv); return; } }
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
@@ -823,6 +1066,62 @@ extern "C" void sub_823452F0(PPCContext& __restrict ctx, uint8_t* base) {
     }
     { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(((int32_t)0x0ULL)); return; }
   }
+}
+// Guest address 0x823454B8
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_823454B8(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_823454B8(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_self__raw = ctx.r3.u64;
+  uint32_t a1_p = (uint32_t)ctx.r4.u64;
+  const uint64_t a1_p__raw = ctx.r4.u64;
+  uint32_t a2_flags = (uint32_t)ctx.r5.u64;
+  const uint64_t a2_flags__raw = ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 96u;  // original frame: stwu r1,-96(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    if (((uint8_t)(((uint32_t)((((uint32_t)(((uint32_t)(a2_flags)) & ((uint32_t)(((uint32_t)(((int32_t)0x80ULL)))))))))) != ((uint32_t)(((uint32_t)(((int32_t)0x0ULL))))))))
+    {
+      uint32_t v3_r = ({ uint32_t _c1 = a0_self; uint32_t _c2 = a1_p; uint32_t _c3 = a2_flags; uint32_t _f4 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(a0_self))) + (uint32_t)(((int32_t)0x5CULL)) * 4u)))); ctx.r3.u64 = a0_self__raw; ctx.r4.u64 = a1_p__raw; ctx.r5.u64 = a2_flags__raw; ctx.ctr.u64 = _f4; ctx.lr = 0x823454E8u; REX_CALL_INDIRECT_FUNC(_f4); ctx.fpscr.DisableFlushMode(); (uint32_t)ctx.r3.u64; });
+      if (((uint8_t)(((uint32_t)(v3_r)) == ((uint32_t)(((uint32_t)(((int32_t)0x0ULL))))))))
+        { int32_t _rv = ((int32_t)0x0ULL); ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(_rv); return; } }
+    }
+    if (sw_fne(sw_lfs(REX_LOAD_U32(a1_p)), sw_lfs(REX_LOAD_U32(((uint32_t)((0x820A07E0U) + (uint32_t)(((int32_t)0xBULL)) * 4u))))))
+      { int32_t _rv = ((int32_t)0x1ULL); ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(_rv); return; } }
+    { int32_t _rv = ((int32_t)0x0ULL); ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(_rv); return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82345528
+extern "C" void sub_82345528(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_self__raw = ctx.r3.u64;
+  uint32_t a1_out = (uint32_t)ctx.r4.u64;
+  const uint64_t a1_out__raw = ctx.r4.u64;
+  uint32_t a2_flags = (uint32_t)ctx.r5.u64;
+  const uint64_t a2_flags__raw = ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 96u;  // original frame: stwu r1,-96(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    if (((uint8_t)(((uint32_t)((((uint32_t)(((uint32_t)(a2_flags)) & ((uint32_t)(((uint32_t)(((int32_t)0x80ULL)))))))))) != ((uint32_t)(((uint32_t)(((int32_t)0x0ULL))))))))
+    {
+      uint32_t v3_f = ((uint32_t)REX_LOAD_U32((((uint32_t)((((uint32_t)REX_LOAD_U32(a0_self))) + (uint32_t)(((int32_t)0x170ULL)))))));
+      if (((uint8_t)(((uint32_t)(({ uint32_t _c1 = a0_self; uint32_t _c2 = a1_out; uint32_t _c3 = a2_flags; uint32_t _f4 = v3_f; ctx.r3.u64 = a0_self__raw; ctx.r4.u64 = a1_out__raw; ctx.r5.u64 = a2_flags__raw; ctx.ctr.u64 = _f4; ctx.lr = 0x82345558u; REX_CALL_INDIRECT_FUNC(_f4); ctx.fpscr.DisableFlushMode(); (uint32_t)ctx.r3.u64; }))) == ((uint32_t)(((uint32_t)(((int32_t)0x0ULL))))))))
+      {
+        { ctx.r1.u64 = sp0; ctx.lr = lr0; return; }
+      }
+    }
+    REX_STORE_U32(a1_out, sw_stfs(sw_lfs(REX_LOAD_U32((((uint32_t)((0x820A07E0U) + (uint32_t)(((int32_t)0x2CULL)))))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
 // Guest address 0x82345588
 extern "C" void sub_82345588(PPCContext& __restrict ctx, uint8_t* base) {
@@ -973,11 +1272,7 @@ extern "C" void sub_8234F8F8(PPCContext& __restrict ctx, uint8_t* base) {
   }
 }
 // Guest address 0x82372008
-#if defined(KID_RESNAP2_SHADOW)
-extern "C" void kid_resnap2_plain_82372008(PPCContext& __restrict ctx, uint8_t* base) {
-#else
 extern "C" void sub_82372008(PPCContext& __restrict ctx, uint8_t* base) {
-#endif
 #pragma clang fp contract(off)
   ctx.fpscr.DisableFlushMode();
   uint32_t a0_obj = (uint32_t)ctx.r3.u64;
@@ -1024,11 +1319,7 @@ extern "C" void sub_8237AA80(PPCContext& __restrict ctx, uint8_t* base) {
   }
 }
 // Guest address 0x8237AB68
-#if defined(KID_RESNAP2_SHADOW)
-extern "C" void kid_resnap2_plain_8237AB68(PPCContext& __restrict ctx, uint8_t* base) {
-#else
 extern "C" void sub_8237AB68(PPCContext& __restrict ctx, uint8_t* base) {
-#endif
 #pragma clang fp contract(off)
   ctx.fpscr.DisableFlushMode();
   uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
@@ -1076,6 +1367,29 @@ extern "C" void sub_82384AB8(PPCContext& __restrict ctx, uint8_t* base) {
       { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(((int32_t)REX_LOAD_U32(((((uint32_t)((a0_p) + (uint32_t)(((int32_t)0x2F4ULL))))))))); return; }
     { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(((int32_t)0x0ULL)); return; }
   }
+}
+// Guest address 0x82388248
+extern "C" void sub_82388248(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  int32_t a1_arg1 = (int32_t)ctx.r4.u64;
+  const uint64_t a1_arg1__raw = ctx.r4.u64;
+  uint32_t a2_arg2 = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v3_self = a0_arg0;
+    uint32_t v4_ptr = a2_arg2;
+    (void)(({ int32_t _c1 = ((int32_t)(a0_arg0)); int32_t _c2 = a1_arg1; int32_t _c3 = ((int32_t)(a2_arg2)); int32_t _c4 = ((int32_t)((((uint32_t)((a2_arg2) + (uint32_t)(((int32_t)0x4ULL))))))); ctx.r3.s64 = (int64_t)_c1; ctx.r4.u64 = a1_arg1__raw; ctx.r5.s64 = (int64_t)_c3; ctx.r6.s64 = (int64_t)_c4; ctx.lr = 0x8238826Cu; sub_823882A8(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    REX_STORE_U32(((uint32_t)((v4_ptr) + 8u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v3_self) + 8u))))));
+    REX_STORE_U32(((uint32_t)((v4_ptr) + 12u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v3_self) + 20u))))));
+    REX_STORE_U32(((uint32_t)((v4_ptr) + 16u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v3_self) + 24u))))));
+    REX_STORE_U32(((uint32_t)((v4_ptr) + 20u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v3_self) + 28u))))));
+    { int32_t _rv = ((int32_t)0x1ULL); ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(_rv); return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
 // Guest address 0x8238D5F0
 extern "C" void sub_8238D5F0(PPCContext& __restrict ctx, uint8_t* base) {
@@ -1310,6 +1624,37 @@ extern "C" void sub_823B6060(PPCContext& __restrict ctx, uint8_t* base) {
     { ctx.f1.f64 = sw_rs((sw_lfs(REX_LOAD_U32(((uint32_t)((v1_obj) + 156u)))) - sw_lfs(REX_LOAD_U32(((uint32_t)((v1_obj) + 152u)))))); return; }
   }
 }
+// Guest address 0x823B8638
+extern "C" void sub_823B8638(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_self__raw = ctx.r3.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 96u;  // original frame: stwu r1,-96(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v1_ptr = a0_self;
+    uint32_t v2_flags = ((uint32_t)REX_LOAD_U32(((uint32_t)((v1_ptr) + 160u))));
+    if (((uint8_t)((((uint8_t)((((uint32_t)REX_LOAD_U32(0x8397F124U))) != 0))) && (((uint8_t)(((((uint32_t)(((uint32_t)(v2_flags)) & ((uint32_t)(((uint32_t)0x80000000ULL))))))) != 0))))))
+    {
+      REX_STORE_U32(((uint32_t)((v1_ptr) + 340u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+      (void)(({ uint32_t _c1 = a0_self; ctx.r3.u64 = a0_self__raw; ctx.lr = 0x823B8678u; sub_823C4C08(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+      uint32_t v3_ptr2 = ({ ctx.lr = 0x823B867Cu; sub_824323C0(ctx, base); ctx.fpscr.DisableFlushMode(); (uint32_t)ctx.r3.u64; });
+      (void)(({ uint32_t _c2 = v3_ptr2; uint32_t _f3 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v3_ptr2) + 0u))))) + (uint32_t)(sw_divs32((int32_t)(((int32_t)0x12CULL)), (int32_t)(((int32_t)0x4ULL)))) * 4u)))); ctx.r3.u64 = (uint64_t)_c2; ctx.ctr.u64 = _f3; ctx.lr = 0x823B868Cu; REX_CALL_INDIRECT_FUNC(_f3); ctx.fpscr.DisableFlushMode(); (void)0; }));
+      uint32_t v4_value = ((uint32_t)REX_LOAD_U32(((uint32_t)((v1_ptr) + 160u))));
+      uint32_t v5_value2 = ((uint32_t)(((uint32_t)(v4_value)) & ((uint32_t)(((uint32_t)0x7FFFFFFFULL)))));
+      uint32_t v6_ptr3 = ((uint32_t)REX_LOAD_U32(0x83989594U));
+      uint32_t v7_ptr4 = ((uint32_t)REX_LOAD_U32(((uint32_t)((v6_ptr3) + 80u))));
+      uint32_t v8_ptr5 = ((uint32_t)REX_LOAD_U32(((uint32_t)((v7_ptr4) + 60u))));
+      uint32_t v9_ptr6 = ((uint32_t)REX_LOAD_U32(((uint32_t)((v8_ptr5) + 0u))));
+      double v10_value3 = sw_lfs(REX_LOAD_U32(((uint32_t)((v9_ptr6) + 1192u))));
+      REX_STORE_U32(((uint32_t)((v1_ptr) + 160u)), (uint32_t)(uint32_t)(v5_value2));
+      REX_STORE_U32(((uint32_t)((v1_ptr) + 156u)), sw_stfs(v10_value3));
+    }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x823BCF58
 extern "C" void sub_823BCF58(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -1336,6 +1681,71 @@ extern "C" void sub_823C3918(PPCContext& __restrict ctx, uint8_t* base) {
     (void)(({ uint32_t _c1 = a0_arg0; double _c2 = sw_lfs(REX_LOAD_U32(((uint32_t)((v2_value) + 40u)))); int32_t _c3 = ((int32_t)0x1ULL); int32_t _c4 = ((int32_t)0x0ULL); uint32_t _f5 = v3_call; ctx.r3.u64 = a0_arg0__raw; ctx.f1.f64 = _c2; ctx.r5.s64 = (int64_t)_c3; ctx.r6.s64 = (int64_t)_c4; ctx.ctr.u64 = _f5; ctx.r1.u64 = sp0; ctx.lr = lr0; REX_CALL_INDIRECT_FUNC(_f5); ctx.fpscr.DisableFlushMode(); (void)0; }));
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x823CF9C0
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_823CF9C0(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_823CF9C0(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  {
+    uint32_t v1_ptr;
+    if (((uint8_t)(((uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((a0_arg0) + 4u)))))) == ((uint32_t)(((uint32_t)(((int32_t)0x0ULL))))))))
+    {
+      { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(((int32_t)0x24ULL)); return; }
+    }
+    (void)((v1_ptr = (uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((a0_arg0) + 4u)))))));
+    REX_STORE_U32(((uint32_t)((v1_ptr) + 424u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a0_arg0) + 8u))))));
+    (void)((v1_ptr = (uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((a0_arg0) + 4u)))))));
+    REX_STORE_U32(((uint32_t)((v1_ptr) + 428u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a0_arg0) + 12u))))));
+    (void)((v1_ptr = (uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((a0_arg0) + 4u)))))));
+    REX_STORE_U32(((uint32_t)((v1_ptr) + 432u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a0_arg0) + 16u))))));
+    (void)((v1_ptr = (uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((a0_arg0) + 4u)))))));
+    REX_STORE_U32(((uint32_t)((v1_ptr) + 436u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a0_arg0) + 20u))))));
+    (void)((v1_ptr = (uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((a0_arg0) + 4u)))))));
+    REX_STORE_U32(((uint32_t)((v1_ptr) + 440u)), (uint32_t)(int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((a0_arg0) + 24u))))));
+    (void)((v1_ptr = (uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((a0_arg0) + 4u)))))));
+    REX_STORE_U32(((uint32_t)((v1_ptr) + 444u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a0_arg0) + 28u))))));
+    (void)((v1_ptr = (uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((a0_arg0) + 4u)))))));
+    REX_STORE_U32(((uint32_t)((v1_ptr) + 448u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a0_arg0) + 32u))))));
+    { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(((int32_t)0x24ULL)); return; }
+  }
+}
+// Guest address 0x823D4C30
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_823D4C30(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_823D4C30(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_a = (uint32_t)ctx.r3.u64;
+  uint32_t a1_b = (uint32_t)ctx.r4.u64;
+  {
+    if (((uint8_t)!((sw_fgt(sw_lfs(REX_LOAD_U32(((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x0ULL)) * 4u)))), sw_lfs(REX_LOAD_U32(((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x3ULL)) * 4u)))))))))
+    {
+      if (((uint8_t)!((sw_fgt(sw_lfs(REX_LOAD_U32(((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x0ULL)) * 4u)))), sw_lfs(REX_LOAD_U32(((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x3ULL)) * 4u)))))))))
+      {
+        if (((uint8_t)!((sw_fgt(sw_lfs(REX_LOAD_U32(((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x1ULL)) * 4u)))), sw_lfs(REX_LOAD_U32(((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x4ULL)) * 4u)))))))))
+        {
+          if (((uint8_t)!((sw_fgt(sw_lfs(REX_LOAD_U32(((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x1ULL)) * 4u)))), sw_lfs(REX_LOAD_U32(((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x4ULL)) * 4u)))))))))
+          {
+            if (((uint8_t)!((sw_fgt(sw_lfs(REX_LOAD_U32(((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x2ULL)) * 4u)))), sw_lfs(REX_LOAD_U32(((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x5ULL)) * 4u)))))))))
+            {
+              if (((uint8_t)!((sw_fgt(sw_lfs(REX_LOAD_U32(((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x2ULL)) * 4u)))), sw_lfs(REX_LOAD_U32(((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x5ULL)) * 4u)))))))))
+              {
+                { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(((int32_t)0x1ULL)); return; }
+              }
+            }
+          }
+        }
+      }
+    }
+    { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(((int32_t)0x0ULL)); return; }
+  }
 }
 // Guest address 0x823D7DC8
 extern "C" void sub_823D7DC8(PPCContext& __restrict ctx, uint8_t* base) {
@@ -1547,6 +1957,31 @@ extern "C" void sub_82403B38(PPCContext& __restrict ctx, uint8_t* base) {
     REX_STORE_U32(a2_arg2, sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a1_arg1) + 12u))))));
   }
 }
+// Guest address 0x82405F10
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82405F10(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82405F10(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  int32_t a1_arg1 = (int32_t)ctx.r4.u64;
+  uint32_t a2_arg2 = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 96u;  // original frame: stwu r1,-96(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v3_self = a0_arg0;
+    uint32_t v4_ptr = ((uint32_t)REX_LOAD_U32(((uint32_t)((v3_self) + 8u))));
+    (void)(({ uint32_t _c1 = v4_ptr; uint32_t _f2 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v4_ptr) + 0u))))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)))); ctx.r3.u64 = (uint64_t)_c1; ctx.ctr.u64 = _f2; ctx.lr = 0x82405F38u; REX_CALL_INDIRECT_FUNC(_f2); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    REX_STORE_U32(((uint32_t)((a2_arg2) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), sw_stfs(sw_fabs(({ double _t3 = sw_lfs(REX_LOAD_U32(((uint32_t)((a2_arg2) + (uint32_t)(((int32_t)0x0ULL)) * 4u)))); __asm__ volatile("" : "+x"(_t3)); _t3; }))));
+    REX_STORE_U32(((uint32_t)((a2_arg2) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), sw_stfs(sw_fabs(({ double _t4 = sw_lfs(REX_LOAD_U32(((uint32_t)((a2_arg2) + (uint32_t)(((int32_t)0x1ULL)) * 4u)))); __asm__ volatile("" : "+x"(_t4)); _t4; }))));
+    REX_STORE_U32(((uint32_t)((a2_arg2) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), sw_stfs(sw_fabs(({ double _t5 = sw_lfs(REX_LOAD_U32(((uint32_t)((a2_arg2) + (uint32_t)(((int32_t)0x2ULL)) * 4u)))); __asm__ volatile("" : "+x"(_t5)); _t5; }))));
+    REX_STORE_U32(((uint32_t)((a2_arg2) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), sw_stfs(sw_fabs(({ double _t6 = sw_lfs(REX_LOAD_U32(((uint32_t)((a2_arg2) + (uint32_t)(((int32_t)0x3ULL)) * 4u)))); __asm__ volatile("" : "+x"(_t6)); _t6; }))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x82407270
 extern "C" void sub_82407270(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -1575,6 +2010,58 @@ extern "C" void sub_824125C0(PPCContext& __restrict ctx, uint8_t* base) {
     REX_STORE_U32(((uint32_t)((v2_obj0) + 4u)), (uint32_t)(int32_t)(v5_value1));
     REX_STORE_U32(((uint32_t)((v2_obj0) + 8u)), (uint32_t)(int32_t)(v6_value2));
   }
+}
+// Guest address 0x824135D8
+extern "C" void sub_824135D8(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_self__raw = ctx.r3.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 96u;  // original frame: stwu r1,-96(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    (void)(({ uint32_t _c1 = a0_self; uint32_t _f2 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 0u))))) + (uint32_t)(((int32_t)0x66ULL)) * 4u)))); ctx.r3.u64 = a0_self__raw; ctx.ctr.u64 = _f2; ctx.lr = 0x824135FCu; REX_CALL_INDIRECT_FUNC(_f2); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    uint32_t v1_q = ((uint32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 496u))));
+    if (((uint8_t)((v1_q) != 0)))
+    {
+      REX_STORE_U32(((uint32_t)((v1_q) + 488u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a0_self) + 372u))))));
+      (void)((v1_q = (uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 496u)))))));
+      REX_STORE_U32(((uint32_t)((v1_q) + 416u)), (uint32_t)(uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 464u))))));
+      REX_STORE_U32(((uint32_t)((v1_q) + 420u)), (uint32_t)(uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 468u))))));
+      REX_STORE_U32(((uint32_t)((v1_q) + 424u)), (uint32_t)(uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 472u))))));
+    }
+    (void)(({ uint32_t _c3 = a0_self; uint32_t _f4 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 0u))))) + (uint32_t)(((int32_t)0x67ULL)) * 4u)))); ctx.r3.u64 = a0_self__raw; ctx.ctr.u64 = _f4; ctx.lr = 0x824135FCu; REX_CALL_INDIRECT_FUNC(_f4); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    (void)(({ uint32_t _c5 = a0_self; ctx.r3.u64 = a0_self__raw; ctx.lr = 0x82413648u; sub_823CF110(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82413660
+extern "C" void sub_82413660(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_self__raw = ctx.r3.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 96u;  // original frame: stwu r1,-96(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    (void)(({ uint32_t _c1 = a0_self; uint32_t _f2 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 0u))))) + (uint32_t)(((int32_t)0x66ULL)) * 4u)))); ctx.r3.u64 = a0_self__raw; ctx.ctr.u64 = _f2; ctx.lr = 0x82413684u; REX_CALL_INDIRECT_FUNC(_f2); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    uint32_t v1_p = ((uint32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 88u))));
+    if (((uint8_t)((v1_p) != 0)))
+      (void)(({ uint32_t _c3 = v1_p; uint32_t _c4 = a0_self; ctx.r3.u64 = (uint64_t)_c3; ctx.r4.u64 = a0_self__raw; ctx.lr = 0x82413698u; sub_82412300(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    (void)(({ uint32_t _c5 = a0_self; ctx.r3.u64 = a0_self__raw; ctx.lr = 0x824136A0u; sub_823CF2C0(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    uint32_t v2_q = ((uint32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 496u))));
+    if (((uint8_t)((v2_q) != 0)))
+    {
+      REX_STORE_U32(((uint32_t)((v2_q) + 488u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a0_self) + 372u))))));
+      (void)((v2_q = (uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 496u)))))));
+      REX_STORE_U32(((uint32_t)((v2_q) + 416u)), (uint32_t)(uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 464u))))));
+      REX_STORE_U32(((uint32_t)((v2_q) + 420u)), (uint32_t)(uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 468u))))));
+      REX_STORE_U32(((uint32_t)((v2_q) + 424u)), (uint32_t)(uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 472u))))));
+    }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
 // Guest address 0x824136E8
 extern "C" void sub_824136E8(PPCContext& __restrict ctx, uint8_t* base) {
@@ -1628,11 +2115,7 @@ extern "C" void sub_8241B188(PPCContext& __restrict ctx, uint8_t* base) {
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
 // Guest address 0x8241B1D8
-#if defined(KID_RESNAP2_SHADOW)
-extern "C" void kid_resnap2_plain_8241B1D8(PPCContext& __restrict ctx, uint8_t* base) {
-#else
 extern "C" void sub_8241B1D8(PPCContext& __restrict ctx, uint8_t* base) {
-#endif
 #pragma clang fp contract(off)
   ctx.fpscr.DisableFlushMode();
   uint32_t a0_a = (uint32_t)ctx.r3.u64;
@@ -1761,6 +2244,31 @@ extern "C" void sub_82420080(PPCContext& __restrict ctx, uint8_t* base) {
   {
     (void)(({ ctx.lr = 0x82420098u; sub_82373C20(ctx, base); (int32_t)ctx.r3.u64; }));
     (void)(({ int32_t _c1 = a1_arg1; ctx.r3.u64 = a1_arg1__raw; ctx.lr = 0x824200A0u; sub_82412140(ctx, base); (int32_t)ctx.r3.u64; }));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x824278A8
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_824278A8(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_824278A8(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_out = (uint32_t)ctx.r3.u64;
+  uint32_t a1_a = (uint32_t)ctx.r4.u64;
+  uint32_t a2_b = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 128u;  // original frame: stwu r1,-128(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    double v3_x = ({ double _c1 = sw_lfs(REX_LOAD_U32(((uint32_t)((a1_a) + (uint32_t)(((int32_t)0x2ULL)) * 4u)))); double _c2 = sw_lfs(REX_LOAD_U32(a2_b)); ctx.f1.f64 = _c1; ctx.f2.f64 = _c2; ctx.lr = 0x824278D4u; sub_82427830(ctx, base); ctx.fpscr.DisableFlushMode(); ctx.f1.f64; });
+    double v4_y = ({ double _c3 = sw_lfs(REX_LOAD_U32(((uint32_t)((a1_a) + (uint32_t)(((int32_t)0x1ULL)) * 4u)))); double _c4 = sw_lfs(REX_LOAD_U32(a2_b)); ctx.f1.f64 = _c3; ctx.f2.f64 = _c4; ctx.lr = 0x824278D4u; sub_82427830(ctx, base); ctx.fpscr.DisableFlushMode(); ctx.f1.f64; });
+    double v5_z = ({ double _c5 = sw_lfs(REX_LOAD_U32(((uint32_t)((a1_a) + (uint32_t)(((int32_t)0x0ULL)) * 4u)))); double _c6 = sw_lfs(REX_LOAD_U32(a2_b)); ctx.f1.f64 = _c5; ctx.f2.f64 = _c6; ctx.lr = 0x824278D4u; sub_82427830(ctx, base); ctx.fpscr.DisableFlushMode(); ctx.f1.f64; });
+    REX_STORE_U32(((uint32_t)((a0_out) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), sw_stfs(v5_z));
+    REX_STORE_U32(((uint32_t)((a0_out) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), sw_stfs(v4_y));
+    REX_STORE_U32(((uint32_t)((a0_out) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), sw_stfs(v3_x));
+    { uint32_t _rv = a0_out; ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.u64 = (uint64_t)(uint32_t)(uint32_t)(_rv); return; } }
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
@@ -2445,6 +2953,37 @@ extern "C" void sub_824A6180(PPCContext& __restrict ctx, uint8_t* base) {
     { ctx.f1.f64 = sw_lfs(REX_LOAD_U32(((((uint32_t)((a0_p) + (uint32_t)(((int32_t)0xF8ULL)))))))); return; }
   }
 }
+// Guest address 0x824A6350
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_824A6350(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_824A6350(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_self__raw = ctx.r3.u64;
+  int32_t a1_n = (int32_t)ctx.r4.u64;
+  const uint64_t a1_n__raw = ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    REX_STORE_U32(((uint32_t)((a0_self) + 4u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    if (((uint8_t)((((int32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 8u))))) != 0)))
+    {
+      REX_STORE_U32(((uint32_t)((a0_self) + 8u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+      (void)(({ uint32_t _c1 = a0_self; int32_t _c2 = ((int32_t)0x0ULL); uint32_t _c3 = ((uint32_t)(((int32_t)0x4ULL))); ctx.r3.u64 = a0_self__raw; ctx.r4.s64 = (int64_t)_c2; ctx.r5.u64 = (uint64_t)_c3; ctx.lr = 0x824A6390u; sub_82260218(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    }
+    if (((uint8_t)(((int32_t)(a1_n)) > ((int32_t)(((int32_t)0x0ULL))))))
+    {
+      int32_t v2_idx = ({ uint32_t _c4 = a0_self; int32_t _c5 = a1_n; ctx.r3.u64 = a0_self__raw; ctx.r4.u64 = a1_n__raw; ctx.lr = 0x824A63A4u; sub_82408070(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; });
+      (void)(({ uint32_t _c6 = ((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 0u))))) + (uint32_t)(v2_idx) * 4u)); int32_t _c7 = ((int32_t)0x0ULL); uint32_t _c8 = ((uint32_t)(((int32_t)((uint32_t)((int32_t)(a1_n)) * (uint32_t)((int32_t)(((int32_t)0x4ULL))))))); ctx.r3.u64 = (uint64_t)_c6; ctx.r4.s64 = (int64_t)_c7; ctx.r5.u64 = (uint64_t)_c8; ctx.lr = 0x824A63BCu; sub_82DDB280(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+      REX_STORE_U32(((uint32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 0u)))), sw_stfs(sw_lfs(REX_LOAD_U32((((uint32_t)((0x820A07E0U) + (uint32_t)(((int32_t)0x28ULL)))))))));
+    }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x824A7828
 extern "C" void sub_824A7828(PPCContext& __restrict ctx, uint8_t* base) {
   uint32_t a0_self = (uint32_t)ctx.r3.u64;
@@ -2592,11 +3131,7 @@ extern "C" void sub_824B93B0(PPCContext& __restrict ctx, uint8_t* base) {
   }
 }
 // Guest address 0x824B93E0
-#if defined(KID_RESNAP2_SHADOW)
-extern "C" void kid_resnap2_plain_824B93E0(PPCContext& __restrict ctx, uint8_t* base) {
-#else
 extern "C" void sub_824B93E0(PPCContext& __restrict ctx, uint8_t* base) {
-#endif
 #pragma clang fp contract(off)
   ctx.fpscr.DisableFlushMode();
   uint32_t a0_self = (uint32_t)ctx.r3.u64;
@@ -2686,6 +3221,24 @@ extern "C" void sub_824CA228(PPCContext& __restrict ctx, uint8_t* base) {
     { ctx.f1.f64 = sw_lfs(REX_LOAD_U32(((uint32_t)((0x820A07E0U) + 156u)))); return; }
   }
 }
+// Guest address 0x824CD8E0
+extern "C" void sub_824CD8E0(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_self__raw = ctx.r3.u64;
+  int32_t a1_idx = (int32_t)ctx.r4.u64;
+  const uint64_t a1_idx__raw = ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    (void)(({ uint32_t _c1 = a0_self; ctx.r3.u64 = a0_self__raw; ctx.lr = 0x824CD900u; sub_824CD4A0(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    (void)(({ uint32_t _c2 = ((uint32_t)((a0_self) + (uint32_t)(((int32_t)0x4CULL)))); int32_t _c3 = a1_idx; int32_t _c4 = ((int32_t)0x1ULL); ctx.r3.u64 = (uint64_t)_c2; ctx.r4.u64 = a1_idx__raw; ctx.r5.s64 = (int64_t)_c4; ctx.lr = 0x824CD910u; sub_824B5180(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    REX_STORE_U32((((uint32_t)((((uint32_t)REX_LOAD_U32((((uint32_t)((a0_self) + (uint32_t)(((int32_t)0x4CULL)))))))) + (uint32_t)(((int32_t)((uint32_t)((int32_t)(a1_idx)) * (uint32_t)((int32_t)(((int32_t)0x4ULL))))))))), sw_stfs(sw_lfs(REX_LOAD_U32((((uint32_t)((0x820A07E0U) + (uint32_t)(((int32_t)0x28ULL)))))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x824CF528
 extern "C" void sub_824CF528(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -2694,6 +3247,33 @@ extern "C" void sub_824CF528(PPCContext& __restrict ctx, uint8_t* base) {
   {
     { ctx.f1.f64 = sw_lfs(REX_LOAD_U32(((uint32_t)((a0_p) + (uint32_t)(((int32_t)0x1CULL)) * 4u)))); return; }
   }
+}
+// Guest address 0x824D39E8
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_824D39E8(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_824D39E8(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 96u;  // original frame: stwu r1,-96(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v1_self = a0_arg0;
+    uint32_t v2_ptr;
+    if (sw_feq(sw_lfs(REX_LOAD_U32(((uint32_t)((v1_self) + 152u)))), sw_lfs(REX_LOAD_U32(((uint32_t)((0x820A07E0U) + 44u))))))
+    {
+      (void)((v2_ptr = (uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((v1_self) + 76u)))))));
+      if (((uint8_t)(((uint32_t)(v2_ptr)) != ((uint32_t)(((uint32_t)(((int32_t)0x0ULL))))))))
+      {
+        REX_STORE_U32(((uint32_t)((v1_self) + 152u)), sw_stfs(({ uint32_t _c1 = v2_ptr; uint32_t _f2 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v2_ptr) + 0u))))) + (uint32_t)(((int32_t)0x4CULL)) * 4u)))); ctx.r3.u64 = (uint64_t)_c1; ctx.ctr.u64 = _f2; ctx.lr = 0x824D3A30u; REX_CALL_INDIRECT_FUNC(_f2); ctx.fpscr.DisableFlushMode(); ctx.f1.f64; })));
+      }
+    }
+    { double _rv = sw_lfs(REX_LOAD_U32(((uint32_t)((v1_self) + 152u)))); ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.f1.f64 = _rv; return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
 // Guest address 0x824D3ED8
 extern "C" void sub_824D3ED8(PPCContext& __restrict ctx, uint8_t* base) {
@@ -2736,6 +3316,40 @@ extern "C" void sub_824D7E10(PPCContext& __restrict ctx, uint8_t* base) {
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
+// Guest address 0x824D8848
+extern "C" void sub_824D8848(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  uint32_t a1_p = (uint32_t)ctx.r4.u64;
+  {
+    uint32_t v2_q = (((uint32_t)((a1_p) + (uint32_t)(((int32_t)0x4F4ULL)))));
+    uint32_t v3_w = ((uint32_t)REX_LOAD_U32(v2_q));
+    if (((uint8_t)(((uint32_t)((((uint32_t)(((uint32_t)(v3_w)) & ((uint32_t)(((uint32_t)0x80000ULL)))))))) == ((uint32_t)(((uint32_t)(((int32_t)0x0ULL))))))))
+    {
+      int32_t v4_flag = (((sw_fgt(sw_lfs(REX_LOAD_U32((((uint32_t)((a1_p) + (uint32_t)(((int32_t)0x484ULL))))))), sw_lfs(REX_LOAD_U32(((uint32_t)((0x820A07E0U) + (uint32_t)(((int32_t)0xBULL)) * 4u))))))) ? (int32_t)(((int32_t)0x1ULL)) : (int32_t)(((int32_t)0x0ULL)));
+      REX_STORE_U32(v2_q, (uint32_t)(uint32_t)(((uint32_t)(((uint32_t)((((uint32_t)(((uint32_t)(v3_w)) & ((uint32_t)(((uint32_t)~(uint32_t)(((uint32_t)0x100000ULL)))))))))) | ((uint32_t)((((uint32_t)(((uint32_t)(((uint32_t)((sw_shls32((int32_t)(v4_flag), (uint32_t)(((int32_t)0x14ULL)))))))) & ((uint32_t)(((uint32_t)0x100000ULL))))))))))));
+    }
+  }
+}
+// Guest address 0x824D8C40
+extern "C" void sub_824D8C40(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  {
+    uint32_t v0_obj = ((uint32_t)REX_LOAD_U32(0x83988DE8U));
+    if (((uint8_t)((((uint8_t)(((uint32_t)(v0_obj)) != ((uint32_t)(((uint32_t)(((int32_t)0x0ULL)))))))) && (((uint8_t)(((uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((v0_obj) + 1200u)))))) != ((uint32_t)(((uint32_t)(((int32_t)0x0ULL)))))))))))
+    {
+      uint32_t v1_rec = ((uint32_t)REX_LOAD_U32(((uint32_t)((v0_obj) + 1200u))));
+      if (((uint8_t)!sw_fgt(sw_fabs(sw_lfs(REX_LOAD_U32(((uint32_t)((v1_rec) + 68u))))), sw_lfs(REX_LOAD_U32(((uint32_t)((0x820A07E0U) + 44u)))))))
+      {
+        REX_STORE_U32(((uint32_t)((v1_rec) + 68u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((0x820A07E0U) + 180u))))));
+      }
+      { ctx.f1.f64 = sw_lfs(REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v0_obj) + 1200u))))) + 68u)))); return; }
+    }
+    { ctx.f1.f64 = sw_lfs(REX_LOAD_U32(((uint32_t)((0x820A07E0U) + 180u)))); return; }
+  }
+}
 // Guest address 0x824DB5C0
 extern "C" void sub_824DB5C0(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -2749,6 +3363,36 @@ extern "C" void sub_824DB5C0(PPCContext& __restrict ctx, uint8_t* base) {
     REX_STORE_U32(((uint32_t)((v2_self) + 72u)), sw_stfs(v3_a));
     REX_STORE_U32(((uint32_t)((v2_self) + 76u)), sw_stfs(v4_b));
   }
+}
+// Guest address 0x824E0208
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_824E0208(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_824E0208(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_arg0__raw = ctx.r3.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 96u;  // original frame: stwu r1,-96(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v1_vt = ((uint32_t)REX_LOAD_U32(a0_arg0));
+    double v2_value;
+    if (((uint8_t)(((uint32_t)(((uint32_t)REX_LOAD_U32((((uint32_t)((a0_arg0) + (uint32_t)(((int32_t)0x48ULL))))))))) != ((uint32_t)(((uint32_t)(((int32_t)0x0ULL))))))))
+    {
+      (void)(({ uint32_t _c1 = a0_arg0; uint32_t _f2 = ((uint32_t)REX_LOAD_U32(((uint32_t)((v1_vt) + (uint32_t)(sw_divs32((int32_t)(((int32_t)0x140ULL)), (int32_t)(((int32_t)0x4ULL)))) * 4u)))); ctx.r3.u64 = a0_arg0__raw; ctx.ctr.u64 = _f2; ctx.lr = 0x824E0238u; REX_CALL_INDIRECT_FUNC(_f2); ctx.fpscr.DisableFlushMode(); (void)0; }));
+      (void)((v2_value = (sw_lfs(REX_LOAD_U32(((uint32_t)((0x820A07E0U) + (uint32_t)(((int32_t)0xAULL)) * 4u)))))));
+    }
+    else
+    {
+      (void)((v2_value = (sw_lfs(REX_LOAD_U32(((uint32_t)((0x820A07E0U) + (uint32_t)(((int32_t)0xAULL)) * 4u)))))));
+    }
+    REX_STORE_U32((((uint32_t)((a0_arg0) + (uint32_t)(((int32_t)0x3CULL))))), sw_stfs(v2_value));
+    { int32_t _rv = ((int32_t)0x0ULL); ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(_rv); return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
 // Guest address 0x824E07F0
 extern "C" void sub_824E07F0(PPCContext& __restrict ctx, uint8_t* base) {
@@ -2957,6 +3601,22 @@ extern "C" void sub_824FE2C0(PPCContext& __restrict ctx, uint8_t* base) {
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
+// Guest address 0x824FE378
+extern "C" void sub_824FE378(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_a = (uint32_t)ctx.r3.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v1_p = ((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x8ULL))));
+    (void)(({ uint32_t _c1 = v1_p; ctx.r3.u64 = (uint64_t)_c1; ctx.lr = 0x824FE39Cu; sub_82503F18(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    (void)(({ uint32_t _c2 = v1_p; double _c3 = sw_lfs(REX_LOAD_U32((((uint32_t)((0x820A07E0U) + (uint32_t)(((int32_t)0x2CULL))))))); ctx.r3.u64 = (uint64_t)_c2; ctx.f1.f64 = _c3; ctx.lr = 0x824FE3B0u; sub_8229E760(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    (void)(({ uint32_t _t4 = ((((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x4ULL)))))); uint32_t _t5 = (uint32_t)REX_LOAD_U32(_t4); uint32_t _t6 = (uint32_t)((uint32_t)(((uint32_t)(_t5)) | ((uint32_t)(((uint32_t)0x40000000ULL))))); REX_STORE_U32(_t4, (uint32_t)_t6); _t6; }));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x824FE3D8
 extern "C" void sub_824FE3D8(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -2966,13 +3626,13 @@ extern "C" void sub_824FE3D8(PPCContext& __restrict ctx, uint8_t* base) {
   ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
   REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
   {
-    int32_t v1_temp_r29;
-    uint32_t v2_temp_r30;
-    (void)((v2_temp_r30 = (uint32_t)(((uint32_t)((a0_arg0) + (uint32_t)(((int32_t)0x8ULL)))))));
-    (void)((v1_temp_r29 = (int32_t)(({ uint32_t _c1 = v2_temp_r30; ctx.r3.u64 = (uint64_t)_c1; ctx.lr = 0x824FE3F4u; sub_82504390(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; }))));
-    (void)(({ uint32_t _c2 = v2_temp_r30; double _c3 = sw_lfs(REX_LOAD_U32((((uint32_t)((((uint32_t)(0x820A07E0U))) + (uint32_t)(((int32_t)0x2CULL))))))); ctx.r3.u64 = (uint64_t)_c2; ctx.f1.f64 = _c3; ctx.lr = 0x824FE40Cu; sub_8229E760(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; }));
+    int32_t v1_tmp1;
+    uint32_t v2_tmp2;
+    (void)((v2_tmp2 = (uint32_t)(((uint32_t)((a0_arg0) + (uint32_t)(((int32_t)0x8ULL)))))));
+    (void)((v1_tmp1 = (int32_t)(({ uint32_t _c1 = v2_tmp2; ctx.r3.u64 = (uint64_t)_c1; ctx.lr = 0x824FE3F4u; sub_82504390(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; }))));
+    (void)(({ uint32_t _c2 = v2_tmp2; double _c3 = sw_lfs(REX_LOAD_U32((((uint32_t)((((uint32_t)(0x820A07E0U))) + (uint32_t)(((int32_t)0x2CULL))))))); ctx.r3.u64 = (uint64_t)_c2; ctx.f1.f64 = _c3; ctx.lr = 0x824FE40Cu; sub_8229E760(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; }));
     (void)(({ uint32_t _t4 = ((((uint32_t)((a0_arg0) + (uint32_t)(((int32_t)0x4ULL)))))); uint32_t _t5 = (uint32_t)REX_LOAD_U32(_t4); uint32_t _t6 = (uint32_t)((uint32_t)(((uint32_t)(_t5)) | ((uint32_t)(((uint32_t)0x40000000ULL))))); REX_STORE_U32(_t4, (uint32_t)_t6); _t6; }));
-    { int32_t _rv = v1_temp_r29; ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(_rv); return; } }
+    { int32_t _rv = v1_tmp1; ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(_rv); return; } }
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
@@ -3052,6 +3712,28 @@ extern "C" void sub_824FE920(PPCContext& __restrict ctx, uint8_t* base) {
     uint32_t v2_obj = a0_arg0;
     uint32_t v3_ptr = (((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v2_obj) + 8u))))) + (uint32_t)(((int32_t)((uint32_t)((int32_t)(a1_arg1)) * (uint32_t)((int32_t)(((int32_t)0x20ULL)))))))));
     { ctx.f1.f64 = sw_lfs(REX_LOAD_U32(((uint32_t)((v3_ptr) + 0u)))); return; }
+  }
+}
+// Guest address 0x824FF2B8
+extern "C" void sub_824FF2B8(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  {
+    switch (a1_arg1)
+    {
+      case 0LL:
+        { ctx.f1.f64 = sw_lfs(REX_LOAD_U32(((uint32_t)((a0_arg0) + 8u)))); return; }
+      case 1LL:
+        { ctx.f1.f64 = sw_lfs(REX_LOAD_U32(((uint32_t)((a0_arg0) + 16u)))); return; }
+      case 2LL:
+        { ctx.f1.f64 = sw_lfs(REX_LOAD_U32(((uint32_t)((a0_arg0) + 12u)))); return; }
+      case 3LL:
+        { ctx.f1.f64 = sw_lfs(REX_LOAD_U32(((uint32_t)((a0_arg0) + 20u)))); return; }
+      default:
+        { ctx.f1.f64 = sw_lfs(REX_LOAD_U32(((uint32_t)((a0_arg0) + 8u)))); return; }
+    }
   }
 }
 // Guest address 0x824FF3B0
@@ -3140,6 +3822,24 @@ extern "C" void sub_824FF9C8(PPCContext& __restrict ctx, uint8_t* base) {
     { ctx.f1.f64 = sw_lfs(REX_LOAD_U32(((uint32_t)((((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v2_self) + 8u))))) + (uint32_t)(a1_arg1) * 44u))) + 0u)))); return; }
   }
 }
+// Guest address 0x824FFE48
+extern "C" void sub_824FFE48(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_p = (uint32_t)ctx.r3.u64;
+  int32_t a1_a = (int32_t)ctx.r4.u64;
+  const uint64_t a1_a__raw = ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v2_q = ((uint32_t)((a0_p) + (uint32_t)(((int32_t)0x8ULL))));
+    (void)(({ uint32_t _c1 = v2_q; int32_t _c2 = a1_a; int32_t _c3 = ((int32_t)0x1ULL); ctx.r3.u64 = (uint64_t)_c1; ctx.r4.u64 = a1_a__raw; ctx.r5.s64 = (int64_t)_c3; ctx.lr = 0x824FFE70u; sub_82503E78(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    (void)(({ uint32_t _c4 = v2_q; double _c5 = sw_lfs(REX_LOAD_U32((((uint32_t)((0x820A07E0U) + (uint32_t)(((int32_t)0x2CULL))))))); ctx.r3.u64 = (uint64_t)_c4; ctx.f1.f64 = _c5; ctx.lr = 0x824FFE84u; sub_82503BD8(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    (void)(({ uint32_t _t6 = ((((uint32_t)((a0_p) + (uint32_t)(((int32_t)0x4ULL)))))); uint32_t _t7 = (uint32_t)REX_LOAD_U32(_t6); uint32_t _t8 = (uint32_t)((uint32_t)(((uint32_t)(_t7)) | ((uint32_t)(((uint32_t)0x40000000ULL))))); REX_STORE_U32(_t6, (uint32_t)_t8); _t8; }));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x824FFEA8
 extern "C" void sub_824FFEA8(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -3157,6 +3857,32 @@ extern "C" void sub_824FFEA8(PPCContext& __restrict ctx, uint8_t* base) {
     (void)((v3_flags = (int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v1_self) + 4u)))))));
     REX_STORE_U32(((uint32_t)((v1_self) + 4u)), (uint32_t)(int32_t)(((int32_t)(((int32_t)(v3_flags)) | ((int32_t)(((int32_t)0x40000000ULL)))))));
     { int32_t _rv = v2_result; ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(_rv); return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82501660
+extern "C" void sub_82501660(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  int32_t a0_a = (int32_t)ctx.r3.u64;
+  const uint64_t a0_a__raw = ctx.r3.u64;
+  int32_t a1_b = (int32_t)ctx.r4.u64;
+  int32_t a2_c = (int32_t)ctx.r5.u64;
+  const uint64_t a2_c__raw = ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 128u;  // original frame: stwu r1,-128(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  const uint32_t fp = (uint32_t)sp0 - 128u;  // r1 inside the body; frame objects live at fp+off
+  {
+    double v3_v = sw_lfs(REX_LOAD_U32((((uint32_t)((0x820A07E0U) + (uint32_t)(((int32_t)0x2CULL)))))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), sw_stfs(v3_v));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), sw_stfs(v3_v));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), sw_stfs(v3_v));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), sw_stfs(v3_v));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x4ULL)) * 4u)), sw_stfs(v3_v));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x5ULL)) * 4u)), sw_stfs(v3_v));
+    (void)(({ int32_t _c1 = a0_a; int32_t _c2 = ((int32_t)((uint32_t)((int32_t)(a1_b)) + (uint32_t)((int32_t)(((int32_t)0x50ULL))))); int32_t _c3 = a2_c; uint32_t _c4 = ((uint32_t)(fp + 80)); ctx.r3.u64 = a0_a__raw; ctx.r4.s64 = (int64_t)_c2; ctx.r5.u64 = a2_c__raw; ctx.r6.u64 = (uint64_t)_c4; ctx.lr = 0x825016A4u; sub_82504CD0(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    { int32_t _rv = a0_a; ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(_rv); return; } }
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
@@ -3576,11 +4302,7 @@ extern "C" void sub_82579578(PPCContext& __restrict ctx, uint8_t* base) {
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
 // Guest address 0x8257CD08
-#if defined(KID_RESNAP2_SHADOW)
-extern "C" void kid_resnap2_plain_8257CD08(PPCContext& __restrict ctx, uint8_t* base) {
-#else
 extern "C" void sub_8257CD08(PPCContext& __restrict ctx, uint8_t* base) {
-#endif
 #pragma clang fp contract(off)
   ctx.fpscr.DisableFlushMode();
   uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
@@ -3609,6 +4331,32 @@ extern "C" void sub_825808A8(PPCContext& __restrict ctx, uint8_t* base) {
   {
     { ctx.f1.f64 = sw_lfs(REX_LOAD_U32(((uint32_t)((0x820A07E0U) + 376u)))); return; }
   }
+}
+// Guest address 0x82585AE0
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82585AE0(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82585AE0(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_arg0__raw = ctx.r3.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 96u;  // original frame: stwu r1,-96(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    (void)(({ uint32_t _c1 = a0_arg0; int32_t _c2 = ((int32_t)0x2ULL); ctx.r3.u64 = a0_arg0__raw; ctx.r4.s64 = (int64_t)_c2; ctx.lr = 0x82585AFCu; sub_825858B0(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    REX_STORE_U32(((uint32_t)((a0_arg0) + 0u)), (uint32_t)(uint32_t)(((uint32_t)(0x82140D5CU))));
+    (void)(({ uint32_t _c3 = a0_arg0; ctx.r3.u64 = a0_arg0__raw; ctx.lr = 0x82585B10u; sub_82585938(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    uint32_t v1_consts = ((uint32_t)(0x820A07E0U));
+    double v2_v = sw_lfs(REX_LOAD_U32(((uint32_t)((v1_consts) + 44u))));
+    REX_STORE_U32(((uint32_t)((a0_arg0) + 116u)), sw_stfs(v2_v));
+    REX_STORE_U32(((uint32_t)((a0_arg0) + 112u)), sw_stfs(v2_v));
+    REX_STORE_U32(((uint32_t)((a0_arg0) + 108u)), sw_stfs(v2_v));
+    { uint32_t _rv = a0_arg0; ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.u64 = (uint64_t)(uint32_t)(uint32_t)(_rv); return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
 // Guest address 0x82585B40
 extern "C" void sub_82585B40(PPCContext& __restrict ctx, uint8_t* base) {
@@ -3687,6 +4435,25 @@ extern "C" void sub_825947E0(PPCContext& __restrict ctx, uint8_t* base) {
     { ctx.f1.f64 = v1_ret; return; }
   }
 }
+// Guest address 0x8259B7B8
+extern "C" void sub_8259B7B8(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  int32_t a1_arg1 = (int32_t)ctx.r4.u64;
+  const uint64_t a1_arg1__raw = ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    double v2_temp_f20;
+    (void)((v2_temp_f20 = (({ int32_t _c1 = ((int32_t)((uint32_t)((int32_t)(a1_arg1)) + (uint32_t)((int32_t)(((int32_t)0x2ULL))))); ctx.r3.s64 = (int64_t)_c1; ctx.lr = 0x8259B7E0u; sub_822CED50(ctx, base); ctx.fpscr.DisableFlushMode(); ctx.f1.f64; }))));
+    REX_STORE_U32(a0_arg0, sw_stfs(({ int32_t _c2 = a1_arg1; ctx.r3.u64 = a1_arg1__raw; ctx.lr = 0x8259B7E0u; sub_822CED50(ctx, base); ctx.fpscr.DisableFlushMode(); ctx.f1.f64; })));
+    REX_STORE_U32((((uint32_t)((a0_arg0) + (uint32_t)(((int32_t)0x1ULL)) * 4u))), sw_stfs(v2_temp_f20));
+    { uint32_t _rv = a0_arg0; ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.u64 = (uint64_t)(uint32_t)(uint32_t)(_rv); return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x8259CA20
 extern "C" void sub_8259CA20(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -3764,6 +4531,42 @@ extern "C" void sub_825A7668(PPCContext& __restrict ctx, uint8_t* base) {
     { ctx.f1.f64 = sw_lfs(REX_LOAD_U32((((uint32_t)((0x820A07E0U) + (uint32_t)(((int32_t)0x2CULL))))))); return; }
   }
 }
+// Guest address 0x825A9320
+extern "C" void sub_825A9320(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_a = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_a__raw = ctx.r3.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 96u;  // original frame: stwu r1,-96(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    (void)(({ uint32_t _c1 = ((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x68ULL)))); double _c2 = sw_lfs(REX_LOAD_U32((((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x9CULL))))))); ctx.r3.u64 = (uint64_t)_c1; ctx.f1.f64 = _c2; ctx.lr = 0x825A9340u; sub_82503BD8(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    (void)(({ uint32_t _c3 = ((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x78ULL)))); double _c4 = sw_lfs(REX_LOAD_U32((((uint32_t)((a0_a) + (uint32_t)(((int32_t)0xA0ULL))))))); ctx.r3.u64 = (uint64_t)_c3; ctx.f1.f64 = _c4; ctx.lr = 0x825A9340u; sub_82503BD8(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    uint32_t v1_obj = ((uint32_t)REX_LOAD_U32(0x83974850U));
+    (void)(({ uint32_t _c5 = v1_obj; int32_t _c6 = ((int32_t)0x24ULL); uint32_t _c7 = a0_a; uint32_t _f8 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(v1_obj))) + (uint32_t)(((int32_t)0x5ULL)) * 4u)))); ctx.r3.u64 = (uint64_t)_c5; ctx.r4.s64 = (int64_t)_c6; ctx.r5.u64 = a0_a__raw; ctx.ctr.u64 = _f8; ctx.lr = 0x825A936Cu; REX_CALL_INDIRECT_FUNC(_f8); ctx.fpscr.DisableFlushMode(); (void)0; }));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x825ABE88
+extern "C" void sub_825ABE88(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_a = (uint32_t)ctx.r3.u64;
+  int32_t a1_i = (int32_t)ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    if (((uint8_t)((((uint8_t)(((int32_t)(a1_i)) >= ((int32_t)(((int32_t)0x0ULL)))))) && (((uint8_t)(((int32_t)(a1_i)) < ((int32_t)(((int32_t)REX_LOAD_U32((((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x6CULL)))))))))))))))
+    {
+      uint32_t v2_p = ((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x68ULL))));
+      (void)(({ uint32_t _c1 = v2_p; ctx.r3.u64 = (uint64_t)_c1; ctx.lr = 0x825ABEC0u; sub_82503F18(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+      (void)(({ uint32_t _c2 = v2_p; double _c3 = sw_lfs(REX_LOAD_U32((((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x78ULL))))))); ctx.r3.u64 = (uint64_t)_c2; ctx.f1.f64 = _c3; ctx.lr = 0x825ABECCu; sub_8229E760(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x825ABFD8
 extern "C" void sub_825ABFD8(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -3777,6 +4580,25 @@ extern "C" void sub_825ABFD8(PPCContext& __restrict ctx, uint8_t* base) {
     (void)(({ uint32_t _c1 = ((uint32_t)((a0_p) + (uint32_t)(((int32_t)0x68ULL)))); double _c2 = sw_lfs(REX_LOAD_U32((((uint32_t)((a0_p) + (uint32_t)(((int32_t)0x78ULL))))))); ctx.r3.u64 = (uint64_t)_c1; ctx.f1.f64 = _c2; ctx.lr = 0x825ABFF8u; sub_8229E760(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
     int32_t v1_obj = ((int32_t)REX_LOAD_U32(0x83974850U));
     (void)(({ int32_t _c3 = v1_obj; int32_t _c4 = ((int32_t)0x24ULL); uint32_t _c5 = a0_p; uint32_t _f6 = ((uint32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((((int32_t)((uint32_t)((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)(v1_obj)))))) + (uint32_t)((int32_t)(((int32_t)0x14ULL)))))))))))); ctx.r3.s64 = (int64_t)_c3; ctx.r4.s64 = (int64_t)_c4; ctx.r5.u64 = a0_p__raw; ctx.ctr.u64 = _f6; ctx.lr = 0x825AC018u; REX_CALL_INDIRECT_FUNC(_f6); ctx.fpscr.DisableFlushMode(); (void)0; }));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x825AC808
+extern "C" void sub_825AC808(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  int32_t a1_idx = (int32_t)ctx.r4.u64;
+  const uint64_t a1_idx__raw = ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    if (((uint8_t)((((uint8_t)(((int32_t)(a1_idx)) >= ((int32_t)(((int32_t)0x0ULL)))))) && (((uint8_t)(((int32_t)(a1_idx)) < ((int32_t)(((int32_t)REX_LOAD_U32((((uint32_t)((a0_self) + (uint32_t)(((int32_t)0x6CULL)))))))))))))))
+    {
+      (void)(({ uint32_t _c1 = ((uint32_t)((a0_self) + (uint32_t)(((int32_t)0x68ULL)))); int32_t _c2 = a1_idx; int32_t _c3 = ((int32_t)0x1ULL); ctx.r3.u64 = (uint64_t)_c1; ctx.r4.u64 = a1_idx__raw; ctx.r5.s64 = (int64_t)_c3; ctx.lr = 0x825AC844u; sub_82503E78(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+      (void)(({ uint32_t _c4 = ((uint32_t)((a0_self) + (uint32_t)(((int32_t)0x68ULL)))); double _c5 = sw_lfs(REX_LOAD_U32((((uint32_t)((a0_self) + (uint32_t)(((int32_t)0x78ULL))))))); ctx.r3.u64 = (uint64_t)_c4; ctx.f1.f64 = _c5; ctx.lr = 0x825AC850u; sub_82503BD8(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    }
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
@@ -3826,6 +4648,24 @@ extern "C" void sub_825ACAC8(PPCContext& __restrict ctx, uint8_t* base) {
     { ctx.f1.f64 = sw_lfs(REX_LOAD_U32((((uint32_t)((0x820A07E0U) + (uint32_t)(((int32_t)0x2CULL))))))); return; }
   }
 }
+// Guest address 0x825ACB88
+extern "C" void sub_825ACB88(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  int32_t a1_index = (int32_t)ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    if (((uint8_t)(((((uint8_t)(((int32_t)(a1_index)) >= ((int32_t)(((int32_t)0x0ULL))))))) && ((((uint8_t)(((int32_t)(a1_index)) < ((int32_t)(((int32_t)REX_LOAD_U32(((((uint32_t)(((a0_arg0)) + (uint32_t)(((int32_t)0x6CULL)))))))))))))))))
+    {
+      (void)(({ uint32_t _c1 = ((uint32_t)(((a0_arg0)) + (uint32_t)(((int32_t)0x68ULL)))); ctx.r3.u64 = (uint64_t)_c1; ctx.lr = 0x825ACBC0u; sub_825B9B98(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+      (void)(({ uint32_t _c2 = ((uint32_t)(((a0_arg0)) + (uint32_t)(((int32_t)0x68ULL)))); double _c3 = sw_lfs(REX_LOAD_U32(((((uint32_t)(((a0_arg0)) + (uint32_t)(((int32_t)0x78ULL)))))))); ctx.r3.u64 = (uint64_t)_c2; ctx.f1.f64 = _c3; ctx.lr = 0x825ACBCCu; sub_825B9868(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x825ACD78
 extern "C" void sub_825ACD78(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -3866,11 +4706,7 @@ extern "C" void sub_825ACE70(PPCContext& __restrict ctx, uint8_t* base) {
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
 // Guest address 0x825AD050
-#if defined(KID_RESNAP2_SHADOW)
-extern "C" void kid_resnap2_plain_825AD050(PPCContext& __restrict ctx, uint8_t* base) {
-#else
 extern "C" void sub_825AD050(PPCContext& __restrict ctx, uint8_t* base) {
-#endif
 #pragma clang fp contract(off)
   ctx.fpscr.DisableFlushMode();
   uint32_t a0_self = (uint32_t)ctx.r3.u64;
@@ -3942,11 +4778,7 @@ extern "C" void sub_825AFB90(PPCContext& __restrict ctx, uint8_t* base) {
   }
 }
 // Guest address 0x825AFC60
-#if defined(KID_RESNAP2_SHADOW)
-extern "C" void kid_resnap2_plain_825AFC60(PPCContext& __restrict ctx, uint8_t* base) {
-#else
 extern "C" void sub_825AFC60(PPCContext& __restrict ctx, uint8_t* base) {
-#endif
 #pragma clang fp contract(off)
   ctx.fpscr.DisableFlushMode();
   uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
@@ -4018,12 +4850,23 @@ extern "C" void sub_825B1490(PPCContext& __restrict ctx, uint8_t* base) {
     { ctx.f1.f64 = sw_lfs(REX_LOAD_U32((((uint32_t)((0x820A07E0U) + (uint32_t)(((int32_t)0x2CULL))))))); return; }
   }
 }
+// Guest address 0x825B1AF8
+extern "C" void sub_825B1AF8(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_table = (uint32_t)ctx.r3.u64;
+  {
+    double v1_result = sw_lfs(REX_LOAD_U32(((uint32_t)((0x820A07E0U) + 44u))));
+    if (((uint8_t)(((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((a0_table) + 128u)))))) != ((int32_t)(((int32_t)0x0ULL))))))
+    {
+      uint32_t v2_entry = ((uint32_t)(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((a0_table) + 124u))))) + (uint32_t)(((int32_t)((uint32_t)((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((a0_table) + 128u)))))) - (uint32_t)((int32_t)(((int32_t)0x1ULL)))))) * 16u))));
+      (void)((v1_result = (sw_rs((sw_lfs(REX_LOAD_U32(((uint32_t)(((((uint32_t)REX_LOAD_U32(((uint32_t)((v2_entry) + 12u)))))) + 152u)))) + sw_lfs(REX_LOAD_U32(((uint32_t)((v2_entry) + 0u)))))))));
+    }
+    { ctx.f1.f64 = v1_result; return; }
+  }
+}
 // Guest address 0x825B3B38
-#if defined(KID_RESNAP2_SHADOW)
-extern "C" void kid_resnap2_plain_825B3B38(PPCContext& __restrict ctx, uint8_t* base) {
-#else
 extern "C" void sub_825B3B38(PPCContext& __restrict ctx, uint8_t* base) {
-#endif
 #pragma clang fp contract(off)
   ctx.fpscr.DisableFlushMode();
   uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
@@ -4056,6 +4899,60 @@ extern "C" void sub_825B4A90(PPCContext& __restrict ctx, uint8_t* base) {
     { ctx.f1.f64 = sw_lfs(REX_LOAD_U32((((uint32_t)((0x820A07E0U) + (uint32_t)(((int32_t)0x2CULL))))))); return; }
   }
 }
+// Guest address 0x825B6428
+extern "C" void sub_825B6428(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  uint32_t a1_p = (uint32_t)ctx.r4.u64;
+  const uint64_t a1_p__raw = ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 144u;  // original frame: stwu r1,-144(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  const uint32_t fp = (uint32_t)sp0 - 144u;  // r1 inside the body; frame objects live at fp+off
+  {
+    (void)(({ uint32_t _c1 = a1_p; uint32_t _c2 = ((uint32_t)REX_LOAD_U32((((uint32_t)((a1_p) + (uint32_t)(((int32_t)0x80ULL))))))); ctx.r3.u64 = a1_p__raw; ctx.r4.u64 = (uint64_t)_c2; ctx.lr = 0x825B6450u; sub_825B5BF8(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    uint32_t v2_obj = ((uint32_t)REX_LOAD_U32((((uint32_t)((a0_self) + (uint32_t)(((int32_t)0x28ULL)))))));
+    uint32_t v3_vt = ((uint32_t)REX_LOAD_U32(v2_obj));
+    uint32_t v4_r = ({ uint32_t _c3 = v2_obj; uint32_t _f4 = ((uint32_t)REX_LOAD_U32(((uint32_t)((v3_vt) + (uint32_t)(sw_divs32((int32_t)(((int32_t)0x124ULL)), (int32_t)(((int32_t)0x4ULL)))) * 4u)))); ctx.r3.u64 = (uint64_t)_c3; ctx.ctr.u64 = _f4; ctx.lr = 0x825B6464u; REX_CALL_INDIRECT_FUNC(_f4); ctx.fpscr.DisableFlushMode(); (uint32_t)ctx.r3.u64; });
+    if (((uint8_t)((v4_r) != 0)))
+    {
+      (void)(({ uint32_t _c5 = ((uint32_t)(fp + 96)); uint32_t _c6 = ((uint32_t)(0x820C3744U)); ctx.r3.u64 = (uint64_t)_c5; ctx.r4.u64 = (uint64_t)_c6; ctx.lr = 0x825B6484u; sub_82260630(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+      (void)(({ uint32_t _c7 = ((uint32_t)(fp + 80)); uint32_t _c8 = ((uint32_t)(0x820C3744U)); ctx.r3.u64 = (uint64_t)_c7; ctx.r4.u64 = (uint64_t)_c8; ctx.lr = 0x825B6490u; sub_82260630(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+      uint32_t v5_vt2 = ((uint32_t)REX_LOAD_U32(v4_r));
+      double v6_f = sw_lfs(REX_LOAD_U32((((uint32_t)((((uint32_t)(0x820A07E0U))) + (uint32_t)(((int32_t)0x2CULL)))))));
+      (void)(({ uint32_t _c9 = v4_r; int32_t _c10 = ((int32_t)0x1ULL); uint32_t _c11 = ((uint32_t)(fp + 80)); uint32_t _c12 = ((uint32_t)(fp + 96)); double _c13 = v6_f; uint32_t _f14 = ((uint32_t)REX_LOAD_U32(((uint32_t)((v5_vt2) + (uint32_t)(sw_divs32((int32_t)(((int32_t)0x2A4ULL)), (int32_t)(((int32_t)0x4ULL)))) * 4u)))); ctx.r3.u64 = (uint64_t)_c9; ctx.r4.s64 = (int64_t)_c10; ctx.r5.u64 = (uint64_t)_c11; ctx.r6.u64 = (uint64_t)_c12; ctx.f1.f64 = _c13; ctx.ctr.u64 = _f14; ctx.lr = 0x825B64BCu; REX_CALL_INDIRECT_FUNC(_f14); ctx.fpscr.DisableFlushMode(); (void)0; }));
+      (void)(({ uint32_t _c15 = ((uint32_t)(fp + 80)); ctx.r3.u64 = (uint64_t)_c15; ctx.lr = 0x825B64C4u; sub_823A84C8(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+      (void)(({ uint32_t _c16 = ((uint32_t)(fp + 96)); ctx.r3.u64 = (uint64_t)_c16; ctx.lr = 0x825B64CCu; sub_823A84C8(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x825B64E8
+extern "C" void sub_825B64E8(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  double a1_f = ctx.f1.f64;
+  uint32_t a2_p = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 128u;  // original frame: stwu r1,-128(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  const uint32_t fp = (uint32_t)sp0 - 128u;  // r1 inside the body; frame objects live at fp+off
+  {
+    uint32_t v3_obj = ((uint32_t)REX_LOAD_U32((((uint32_t)((a2_p) + (uint32_t)(((int32_t)0x28ULL)))))));
+    uint32_t v4_vt = ((uint32_t)REX_LOAD_U32(v3_obj));
+    uint32_t v5_r = ({ uint32_t _c1 = v3_obj; uint32_t _f2 = ((uint32_t)REX_LOAD_U32(((uint32_t)((v4_vt) + (uint32_t)(sw_divs32((int32_t)(((int32_t)0x124ULL)), (int32_t)(((int32_t)0x4ULL)))) * 4u)))); ctx.r3.u64 = (uint64_t)_c1; ctx.ctr.u64 = _f2; ctx.lr = 0x825B6514u; REX_CALL_INDIRECT_FUNC(_f2); ctx.fpscr.DisableFlushMode(); (uint32_t)ctx.r3.u64; });
+    if (((uint8_t)((v5_r) != 0)))
+    {
+      REX_STORE_U32(((uint32_t)(fp + 80)), sw_stfs(sw_lfs(REX_LOAD_U32((((uint32_t)((((uint32_t)(0x820A07E0U))) + (uint32_t)(((int32_t)0x2CULL)))))))));
+      uint32_t v6_vt2 = ((uint32_t)REX_LOAD_U32(v5_r));
+      (void)(({ uint32_t _c3 = ((uint32_t)((a0_self) + (uint32_t)(((int32_t)0x68ULL)))); double _c4 = a1_f; uint32_t _c5 = ((uint32_t)(((uint32_t)(fp + 80)))); ctx.r3.u64 = (uint64_t)_c3; ctx.f1.f64 = _c4; ctx.r5.u64 = (uint64_t)_c5; ctx.lr = 0x825B6544u; sub_8229E5A8(ctx, base); ctx.fpscr.DisableFlushMode(); ctx.f1.f64; }));
+      (void)(({ uint32_t _c6 = v5_r; uint64_t _c7 = ((uint64_t)REX_LOAD_U64((((uint32_t)((a0_self) + (uint32_t)(((int32_t)0x7CULL))))))); uint32_t _f8 = ((uint32_t)REX_LOAD_U32(((uint32_t)((v6_vt2) + (uint32_t)(sw_divs32((int32_t)(((int32_t)0x2B8ULL)), (int32_t)(((int32_t)0x4ULL)))) * 4u)))); ctx.r3.u64 = (uint64_t)_c6; ctx.r4.u64 = (uint64_t)_c7; ctx.ctr.u64 = _f8; ctx.lr = 0x825B6558u; REX_CALL_INDIRECT_FUNC(_f8); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x825B6B10
 extern "C" void sub_825B6B10(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -4070,6 +4967,29 @@ extern "C" void sub_825B6B10(PPCContext& __restrict ctx, uint8_t* base) {
     }
     { ctx.f1.f64 = sw_lfs(REX_LOAD_U32((((uint32_t)((0x820A07E0U) + (uint32_t)(((int32_t)0x2CULL))))))); return; }
   }
+}
+// Guest address 0x825C0520
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_825C0520(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_825C0520(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  int32_t a1_arg1 = (int32_t)ctx.r4.u64;
+  const uint64_t a1_arg1__raw = ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    (void)(({ int32_t _c1 = ((int32_t)(((uint32_t)((a0_arg0) + 44u)))); int32_t _c2 = a1_arg1; int32_t _c3 = ((int32_t)0x1ULL); ctx.r3.s64 = (int64_t)_c1; ctx.r4.u64 = a1_arg1__raw; ctx.r5.s64 = (int64_t)_c3; ctx.lr = 0x825C0544u; sub_82503E78(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; }));
+    (void)(({ int32_t _c4 = ((int32_t)(((uint32_t)((a0_arg0) + 44u)))); double _c5 = sw_lfs(REX_LOAD_U32(((uint32_t)((a0_arg0) + 96u)))); ctx.r3.s64 = (int64_t)_c4; ctx.f1.f64 = _c5; ctx.lr = 0x825C0550u; sub_82503BD8(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; }));
+    (void)(({ int32_t _c6 = ((int32_t)(((uint32_t)((a0_arg0) + 60u)))); int32_t _c7 = a1_arg1; int32_t _c8 = ((int32_t)0x1ULL); ctx.r3.s64 = (int64_t)_c6; ctx.r4.u64 = a1_arg1__raw; ctx.r5.s64 = (int64_t)_c8; ctx.lr = 0x825C0544u; sub_82503E78(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; }));
+    (void)(({ int32_t _c9 = ((int32_t)(((uint32_t)((a0_arg0) + 60u)))); double _c10 = sw_lfs(REX_LOAD_U32(((uint32_t)((a0_arg0) + 100u)))); ctx.r3.s64 = (int64_t)_c9; ctx.f1.f64 = _c10; ctx.lr = 0x825C0550u; sub_82503BD8(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; }));
+    (void)(({ int32_t _c11 = ((int32_t)(((uint32_t)((a0_arg0) + 76u)))); int32_t _c12 = a1_arg1; ctx.r3.s64 = (int64_t)_c11; ctx.r4.u64 = a1_arg1__raw; ctx.lr = 0x825C057Cu; sub_825BA3A8(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; }));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
 // Guest address 0x825C07A0
 extern "C" void sub_825C07A0(PPCContext& __restrict ctx, uint8_t* base) {
@@ -4092,6 +5012,30 @@ extern "C" void sub_825C07A0(PPCContext& __restrict ctx, uint8_t* base) {
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
+// Guest address 0x825C0C18
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_825C0C18(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_825C0C18(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  int32_t a0_arg0 = (int32_t)ctx.r3.u64;
+  double a1_farg0 = ctx.f1.f64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 128u;  // original frame: stwu r1,-128(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  const uint32_t fp = (uint32_t)sp0 - 128u;  // r1 inside the body; frame objects live at fp+off
+  {
+    int32_t v2_temp_r30;
+    (void)((v2_temp_r30 = (int32_t)(({ ctx.lr = 0x825C0C3Cu; sub_825C0E90(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; }))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    (void)(({ int32_t _c1 = ((int32_t)((uint32_t)((int32_t)(a0_arg0)) + (uint32_t)((int32_t)(((int32_t)0x44ULL))))); double _c2 = a1_farg0; uint32_t _c3 = ((uint32_t)(fp + 80)); ctx.r3.s64 = (int64_t)_c1; ctx.f1.f64 = _c2; ctx.r5.u64 = (uint64_t)_c3; ctx.lr = 0x825C0C5Cu; sub_8259E600(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; }));
+    { int32_t _rv = v2_temp_r30; ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(_rv); return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x825C0C80
 extern "C" void sub_825C0C80(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -4111,11 +5055,7 @@ extern "C" void sub_825C0C80(PPCContext& __restrict ctx, uint8_t* base) {
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
 // Guest address 0x825C0CC0
-#if defined(KID_RESNAP2_SHADOW)
-extern "C" void kid_resnap2_plain_825C0CC0(PPCContext& __restrict ctx, uint8_t* base) {
-#else
 extern "C" void sub_825C0CC0(PPCContext& __restrict ctx, uint8_t* base) {
-#endif
 #pragma clang fp contract(off)
   ctx.fpscr.DisableFlushMode();
   uint32_t a0_a = (uint32_t)ctx.r3.u64;
@@ -4352,7 +5292,11 @@ extern "C" void sub_825C1B30(PPCContext& __restrict ctx, uint8_t* base) {
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
 // Guest address 0x825C1B78
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_825C1B78(PPCContext& __restrict ctx, uint8_t* base) {
+#else
 extern "C" void sub_825C1B78(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
 #pragma clang fp contract(off)
   ctx.fpscr.DisableFlushMode();
   uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
@@ -4360,12 +5304,12 @@ extern "C" void sub_825C1B78(PPCContext& __restrict ctx, uint8_t* base) {
   ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
   REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
   {
-    int32_t v1_temp_r29;
-    uint32_t v2_temp_r31;
-    (void)((v2_temp_r31 = (uint32_t)(((uint32_t)((a0_arg0) + (uint32_t)(((int32_t)0x2CULL)))))));
-    (void)((v1_temp_r29 = (int32_t)(({ uint32_t _c1 = v2_temp_r31; ctx.r3.u64 = (uint64_t)_c1; ctx.lr = 0x825C1B94u; sub_825B9708(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; }))));
-    (void)(({ uint32_t _c2 = v2_temp_r31; double _c3 = sw_lfs(REX_LOAD_U32((((uint32_t)((a0_arg0) + (uint32_t)(((int32_t)0x3CULL))))))); ctx.r3.u64 = (uint64_t)_c2; ctx.f1.f64 = _c3; ctx.lr = 0x825C1BA4u; sub_825B9868(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; }));
-    { int32_t _rv = v1_temp_r29; ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(_rv); return; } }
+    int32_t v1_tmp1;
+    uint32_t v2_tmp2;
+    (void)((v2_tmp2 = (uint32_t)(((uint32_t)((a0_arg0) + (uint32_t)(((int32_t)0x2CULL)))))));
+    (void)((v1_tmp1 = (int32_t)(({ uint32_t _c1 = v2_tmp2; ctx.r3.u64 = (uint64_t)_c1; ctx.lr = 0x825C1B94u; sub_825B9708(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; }))));
+    (void)(({ uint32_t _c2 = v2_tmp2; double _c3 = sw_lfs(REX_LOAD_U32((((uint32_t)((a0_arg0) + (uint32_t)(((int32_t)0x3CULL))))))); ctx.r3.u64 = (uint64_t)_c2; ctx.f1.f64 = _c3; ctx.lr = 0x825C1BA4u; sub_825B9868(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; }));
+    { int32_t _rv = v1_tmp1; ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(_rv); return; } }
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
@@ -4385,6 +5329,37 @@ extern "C" void sub_825C1C08(PPCContext& __restrict ctx, uint8_t* base) {
     (void)(({ uint32_t _c1 = ((uint32_t)(((uint32_t)((v3_self) + 44u)))); double _c2 = sw_lfs(REX_LOAD_U32(((uint32_t)((v3_self) + 60u)))); ctx.r3.u64 = (uint64_t)_c1; ctx.f1.f64 = _c2; ctx.r1.u64 = sp0; ctx.lr = lr0; sub_825B9868(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x825D20E8
+extern "C" void sub_825D20E8(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  {
+    uint32_t v2_self = a0_arg0;
+    uint32_t v3_other = a1_arg1;
+    if (sw_flt(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_self) + 32u)))), sw_lfs(REX_LOAD_U32(((uint32_t)((v3_other) + 32u))))))
+    {
+      { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(((int32_t)(0 - (uint32_t)(((int32_t)0x1ULL))))); return; }
+    }
+    if (sw_fgt(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_self) + 32u)))), sw_lfs(REX_LOAD_U32(((uint32_t)((v3_other) + 32u))))))
+    {
+      { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(((int32_t)0x1ULL)); return; }
+    }
+    if (((uint8_t)((((uint8_t)(((uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((v2_self) + 72u)))))) != ((uint32_t)(((uint32_t)(((int32_t)0x0ULL)))))))) && (((uint8_t)(((uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((v3_other) + 72u)))))) == ((uint32_t)(((uint32_t)(((int32_t)0x0ULL)))))))))))
+    {
+      { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(((int32_t)(0 - (uint32_t)(((int32_t)0x1ULL))))); return; }
+    }
+    if (((uint8_t)(((uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((v2_self) + 72u)))))) == ((uint32_t)(((uint32_t)(((int32_t)0x0ULL))))))))
+    {
+      if (((uint8_t)(((uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((v3_other) + 72u)))))) != ((uint32_t)(((uint32_t)(((int32_t)0x0ULL))))))))
+      {
+        { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(((int32_t)0x1ULL)); return; }
+      }
+    }
+    { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(((int32_t)0x0ULL)); return; }
+  }
 }
 // Guest address 0x825DA8A8
 extern "C" void sub_825DA8A8(PPCContext& __restrict ctx, uint8_t* base) {
@@ -4447,6 +5422,33 @@ extern "C" void sub_825E8998(PPCContext& __restrict ctx, uint8_t* base) {
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
+// Guest address 0x825FD758
+extern "C" void sub_825FD758(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_self__raw = ctx.r3.u64;
+  uint32_t a1_obj = (uint32_t)ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  const uint32_t fp = (uint32_t)sp0 - 112u;  // r1 inside the body; frame objects live at fp+off
+  {
+    if (((uint8_t)(((uint32_t)(a1_obj)) == ((uint32_t)(((uint32_t)(((int32_t)0x0ULL))))))))
+      { int32_t _rv = ((int32_t)0x0ULL); ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(_rv); return; } }
+    double v2_f = sw_lfs(REX_LOAD_U32(((uint32_t)((0x820A07E0U) + 44u))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)((((uint32_t)(fp + 88))) + 0u))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), sw_stfs(v2_f));
+    REX_STORE_U32(((uint32_t)((((uint32_t)((((uint32_t)(fp + 88))) + 0u))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), sw_stfs(v2_f));
+    REX_STORE_U32(((uint32_t)((((uint32_t)((((uint32_t)(fp + 88))) + 0u))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), sw_stfs(v2_f));
+    uint64_t v3_z = sw_shlu64((uint64_t)(((uint64_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)((((uint32_t)(fp + 88))) + 0u))) + (uint32_t)(((int32_t)0x2ULL)) * 4u))))))), (uint32_t)(((int32_t)0x20ULL)));
+    uint32_t v4_obj_view = a1_obj;
+    uint32_t v5_self_view = a0_self;
+    uint64_t v6_field54 = ((uint64_t)REX_LOAD_U64(((uint32_t)((v4_obj_view) + 84u))));
+    uint64_t v7_field5c = sw_shlu64((uint64_t)(((uint64_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((v4_obj_view) + 92u))))))), (uint32_t)(((int32_t)0x20ULL)));
+    { int32_t _rv = ({ uint32_t _c1 = a0_self; uint64_t _c2 = v6_field54; uint64_t _c3 = v7_field5c; uint64_t _c4 = ((uint64_t)REX_LOAD_U64(((uint32_t)((((uint32_t)(fp + 88))) + 0u)))); uint64_t _c5 = v3_z; int32_t _c6 = ((int32_t)0x1ULL); uint32_t _f7 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v5_self_view) + 0u))))) + (uint32_t)(((int32_t)0x5DULL)) * 4u)))); ctx.r3.u64 = a0_self__raw; ctx.r4.u64 = (uint64_t)_c2; ctx.r5.u64 = (uint64_t)_c3; ctx.r6.u64 = (uint64_t)_c4; ctx.r7.u64 = (uint64_t)_c5; ctx.r8.s64 = (int64_t)_c6; ctx.ctr.u64 = _f7; ctx.lr = 0x825FD7C4u; REX_CALL_INDIRECT_FUNC(_f7); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; }); ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(_rv); return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x825FE7A0
 extern "C" void sub_825FE7A0(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -4483,11 +5485,7 @@ extern "C" void sub_82615CA8(PPCContext& __restrict ctx, uint8_t* base) {
   }
 }
 // Guest address 0x8261CB50
-#if defined(KID_RESNAP2_SHADOW)
-extern "C" void kid_resnap2_plain_8261CB50(PPCContext& __restrict ctx, uint8_t* base) {
-#else
 extern "C" void sub_8261CB50(PPCContext& __restrict ctx, uint8_t* base) {
-#endif
 #pragma clang fp contract(off)
   ctx.fpscr.DisableFlushMode();
   uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
@@ -4506,12 +5504,34 @@ extern "C" void sub_8261CB50(PPCContext& __restrict ctx, uint8_t* base) {
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
+// Guest address 0x82629718
+extern "C" void sub_82629718(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v2_obj = a0_arg0;
+    uint32_t v3_src = a1_arg1;
+    REX_STORE_U32(((uint32_t)((v2_obj) + 0u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    REX_STORE_U32(((uint32_t)((v2_obj) + 4u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    REX_STORE_U32(((uint32_t)((v2_obj) + 8u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    REX_STORE_U32(((uint32_t)((((uint32_t)((v2_obj) + 12u))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    REX_STORE_U32(((uint32_t)((((uint32_t)((v2_obj) + 12u))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    REX_STORE_U32(((uint32_t)((((uint32_t)((v2_obj) + 12u))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    REX_STORE_U32(((uint32_t)((v2_obj) + 24u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v3_src) + 24u))))));
+    REX_STORE_U32(((uint32_t)((v2_obj) + 28u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v3_src) + 28u))))));
+    (void)(({ ctx.lr = 0x82629760u; sub_8263C090(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; }));
+    (void)(({ uint32_t _c1 = ((uint32_t)((v2_obj) + 12u)); uint32_t _c2 = ((uint32_t)((v3_src) + 12u)); ctx.r3.u64 = (uint64_t)_c1; ctx.r4.u64 = (uint64_t)_c2; ctx.lr = 0x8262976Cu; sub_82379260(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; }));
+    { uint32_t _rv = a0_arg0; ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.u64 = (uint64_t)(uint32_t)(uint32_t)(_rv); return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x826298A8
-#if defined(KID_RESNAP2_SHADOW)
-extern "C" void kid_resnap2_plain_826298A8(PPCContext& __restrict ctx, uint8_t* base) {
-#else
 extern "C" void sub_826298A8(PPCContext& __restrict ctx, uint8_t* base) {
-#endif
 #pragma clang fp contract(off)
   ctx.fpscr.DisableFlushMode();
   uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
@@ -4553,6 +5573,57 @@ extern "C" void sub_82634880(PPCContext& __restrict ctx, uint8_t* base) {
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
+// Guest address 0x8263CA38
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_8263CA38(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_8263CA38(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    REX_STORE_U32(((uint32_t)((a0_arg0) + 0u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    REX_STORE_U32(((uint32_t)((a0_arg0) + 4u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    REX_STORE_U32(((uint32_t)((a0_arg0) + 8u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    (void)(({ ctx.lr = 0x8263CA68u; sub_82367E18(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    REX_STORE_U32(((uint32_t)((a0_arg0) + 12u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a1_arg1) + 12u))))));
+    REX_STORE_U32(((uint32_t)((a0_arg0) + 16u)), (uint32_t)(uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((a1_arg1) + 16u))))));
+    REX_STORE_U32(((uint32_t)((a0_arg0) + 20u)), (uint32_t)(uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((a1_arg1) + 20u))))));
+    { uint32_t _rv = a0_arg0; ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.u64 = (uint64_t)(uint32_t)(uint32_t)(_rv); return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82649F88
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82649F88(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82649F88(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  int32_t a0_arg0 = (int32_t)ctx.r3.u64;
+  const uint64_t a0_arg0__raw = ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  const uint64_t a1_arg1__raw = ctx.r4.u64;
+  uint32_t a2_arg2 = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    REX_STORE_U32(((uint32_t)((a1_arg1) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a2_arg2) + (uint32_t)(((int32_t)0x0ULL)) * 4u))))));
+    REX_STORE_U32(((uint32_t)((a1_arg1) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a2_arg2) + (uint32_t)(((int32_t)0x1ULL)) * 4u))))));
+    REX_STORE_U32(((uint32_t)((a1_arg1) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a2_arg2) + (uint32_t)(((int32_t)0x2ULL)) * 4u))))));
+    REX_STORE_U32(((((uint32_t)(((a1_arg1)) + (uint32_t)(((int32_t)0x24ULL)))))), (uint32_t)(int32_t)(({ uint32_t _c1 = a1_arg1; ctx.r3.u64 = a1_arg1__raw; ctx.lr = 0x82649FC4u; sub_82649E80(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; })));
+    (void)(({ int32_t _c2 = a0_arg0; uint32_t _c3 = a1_arg1; ctx.r3.u64 = a0_arg0__raw; ctx.r4.u64 = a1_arg1__raw; ctx.lr = 0x82649FD4u; sub_82649F10(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; }));
+    { int32_t _rv = a0_arg0; ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(_rv); return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x8264BB80
 extern "C" void sub_8264BB80(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -4589,11 +5660,7 @@ extern "C" void sub_82655D10(PPCContext& __restrict ctx, uint8_t* base) {
   }
 }
 // Guest address 0x82657E80
-#if defined(KID_RESNAP2_SHADOW)
-extern "C" void kid_resnap2_plain_82657E80(PPCContext& __restrict ctx, uint8_t* base) {
-#else
 extern "C" void sub_82657E80(PPCContext& __restrict ctx, uint8_t* base) {
-#endif
 #pragma clang fp contract(off)
   ctx.fpscr.DisableFlushMode();
   uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
@@ -4638,11 +5705,7 @@ extern "C" void sub_8265F390(PPCContext& __restrict ctx, uint8_t* base) {
   }
 }
 // Guest address 0x82660698
-#if defined(KID_RESNAP2_SHADOW)
-extern "C" void kid_resnap2_plain_82660698(PPCContext& __restrict ctx, uint8_t* base) {
-#else
 extern "C" void sub_82660698(PPCContext& __restrict ctx, uint8_t* base) {
-#endif
 #pragma clang fp contract(off)
   ctx.fpscr.DisableFlushMode();
   uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
@@ -4762,11 +5825,7 @@ extern "C" void sub_82666D18(PPCContext& __restrict ctx, uint8_t* base) {
   }
 }
 // Guest address 0x8267AFD0
-#if defined(KID_RESNAP2_SHADOW)
-extern "C" void kid_resnap2_plain_8267AFD0(PPCContext& __restrict ctx, uint8_t* base) {
-#else
 extern "C" void sub_8267AFD0(PPCContext& __restrict ctx, uint8_t* base) {
-#endif
 #pragma clang fp contract(off)
   ctx.fpscr.DisableFlushMode();
   uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
@@ -4863,6 +5922,28 @@ extern "C" void sub_826A2C80(PPCContext& __restrict ctx, uint8_t* base) {
     (void)(({ uint32_t _t1 = (((uint32_t)((v1_obj) + 24u))); uint32_t _t2 = (uint32_t)REX_LOAD_U32(_t1); uint32_t _t3 = (uint32_t)((uint32_t)(((uint32_t)(_t2)) | ((uint32_t)(((uint32_t)0x80000000ULL))))); REX_STORE_U32(_t1, (uint32_t)_t3); _t3; }));
   }
 }
+// Guest address 0x826A5C98
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_826A5C98(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_826A5C98(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v1_self = a0_arg0;
+    uint32_t v2_ptr = 0x820A07E0U;
+    double v3_value = sw_rs((sw_rs((double)(int64_t)(({ ctx.lr = 0x826A5CB0u; sub_82DD6478(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; }))) * sw_lfs(REX_LOAD_U32(((uint32_t)((v2_ptr) + 448u))))));
+    double v4_value2 = sw_lfs(REX_LOAD_U32(((uint32_t)((v1_self) + 116u))));
+    REX_STORE_U32(((uint32_t)((v1_self) + 112u)), sw_stfs(sw_rs(std::fma((sw_rs((sw_lfs(REX_LOAD_U32(((uint32_t)((v1_self) + 120u)))) - v4_value2))), v3_value, (v4_value2)))));
+    { uint32_t _rv = ((uint32_t)(((uint32_t)((v1_self) + 112u)))); ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.u64 = (uint64_t)(uint32_t)(uint32_t)(_rv); return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x826B7A40
 extern "C" void sub_826B7A40(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -4917,6 +5998,43 @@ extern "C" void sub_826C34A0(PPCContext& __restrict ctx, uint8_t* base) {
   uint32_t a0_p = (uint32_t)ctx.r3.u64;
   {
     { ctx.f1.f64 = sw_lfs(REX_LOAD_U32(((uint32_t)((a0_p) + (uint32_t)(((int32_t)0x16ULL)) * 4u)))); return; }
+  }
+}
+// Guest address 0x826C6610
+extern "C" void sub_826C6610(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  double a1_arg1 = ctx.f1.f64;
+  double a2_arg2 = ctx.f2.f64;
+  {
+    double v3_value = sw_lfs(REX_LOAD_U32(((uint32_t)((0x820A07E0U) + 44u))));
+    double v4_value2;
+    if (sw_flt(a1_arg1, v3_value))
+    {
+      (void)((v4_value2 = (v3_value)));
+    }
+    else
+    {
+      (void)((v4_value2 = (sw_lfs(REX_LOAD_U32(((uint32_t)((0x820A07E0U) + 40u)))))));
+      if (sw_flt(a1_arg1, v4_value2))
+      {
+        (void)((v4_value2 = (a1_arg1)));
+      }
+    }
+    double v5_value3 = sw_lfs(REX_LOAD_U32(((uint32_t)((a0_arg0) + 72u))));
+    double v6_value4 = sw_rs(sw_fsel(a2_arg2, a2_arg2, v3_value));
+    double v7_value5 = sw_rs((v4_value2 - v5_value3));
+    REX_STORE_U32(((uint32_t)((a0_arg0) + 92u)), sw_stfs(v4_value2));
+    double v8_value6 = sw_fabs(v7_value5);
+    double v9_value7 = sw_rs((v8_value6 * v6_value4));
+    REX_STORE_U32(((uint32_t)((a0_arg0) + 96u)), sw_stfs(v9_value7));
+    if (sw_fgt(v9_value7, v3_value))
+    {
+      { return; }
+    }
+    REX_STORE_U32(((uint32_t)((a0_arg0) + 72u)), sw_stfs(v4_value2));
+    REX_STORE_U32(((uint32_t)((a0_arg0) + 96u)), sw_stfs(v3_value));
   }
 }
 // Guest address 0x826D8408
@@ -4995,11 +6113,7 @@ extern "C" void sub_826D91E8(PPCContext& __restrict ctx, uint8_t* base) {
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
 // Guest address 0x826F6BB0
-#if defined(KID_RESNAP2_SHADOW)
-extern "C" void kid_resnap2_plain_826F6BB0(PPCContext& __restrict ctx, uint8_t* base) {
-#else
 extern "C" void sub_826F6BB0(PPCContext& __restrict ctx, uint8_t* base) {
-#endif
 #pragma clang fp contract(off)
   ctx.fpscr.DisableFlushMode();
   uint32_t a0_self = (uint32_t)ctx.r3.u64;
@@ -5115,11 +6229,7 @@ extern "C" void sub_8274F938(PPCContext& __restrict ctx, uint8_t* base) {
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
 // Guest address 0x827585B8
-#if defined(KID_RESNAP2_SHADOW)
-extern "C" void kid_resnap2_plain_827585B8(PPCContext& __restrict ctx, uint8_t* base) {
-#else
 extern "C" void sub_827585B8(PPCContext& __restrict ctx, uint8_t* base) {
-#endif
 #pragma clang fp contract(off)
   ctx.fpscr.DisableFlushMode();
   uint32_t a0_a = (uint32_t)ctx.r3.u64;
@@ -5290,6 +6400,113 @@ extern "C" void sub_8278F100(PPCContext& __restrict ctx, uint8_t* base) {
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
+// Guest address 0x82790F28
+extern "C" void sub_82790F28(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  int32_t a1_a = (int32_t)ctx.r4.u64;
+  const uint64_t a1_a__raw = ctx.r4.u64;
+  int32_t a2_b = (int32_t)ctx.r5.u64;
+  uint32_t a3_p = (uint32_t)ctx.r6.u64;
+  uint32_t a4_q = (uint32_t)ctx.r7.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 128u;  // original frame: stwu r1,-128(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  const uint32_t fp = (uint32_t)sp0 - 128u;  // r1 inside the body; frame objects live at fp+off
+  {
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + 0u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a4_q) + 0u))))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a4_q) + 4u))))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + 8u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a4_q) + 8u))))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 96))) + 0u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a3_p) + 0u))))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 96))) + 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a3_p) + 4u))))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 96))) + 8u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a3_p) + 8u))))));
+    (void)(({ uint32_t _c1 = ((uint32_t)((a0_self) + (uint32_t)(((int32_t)0x8ULL)))); int32_t _c2 = a1_a; uint32_t _c3 = ((uint32_t)(((uint32_t)((((uint32_t)(fp + 96))) + 0u)))); uint32_t _c4 = ((uint32_t)(((uint32_t)((((uint32_t)(fp + 80))) + 0u)))); ctx.r3.u64 = (uint64_t)_c1; ctx.r4.u64 = a1_a__raw; ctx.r5.u64 = (uint64_t)_c3; ctx.r6.u64 = (uint64_t)_c4; ctx.lr = 0x82790F78u; sub_82794BF8(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x827911E0
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_827911E0(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_827911E0(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  int32_t a0_arg0 = (int32_t)ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  const uint64_t a1_arg1__raw = ctx.r4.u64;
+  uint32_t a2_arg2 = (uint32_t)ctx.r5.u64;
+  const uint64_t a2_arg2__raw = ctx.r5.u64;
+  uint32_t a3_arg3 = (uint32_t)ctx.r6.u64;
+  uint32_t a4_arg4 = (uint32_t)ctx.r7.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 128u;  // original frame: stwu r1,-128(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  const uint32_t fp = (uint32_t)sp0 - 128u;  // r1 inside the body; frame objects live at fp+off
+  {
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a4_arg4) + (uint32_t)(((int32_t)0x0ULL)) * 4u))))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a4_arg4) + (uint32_t)(((int32_t)0x1ULL)) * 4u))))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a4_arg4) + (uint32_t)(((int32_t)0x2ULL)) * 4u))))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x4ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a3_arg3) + (uint32_t)(((int32_t)0x0ULL)) * 4u))))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x5ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a3_arg3) + (uint32_t)(((int32_t)0x1ULL)) * 4u))))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x6ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a3_arg3) + (uint32_t)(((int32_t)0x2ULL)) * 4u))))));
+    (void)(({ int32_t _c1 = ((int32_t)((uint32_t)((int32_t)(a0_arg0)) + (uint32_t)((int32_t)(((int32_t)0x8ULL))))); uint32_t _c2 = a1_arg1; uint32_t _c3 = a2_arg2; uint32_t _c4 = ((uint32_t)(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x4ULL)) * 4u)))); uint32_t _c5 = ((uint32_t)(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)))); ctx.r3.s64 = (int64_t)_c1; ctx.r4.u64 = a1_arg1__raw; ctx.r5.u64 = a2_arg2__raw; ctx.r6.u64 = (uint64_t)_c4; ctx.r7.u64 = (uint64_t)_c5; ctx.lr = 0x82791234u; sub_82794E58(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82794138
+extern "C" void sub_82794138(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  const uint32_t fp = (uint32_t)sp0 - 112u;  // r1 inside the body; frame objects live at fp+off
+  {
+    uint32_t v1_self = a0_arg0;
+    uint32_t v2_ptr;
+    double v3_value;
+    (void)((v2_ptr = (uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((v1_self) + 564u)))))));
+    if (((uint8_t)(((uint32_t)(v2_ptr)) != ((uint32_t)(((uint32_t)(((int32_t)0x0ULL))))))))
+    {
+      (void)(({ uint32_t _c1 = ((uint32_t)(fp + 80)); uint32_t _c2 = v2_ptr; ctx.r3.u64 = (uint64_t)_c1; ctx.r4.u64 = (uint64_t)_c2; ctx.lr = 0x82794160u; sub_822625E0(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+      (void)((v2_ptr = (uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((v1_self) + 564u)))))));
+      (void)((v3_value = (sw_lfs(REX_LOAD_U32(((uint32_t)((v1_self) + 532u)))))));
+      REX_STORE_U32(((uint32_t)((v2_ptr) + 492u)), sw_stfs(v3_value));
+      (void)((v2_ptr = (uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((v1_self) + 564u)))))));
+      REX_STORE_U32(((uint32_t)((v2_ptr) + 488u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v1_self) + 548u))))));
+      (void)(({ uint32_t _c3 = ((uint32_t)(fp + 80)); ctx.r3.u64 = (uint64_t)_c3; ctx.lr = 0x82794180u; sub_822626A0(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82794210
+extern "C" void sub_82794210(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  int32_t a0_arg0 = (int32_t)ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  const uint64_t a1_arg1__raw = ctx.r4.u64;
+  uint32_t a2_arg2 = (uint32_t)ctx.r5.u64;
+  uint32_t a3_arg3 = (uint32_t)ctx.r6.u64;
+  uint32_t a4_arg4 = (uint32_t)ctx.r7.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 128u;  // original frame: stwu r1,-128(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  const uint32_t fp = (uint32_t)sp0 - 128u;  // r1 inside the body; frame objects live at fp+off
+  {
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a4_arg4) + (uint32_t)(((int32_t)0x0ULL)) * 4u))))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a4_arg4) + (uint32_t)(((int32_t)0x1ULL)) * 4u))))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a4_arg4) + (uint32_t)(((int32_t)0x2ULL)) * 4u))))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 96))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a3_arg3) + (uint32_t)(((int32_t)0x0ULL)) * 4u))))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 96))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a3_arg3) + (uint32_t)(((int32_t)0x1ULL)) * 4u))))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 96))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a3_arg3) + (uint32_t)(((int32_t)0x2ULL)) * 4u))))));
+    (void)(({ int32_t _c1 = ((int32_t)((uint32_t)((int32_t)(a0_arg0)) + (uint32_t)((int32_t)(((int32_t)0x8ULL))))); uint32_t _c2 = a1_arg1; uint32_t _c3 = ((uint32_t)(((uint32_t)((((uint32_t)(fp + 96))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)))); uint32_t _c4 = ((uint32_t)(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)))); ctx.r3.s64 = (int64_t)_c1; ctx.r4.u64 = a1_arg1__raw; ctx.r5.u64 = (uint64_t)_c3; ctx.r6.u64 = (uint64_t)_c4; ctx.lr = 0x82794260u; sub_82795198(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; }));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x82794338
 extern "C" void sub_82794338(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -5298,6 +6515,29 @@ extern "C" void sub_82794338(PPCContext& __restrict ctx, uint8_t* base) {
   {
     REX_STORE_U32(0x838E9830U, sw_stfs(a0_arg0));
   }
+}
+// Guest address 0x82796868
+extern "C" void sub_82796868(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  const uint32_t fp = (uint32_t)sp0 - 112u;  // r1 inside the body; frame objects live at fp+off
+  {
+    uint32_t v1_obj;
+    if (((uint8_t)(((uint32_t)(((v1_obj = (uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((a0_arg0) + 568u))))))))) != ((uint32_t)(((uint32_t)(((int32_t)0x0ULL))))))))
+    {
+      (void)(({ uint32_t _c1 = ((uint32_t)(fp + 80)); uint32_t _c2 = v1_obj; ctx.r3.u64 = (uint64_t)_c1; ctx.r4.u64 = (uint64_t)_c2; ctx.lr = 0x82796890u; sub_822625E0(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+      (void)((v1_obj = (uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((a0_arg0) + 568u)))))));
+      REX_STORE_U32(((uint32_t)((v1_obj) + 492u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a0_arg0) + 532u))))));
+      (void)((v1_obj = (uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((a0_arg0) + 568u)))))));
+      REX_STORE_U32(((uint32_t)((v1_obj) + 488u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a0_arg0) + 548u))))));
+      (void)(({ uint32_t _c3 = ((uint32_t)(fp + 80)); ctx.r3.u64 = (uint64_t)_c3; ctx.lr = 0x827968B0u; sub_822626A0(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
 // Guest address 0x82796B58
 extern "C" void sub_82796B58(PPCContext& __restrict ctx, uint8_t* base) {
@@ -5317,6 +6557,46 @@ extern "C" void sub_82796B58(PPCContext& __restrict ctx, uint8_t* base) {
       uint32_t v3_inner = ((uint32_t)REX_LOAD_U32(((uint32_t)((v1_obj) + 520u))));
       REX_STORE_U32(((uint32_t)((v3_inner) + 488u)), sw_stfs(v2_value));
       (void)(({ uint32_t _c3 = ((uint32_t)(fp + 80)); ctx.r3.u64 = (uint64_t)_c3; ctx.lr = 0x82796B94u; sub_822626A0(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82797B80
+extern "C" void sub_82797B80(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  const uint32_t fp = (uint32_t)sp0 - 112u;  // r1 inside the body; frame objects live at fp+off
+  {
+    uint32_t v1_self = a0_arg0;
+    if (((uint8_t)(((uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((v1_self) + 676u)))))) != ((uint32_t)(((uint32_t)(((int32_t)0x0ULL))))))))
+    {
+      (void)(({ uint32_t _c1 = ((uint32_t)(fp + 80)); uint32_t _c2 = ((uint32_t)REX_LOAD_U32(((uint32_t)((v1_self) + 676u)))); ctx.r3.u64 = (uint64_t)_c1; ctx.r4.u64 = (uint64_t)_c2; ctx.lr = 0x82797BA8u; sub_822625E0(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+      REX_STORE_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v1_self) + 676u))))) + 492u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v1_self) + 684u))))));
+      REX_STORE_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v1_self) + 676u))))) + 488u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v1_self) + 680u))))));
+      (void)(({ uint32_t _c3 = ((uint32_t)(fp + 80)); ctx.r3.u64 = (uint64_t)_c3; ctx.lr = 0x82797BC8u; sub_822626A0(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x827AE498
+extern "C" void sub_827AE498(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_a = (uint32_t)ctx.r3.u64;
+  double a1_f = ctx.f1.f64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    if (((uint8_t)(((uint32_t)(((uint32_t)REX_LOAD_U32(0x838D7254U)))) != ((uint32_t)(((uint32_t)(((int32_t)0x0ULL))))))))
+    {
+      (void)(({ ctx.lr = 0x827AE4C8u; sub_82269C58(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+      uint32_t v2_obj = ((uint32_t)REX_LOAD_U32((((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x90ULL)))))));
+      (void)(({ uint32_t _c1 = v2_obj; double _c2 = a1_f; uint32_t _f3 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(v2_obj))) + (uint32_t)(((int32_t)0x53ULL)) * 4u)))); ctx.r3.u64 = (uint64_t)_c1; ctx.f1.f64 = _c2; ctx.ctr.u64 = _f3; ctx.lr = 0x827AE4E0u; REX_CALL_INDIRECT_FUNC(_f3); ctx.fpscr.DisableFlushMode(); (void)0; }));
     }
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
@@ -5401,6 +6681,27 @@ extern "C" void sub_827EC020(PPCContext& __restrict ctx, uint8_t* base) {
     REX_STORE_U32(((uint32_t)((a0_arg0) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a1_arg1) + (uint32_t)(((int32_t)0x18ULL)) * 4u))))));
   }
 }
+// Guest address 0x8285AE00
+extern "C" void sub_8285AE00(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  double a1_arg1 = ctx.f1.f64;
+  uint32_t a2_arg2 = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v3_self = a0_arg0;
+    uint32_t v4_ptr = a2_arg2;
+    uint32_t v5_ptr2 = ({ uint32_t _c1 = ((uint32_t)REX_LOAD_U32(((uint32_t)((v4_ptr) + 84u)))); ctx.r3.u64 = (uint64_t)_c1; ctx.lr = 0x8285AE24u; sub_82855C70(ctx, base); ctx.fpscr.DisableFlushMode(); (uint32_t)ctx.r3.u64; });
+    if (((uint8_t)(((uint32_t)(v5_ptr2)) != ((uint32_t)(((uint32_t)(((int32_t)0x0ULL))))))))
+    {
+      (void)(({ uint32_t _c2 = v5_ptr2; uint32_t _c3 = v3_self; int32_t _c4 = ((int32_t)REX_LOAD_U32(((uint32_t)((v3_self) + 20u)))); double _c5 = a1_arg1; uint32_t _f6 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v5_ptr2) + 0u))))) + (uint32_t)(sw_divs32((int32_t)(((int32_t)0x1A4ULL)), (int32_t)(((int32_t)0x4ULL)))) * 4u)))); ctx.r3.u64 = (uint64_t)_c2; ctx.r4.u64 = (uint64_t)_c3; ctx.r5.s64 = (int64_t)_c4; ctx.f1.f64 = _c5; ctx.ctr.u64 = _f6; ctx.lr = 0x8285AE48u; REX_CALL_INDIRECT_FUNC(_f6); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x82862D38
 extern "C" void sub_82862D38(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -5418,6 +6719,32 @@ extern "C" void sub_82862D38(PPCContext& __restrict ctx, uint8_t* base) {
       REX_STORE_U32(((uint32_t)((v1_obj) + 80u)), sw_stfs(v2_value));
       REX_STORE_U32(((uint32_t)((v1_obj) + 84u)), sw_stfs(v2_value));
     }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82865180
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82865180(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82865180(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_a = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_a__raw = ctx.r3.u64;
+  uint32_t a1_b = (uint32_t)ctx.r4.u64;
+  const uint64_t a1_b__raw = ctx.r4.u64;
+  uint32_t a2_c = (uint32_t)ctx.r5.u64;
+  const uint64_t a2_c__raw = ctx.r5.u64;
+  double a3_f = ctx.f1.f64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 128u;  // original frame: stwu r1,-128(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v4_f1 = ((uint32_t)REX_LOAD_U32((((uint32_t)((((uint32_t)REX_LOAD_U32(a1_b))) + (uint32_t)(((int32_t)0x4CULL)))))));
+    int32_t v5_r = ({ uint32_t _c1 = a1_b; uint32_t _c2 = a0_a; uint32_t _f3 = v4_f1; ctx.r3.u64 = a1_b__raw; ctx.r4.u64 = a0_a__raw; ctx.ctr.u64 = _f3; ctx.lr = 0x828651B8u; REX_CALL_INDIRECT_FUNC(_f3); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; });
+    uint32_t v6_f2 = ((uint32_t)REX_LOAD_U32((((uint32_t)((((uint32_t)REX_LOAD_U32(a0_a))) + (uint32_t)(((int32_t)0x19CULL)))))));
+    (void)(({ uint32_t _c4 = a0_a; uint32_t _c5 = a1_b; uint32_t _c6 = a2_c; double _c7 = a3_f; int32_t _c8 = v5_r; uint32_t _f9 = v6_f2; ctx.r3.u64 = a0_a__raw; ctx.r4.u64 = a1_b__raw; ctx.r5.u64 = a2_c__raw; ctx.f1.f64 = _c7; ctx.r7.s64 = (int64_t)_c8; ctx.ctr.u64 = _f9; ctx.lr = 0x828651DCu; REX_CALL_INDIRECT_FUNC(_f9); ctx.fpscr.DisableFlushMode(); (void)0; }));
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
@@ -5454,6 +6781,30 @@ extern "C" void sub_82872888(PPCContext& __restrict ctx, uint8_t* base) {
     double v9_f = sw_lfs(REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v8_obj) + 0u))))) + 1188u))));
     REX_STORE_U32((((uint32_t)((((uint32_t)((a2_arg2) + (uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((v3_p) + 64u)))))))) + (uint32_t)(((uint32_t)(((uint32_t)(v7_scale)) * ((uint32_t)(((uint32_t)(v6_v)))))))))), sw_stfs(v9_f));
   }
+}
+// Guest address 0x828884C0
+extern "C" void sub_828884C0(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_self__raw = ctx.r3.u64;
+  double a1_f1 = ctx.f1.f64;
+  uint32_t a2_a3 = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v3_p = ((uint32_t)REX_LOAD_U32((((uint32_t)((a0_self) + (uint32_t)(((int32_t)0x40ULL)))))));
+    double v4_f2 = sw_lfs(REX_LOAD_U32((((uint32_t)((v3_p) + (uint32_t)(((int32_t)0x64ULL)))))));
+    uint8_t v5_c = ((uint8_t)REX_LOAD_U8((((uint32_t)((v3_p) + (uint32_t)(((int32_t)0x60ULL)))))));
+    (void)(({ uint32_t _c1 = a0_self; double _c2 = a1_f1; uint8_t _c3 = v5_c; double _c4 = v4_f2; ctx.r3.u64 = a0_self__raw; ctx.f1.f64 = _c2; ctx.r5.u64 = (uint64_t)_c3; ctx.f2.f64 = _c4; ctx.lr = 0x828884ECu; sub_82888560(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    if (((uint8_t)(((uint32_t)(a2_a3)) != ((uint32_t)(((uint32_t)(((int32_t)0x0ULL))))))))
+    {
+      (void)(({ uint32_t _c5 = a0_self; ctx.r3.u64 = a0_self__raw; ctx.lr = 0x828884FCu; sub_828880D0(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+      (void)(({ uint32_t _c6 = a0_self; ctx.r3.u64 = a0_self__raw; ctx.lr = 0x82888504u; sub_82888210(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
 // Guest address 0x8288BC58
 extern "C" void sub_8288BC58(PPCContext& __restrict ctx, uint8_t* base) {
@@ -5497,6 +6848,37 @@ extern "C" void sub_82893FA8(PPCContext& __restrict ctx, uint8_t* base) {
     { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(((int32_t)0x1ULL)); return; }
   }
 }
+// Guest address 0x828A4558
+extern "C" void sub_828A4558(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  uint32_t a2_arg2 = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 128u;  // original frame: stwu r1,-128(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  const uint32_t fp = (uint32_t)sp0 - 128u;  // r1 inside the body; frame objects live at fp+off
+  {
+    uint32_t v3_obj_a = a0_arg0;
+    uint32_t v4_obj = a1_arg1;
+    if (((uint8_t)(((int32_t)(((int32_t)(((uint8_t)REX_LOAD_U8(((uint32_t)((v3_obj_a) + 69u)))))))) == ((int32_t)(((int32_t)0x2ULL))))))
+    {
+      uint32_t v5_value1 = ((uint32_t)REX_LOAD_U32(((uint32_t)((v4_obj) + 212u))));
+      uint32_t v6_tbl = ((uint32_t)REX_LOAD_U32(((uint32_t)((v4_obj) + 68u))));
+      uint32_t v7_value2 = ((uint32_t)REX_LOAD_U32(((uint32_t)((v4_obj) + 208u))));
+      uint32_t v8_value3 = ((uint32_t)REX_LOAD_U32(((uint32_t)((v4_obj) + 64u))));
+      uint16_t v9_value = ((uint16_t)REX_LOAD_U16(((uint32_t)((((uint32_t)((v6_tbl) + 0u))) + (uint32_t)(v5_value1) * 2u))));
+      double v10_value4 = sw_lfs(REX_LOAD_U32(((uint32_t)((v4_obj) + 228u))));
+      uint32_t v11_dst = (((uint32_t)((a2_arg2) + (uint32_t)((((uint32_t)(((uint32_t)(((uint32_t)(((uint32_t)(((uint32_t)(v9_value)))) * ((uint32_t)(v7_value2)))))) + ((uint32_t)(v8_value3)))))))));
+      uint32_t v12_ret = ({ uint32_t _c1 = ((uint32_t)(fp + 80)); uint32_t _c2 = ((uint32_t)(((uint32_t)((v3_obj_a) + 188u)))); double _c3 = v10_value4; int32_t _c4 = ((int32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((v4_obj) + 8u)))))); int32_t _c5 = ((int32_t)0x0ULL); int32_t _c6 = ((int32_t)0x0ULL); ctx.r3.u64 = (uint64_t)_c1; ctx.r4.u64 = (uint64_t)_c2; ctx.f1.f64 = _c3; ctx.r6.s64 = (int64_t)_c4; ctx.r7.s64 = (int64_t)_c5; ctx.r8.s64 = (int64_t)_c6; ctx.lr = 0x828A45BCu; sub_822CD630(ctx, base); ctx.fpscr.DisableFlushMode(); (uint32_t)ctx.r3.u64; });
+      REX_STORE_U32(((uint32_t)((v11_dst) + 0u)), (uint32_t)(uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((v12_ret) + 0u))))));
+      REX_STORE_U32(((uint32_t)((v11_dst) + 4u)), (uint32_t)(uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((v12_ret) + 4u))))));
+      REX_STORE_U32(((uint32_t)((v11_dst) + 8u)), (uint32_t)(uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((v12_ret) + 8u))))));
+    }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x828AA7A8
 extern "C" void sub_828AA7A8(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -5517,12 +6899,31 @@ extern "C" void sub_828AA7A8(PPCContext& __restrict ctx, uint8_t* base) {
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
-// Guest address 0x828C3208
+// Guest address 0x828AA878
 #if defined(KID_RESNAP2_SHADOW)
-extern "C" void kid_resnap2_plain_828C3208(PPCContext& __restrict ctx, uint8_t* base) {
+extern "C" void kid_resnap2_plain_828AA878(PPCContext& __restrict ctx, uint8_t* base) {
 #else
-extern "C" void sub_828C3208(PPCContext& __restrict ctx, uint8_t* base) {
+extern "C" void sub_828AA878(PPCContext& __restrict ctx, uint8_t* base) {
 #endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_self__raw = ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  const uint64_t a1_arg1__raw = ctx.r4.u64;
+  double a2_arg2 = ctx.f1.f64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v3_vf = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((a1_arg1) + 0u))))) + (uint32_t)(((int32_t)0x13ULL)) * 4u))));
+    int32_t v4_result = ({ uint32_t _c1 = a1_arg1; uint32_t _c2 = a0_self; uint32_t _f3 = v3_vf; ctx.r3.u64 = a1_arg1__raw; ctx.r4.u64 = a0_self__raw; ctx.ctr.u64 = _f3; ctx.lr = 0x828AA8B4u; REX_CALL_INDIRECT_FUNC(_f3); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; });
+    (void)(({ uint32_t _c4 = a0_self; uint32_t _c5 = a1_arg1; double _c6 = a2_arg2; int32_t _c7 = v4_result; ctx.r3.u64 = a0_self__raw; ctx.r4.u64 = a1_arg1__raw; ctx.f1.f64 = _c6; ctx.r6.s64 = (int64_t)_c7; ctx.lr = 0x828AA8C8u; sub_828AA6F8(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x828C3208
+extern "C" void sub_828C3208(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
   ctx.fpscr.DisableFlushMode();
   uint32_t a0_a = (uint32_t)ctx.r3.u64;
@@ -5601,11 +7002,7 @@ extern "C" void sub_828D5F48(PPCContext& __restrict ctx, uint8_t* base) {
   }
 }
 // Guest address 0x828D8C30
-#if defined(KID_RESNAP2_SHADOW)
-extern "C" void kid_resnap2_plain_828D8C30(PPCContext& __restrict ctx, uint8_t* base) {
-#else
 extern "C" void sub_828D8C30(PPCContext& __restrict ctx, uint8_t* base) {
-#endif
 #pragma clang fp contract(off)
   ctx.fpscr.DisableFlushMode();
   uint32_t a0_a = (uint32_t)ctx.r3.u64;
@@ -5627,6 +7024,31 @@ extern "C" void sub_828D8C30(PPCContext& __restrict ctx, uint8_t* base) {
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
+// Guest address 0x828DD0D8
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_828DD0D8(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_828DD0D8(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  double a1_arg1 = ctx.f1.f64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    if (((uint8_t)((((uint8_t)(((int32_t)(((int32_t)(((uint8_t)REX_LOAD_U8(((uint32_t)((a0_arg0) + 0u)))))))) == ((int32_t)(((int32_t)0x4ULL)))))) || (((uint8_t)(((int32_t)(((int32_t)(((uint8_t)REX_LOAD_U8(((uint32_t)((a0_arg0) + 0u)))))))) == ((int32_t)(((int32_t)0x6ULL)))))))))
+    {
+      (void)(({ int32_t _c1 = ((int32_t)REX_LOAD_U32(((uint32_t)((a0_arg0) + 8u)))); ctx.r3.s64 = (int64_t)_c1; ctx.lr = 0x828DD110u; sub_822DC520(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    }
+    REX_STORE_U32(((uint32_t)((a0_arg0) + 4u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    REX_STORE_U32(((uint32_t)((a0_arg0) + 8u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    REX_STORE_U64((((uint32_t)(((uint32_t)((a0_arg0) + 4u))))), sw_stfd(a1_arg1));
+    REX_STORE_U8(((uint32_t)((a0_arg0) + 0u)), (uint8_t)(uint8_t)(((uint8_t)(((int32_t)0x3ULL)))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x828E4770
 extern "C" void sub_828E4770(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -5636,6 +7058,21 @@ extern "C" void sub_828E4770(PPCContext& __restrict ctx, uint8_t* base) {
   {
     uint32_t v2_obj = a1_arg1;
     { ctx.f1.f64 = sw_lfs(REX_LOAD_U32(((uint32_t)((v2_obj) + 76u)))); return; }
+  }
+}
+// Guest address 0x828F9B40
+extern "C" void sub_828F9B40(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_a = (uint32_t)ctx.r3.u64;
+  uint32_t a1_b = (uint32_t)ctx.r4.u64;
+  {
+    if (((uint8_t)((((uint8_t)((((uint8_t)((((uint8_t)((((uint8_t)!((sw_flt(sw_lfs(REX_LOAD_U32(((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x2CULL)) * 4u)))), sw_lfs(REX_LOAD_U32(((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x0ULL)) * 4u))))))))) && (((uint8_t)!((sw_fgt(sw_lfs(REX_LOAD_U32(((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x2CULL)) * 4u)))), sw_lfs(REX_LOAD_U32(((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x3ULL)) * 4u)))))))))))) && (((uint8_t)!((sw_flt(sw_lfs(REX_LOAD_U32(((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x2DULL)) * 4u)))), sw_lfs(REX_LOAD_U32(((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x1ULL)) * 4u)))))))))))) && (((uint8_t)!((sw_fgt(sw_lfs(REX_LOAD_U32(((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x2DULL)) * 4u)))), sw_lfs(REX_LOAD_U32(((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x4ULL)) * 4u)))))))))))) && (((uint8_t)!((sw_flt(sw_lfs(REX_LOAD_U32(((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x2EULL)) * 4u)))), sw_lfs(REX_LOAD_U32(((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x2ULL)) * 4u))))))))))))
+    {
+      if (((uint8_t)!((sw_fgt(sw_lfs(REX_LOAD_U32(((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x2EULL)) * 4u)))), sw_lfs(REX_LOAD_U32(((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x5ULL)) * 4u)))))))))
+        { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(((int32_t)0x1ULL)); return; }
+    }
+    { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(((int32_t)0x0ULL)); return; }
   }
 }
 // Guest address 0x828FE108
@@ -5695,6 +7132,50 @@ extern "C" void sub_82931F18(PPCContext& __restrict ctx, uint8_t* base) {
     REX_STORE_U32(((uint32_t)((a0_arg0) + 8u)), sw_stfs(v3_value2));
   }
 }
+// Guest address 0x82936310
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82936310(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82936310(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_self__raw = ctx.r3.u64;
+  double a1_arg1 = ctx.f1.f64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v2_ptr = a0_self;
+    if (((uint8_t)((((uint8_t)(((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v2_ptr) + 112u)))))) > ((int32_t)(((int32_t)0x1ULL)))))) && (((uint8_t)(((uint32_t)((((uint32_t)(((uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v2_ptr) + 108u))))) + 56u)))))) & ((uint32_t)(((uint32_t)0x80000000ULL)))))))) != ((uint32_t)(((uint32_t)(((int32_t)0x0ULL)))))))))))
+    {
+      (void)(({ ctx.lr = 0x82936350u; sub_826B0520(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    }
+    (void)(({ uint32_t _c1 = a0_self; double _c2 = a1_arg1; ctx.r3.u64 = a0_self__raw; ctx.f1.f64 = _c2; ctx.lr = 0x8293635Cu; sub_826B0970(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82936490
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82936490(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82936490(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v1_consts = 0x820A07E0U;
+    double v2_t = sw_rs((sw_rs((double)(int64_t)((({ ctx.lr = 0x829364A8u; sub_82DD6478(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; })))) * sw_lfs(REX_LOAD_U32(((uint32_t)((v1_consts) + 448u))))));
+    double v3_v = sw_lfs(REX_LOAD_U32(((uint32_t)((a0_arg0) + 148u))));
+    REX_STORE_U32(((uint32_t)((a0_arg0) + 152u)), sw_stfs(sw_rs((v3_v * v2_t))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x82936560
 extern "C" void sub_82936560(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -5722,6 +7203,58 @@ extern "C" void sub_8293B968(PPCContext& __restrict ctx, uint8_t* base) {
     uint32_t v2_data = ((uint32_t)(0x820A07E0U));
     REX_STORE_U32(((uint32_t)((v1_obj) + 1096u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_data) + 44u))))));
     (void)(({ ctx.r1.u64 = sp0; ctx.lr = lr0; sub_827AA510(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; }));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82942CF0
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82942CF0(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82942CF0(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_arg0__raw = ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  uint32_t a2_arg2 = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  {
+    uint32_t v3_self = a0_arg0;
+    uint32_t v4_ptr1 = a1_arg1;
+    uint32_t v5_ptr2 = a2_arg2;
+    int32_t v6_value = ((int32_t)(((uint16_t)REX_LOAD_U16(((uint32_t)((v5_ptr2) + 4u))))));
+    if (((uint8_t)((((uint8_t)(((int32_t)(v6_value)) < ((int32_t)(((int32_t)0x0ULL)))))) || (((uint8_t)(((int32_t)(v6_value)) >= ((int32_t)(((int32_t)0xFFFFULL)))))))))
+    {
+      (void)((v6_value = (int32_t)(((int32_t)(0 - (uint32_t)(((int32_t)0x1ULL)))))));
+    }
+    if (((uint8_t)((((uint8_t)(((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v4_ptr1) + 4u)))))) == ((int32_t)(((int32_t)0x65ULL)))))) && (((uint8_t)(((int32_t)(v6_value)) != ((int32_t)(((int32_t)(0 - (uint32_t)(((int32_t)0x1ULL))))))))))))
+    {
+      if (((uint8_t)((((uint8_t)(((int32_t)(((int32_t)(((uint8_t)REX_LOAD_U8(((uint32_t)((v3_self) + 112u)))))))) == ((int32_t)(((int32_t)0x3ULL)))))) && ((((uint8_t)(((uint32_t)((((uint32_t)(((uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((v3_self) + 116u)))))) & ((uint32_t)(((uint32_t)0x40000000ULL)))))))) == ((uint32_t)(((uint32_t)(((int32_t)0x0ULL))))))))))))
+      {
+        { ctx.r1.u64 = sp0; ctx.lr = lr0; return; }
+      }
+      uint32_t v7_fn = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v3_self) + 0u))))) + (uint32_t)(sw_divs32((int32_t)(((int32_t)0x18CULL)), (int32_t)(((int32_t)0x4ULL)))) * 4u))));
+      (void)(({ uint32_t _c1 = a0_arg0; int32_t _c2 = v6_value; double _c3 = sw_lfs(REX_LOAD_U32(((uint32_t)((v4_ptr1) + 8u)))); uint32_t _f4 = v7_fn; ctx.r3.u64 = a0_arg0__raw; ctx.r4.s64 = (int64_t)_c2; ctx.f1.f64 = _c3; ctx.ctr.u64 = _f4; ctx.r1.u64 = sp0; ctx.lr = lr0; REX_CALL_INDIRECT_FUNC(_f4); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82959370
+extern "C" void sub_82959370(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_self__raw = ctx.r3.u64;
+  double a1_f = ctx.f1.f64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v2_vt = ((uint32_t)REX_LOAD_U32(a0_self));
+    (void)(({ uint32_t _c1 = a0_self; double _c2 = a1_f; uint32_t _f3 = ((uint32_t)REX_LOAD_U32(((uint32_t)((v2_vt) + (uint32_t)(((int32_t)0x54ULL)) * 4u)))); ctx.r3.u64 = a0_self__raw; ctx.f1.f64 = _c2; ctx.ctr.u64 = _f3; ctx.lr = 0x8295939Cu; REX_CALL_INDIRECT_FUNC(_f3); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    (void)((v2_vt = (uint32_t)(((uint32_t)REX_LOAD_U32(a0_self)))));
+    (void)(({ uint32_t _c4 = a0_self; double _c5 = a1_f; uint32_t _f6 = ((uint32_t)REX_LOAD_U32(((uint32_t)((v2_vt) + (uint32_t)(((int32_t)0x60ULL)) * 4u)))); ctx.r3.u64 = a0_self__raw; ctx.f1.f64 = _c5; ctx.ctr.u64 = _f6; ctx.lr = 0x8295939Cu; REX_CALL_INDIRECT_FUNC(_f6); ctx.fpscr.DisableFlushMode(); (void)0; }));
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
@@ -5764,6 +7297,719 @@ extern "C" void sub_829DDC50(PPCContext& __restrict ctx, uint8_t* base) {
   {
     { ctx.f1.f64 = sw_lfs(REX_LOAD_U32(((uint32_t)((a0_arg0) + 2024u)))); return; }
   }
+}
+// Guest address 0x82A25C38
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82A25C38(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82A25C38(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_arg0__raw = ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  uint32_t a2_arg2 = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v3_self = a0_arg0;
+    uint32_t v4_ptr = a1_arg1;
+    (void)(({ uint32_t _t1 = (((uint32_t)((v4_ptr) + 24u))); int32_t _t2 = (int32_t)REX_LOAD_U32(_t1); int32_t _t3 = (int32_t)((int32_t)((uint32_t)((int32_t)(_t2)) + (uint32_t)((int32_t)(((int32_t)0x1ULL))))); REX_STORE_U32(_t1, (uint32_t)_t3); _t3; }));
+    int32_t v5_value = ({ uint32_t _c4 = a0_arg0; int32_t _c5 = ((int32_t)0x1ULL); uint32_t _f6 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v3_self) + 0u))))) + (uint32_t)(((int32_t)0x50ULL)) * 4u)))); ctx.r3.u64 = a0_arg0__raw; ctx.r4.s64 = (int64_t)_c5; ctx.ctr.u64 = _f6; ctx.lr = 0x82A25C78u; REX_CALL_INDIRECT_FUNC(_f6); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; });
+    REX_STORE_U32(a2_arg2, sw_stfs(sw_lfs(REX_LOAD_U32((((uint32_t)((a0_arg0) + (uint32_t)(((int32_t)((uint32_t)((int32_t)((((int32_t)((uint32_t)((int32_t)(v5_value)) + (uint32_t)((int32_t)(((int32_t)0x14ULL)))))))) * (uint32_t)((int32_t)(((int32_t)0x4ULL)))))))))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82A25CA0
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82A25CA0(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82A25CA0(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_p = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_p__raw = ctx.r3.u64;
+  uint32_t a1_a = (uint32_t)ctx.r4.u64;
+  uint32_t a2_out = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    int32_t v3_n = ((int32_t)REX_LOAD_U32((((uint32_t)((a1_a) + (uint32_t)(((int32_t)0x18ULL)))))));
+    REX_STORE_U32((((uint32_t)((a1_a) + (uint32_t)(((int32_t)0x18ULL))))), (uint32_t)(int32_t)(((int32_t)((uint32_t)((int32_t)(v3_n)) + (uint32_t)((int32_t)(((int32_t)0x1ULL)))))));
+    uint32_t v4_vt = ((uint32_t)REX_LOAD_U32(a0_p));
+    int32_t v5_idx = ({ uint32_t _c1 = a0_p; int32_t _c2 = ((int32_t)0x2ULL); uint32_t _f3 = ((uint32_t)REX_LOAD_U32(((uint32_t)((v4_vt) + (uint32_t)(((int32_t)0x50ULL)) * 4u)))); ctx.r3.u64 = a0_p__raw; ctx.r4.s64 = (int64_t)_c2; ctx.ctr.u64 = _f3; ctx.lr = 0x82A25CE0u; REX_CALL_INDIRECT_FUNC(_f3); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; });
+    REX_STORE_U32(a2_out, sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)(((a0_p)) + (uint32_t)(((int32_t)((uint32_t)((int32_t)(v5_idx)) + (uint32_t)((int32_t)(((int32_t)0x14ULL)))))) * 4u))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82A25D08
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82A25D08(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82A25D08(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_arg0__raw = ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  uint32_t a2_arg2 = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v3_ptr = a1_arg1;
+    uint32_t v4_self = a0_arg0;
+    REX_STORE_U32(((uint32_t)((v3_ptr) + 24u)), (uint32_t)(int32_t)(((int32_t)((uint32_t)((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v3_ptr) + 24u)))))) + (uint32_t)((int32_t)(((int32_t)0x1ULL)))))));
+    int32_t v5_index = ({ uint32_t _c1 = a0_arg0; int32_t _c2 = ((int32_t)0x4ULL); uint32_t _f3 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v4_self) + 0u))))) + (uint32_t)(sw_divs32((int32_t)(((int32_t)0x140ULL)), (int32_t)(((int32_t)0x4ULL)))) * 4u)))); ctx.r3.u64 = a0_arg0__raw; ctx.r4.s64 = (int64_t)_c2; ctx.ctr.u64 = _f3; ctx.lr = 0x82A25D48u; REX_CALL_INDIRECT_FUNC(_f3); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; });
+    REX_STORE_U32(a2_arg2, sw_stfs(sw_lfs(REX_LOAD_U32((((uint32_t)((a0_arg0) + (uint32_t)(((int32_t)((uint32_t)((int32_t)((((int32_t)((uint32_t)((int32_t)(v5_index)) + (uint32_t)((int32_t)(((int32_t)0x14ULL)))))))) * (uint32_t)((int32_t)(((int32_t)0x4ULL)))))))))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82A25D70
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82A25D70(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82A25D70(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_self__raw = ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  uint32_t a2_arg2 = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v3_obj = a0_self;
+    int32_t v4_value = ((int32_t)((uint32_t)((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((a1_arg1) + 24u)))))) + (uint32_t)((int32_t)(((int32_t)0x1ULL)))));
+    REX_STORE_U32(((uint32_t)((a1_arg1) + 24u)), (uint32_t)(int32_t)(v4_value));
+    uint32_t v5_slot = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v3_obj) + 0u))))) + (uint32_t)(((int32_t)0x50ULL)) * 4u))));
+    int32_t v6_index = ({ uint32_t _c1 = a0_self; int32_t _c2 = ((int32_t)0x8ULL); uint32_t _f3 = v5_slot; ctx.r3.u64 = a0_self__raw; ctx.r4.s64 = (int64_t)_c2; ctx.ctr.u64 = _f3; ctx.lr = 0x82A25DB0u; REX_CALL_INDIRECT_FUNC(_f3); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; });
+    REX_STORE_U32(a2_arg2, sw_stfs(sw_lfs(REX_LOAD_U32((((uint32_t)((a0_self) + (uint32_t)(((int32_t)((uint32_t)((int32_t)((((int32_t)((uint32_t)((int32_t)(v6_index)) + (uint32_t)((int32_t)(((int32_t)0x14ULL)))))))) * (uint32_t)((int32_t)(((int32_t)0x4ULL)))))))))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82A25DD8
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82A25DD8(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82A25DD8(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_arg0__raw = ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  uint32_t a2_arg2 = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v3_self = a0_arg0;
+    uint32_t v4_ptr = a1_arg1;
+    int32_t v5_index;
+    int32_t v6_value;
+    REX_STORE_U32(((uint32_t)((v4_ptr) + 24u)), (uint32_t)(int32_t)(((int32_t)((uint32_t)((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v4_ptr) + 24u)))))) + (uint32_t)((int32_t)(((int32_t)0x1ULL)))))));
+    (void)((v5_index = (int32_t)(({ uint32_t _c1 = a0_arg0; int32_t _c2 = ((int32_t)0x10ULL); uint32_t _f3 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v3_self) + 0u))))) + (uint32_t)(((int32_t)0x50ULL)) * 4u)))); ctx.r3.u64 = a0_arg0__raw; ctx.r4.s64 = (int64_t)_c2; ctx.ctr.u64 = _f3; ctx.lr = 0x82A25E18u; REX_CALL_INDIRECT_FUNC(_f3); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; }))));
+    (void)((v6_value = (int32_t)(((int32_t)((uint32_t)((int32_t)(v5_index)) + (uint32_t)((int32_t)(((int32_t)0x14ULL))))))));
+    REX_STORE_U32(a2_arg2, sw_stfs(sw_lfs(REX_LOAD_U32(((((uint32_t)((a0_arg0) + (uint32_t)(((int32_t)((uint32_t)((int32_t)(v6_value)) * (uint32_t)((int32_t)(((int32_t)0x4ULL))))))))))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82A25EA8
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82A25EA8(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82A25EA8(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_arg0__raw = ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  uint32_t a2_arg2 = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    int32_t v3_temp_r3;
+    REX_STORE_U32((((uint32_t)((a1_arg1) + (uint32_t)(((int32_t)0x18ULL))))), (uint32_t)(int32_t)(((int32_t)((uint32_t)((int32_t)(((int32_t)REX_LOAD_U32((((uint32_t)((a1_arg1) + (uint32_t)(((int32_t)0x18ULL))))))))) + (uint32_t)((int32_t)(((int32_t)0x1ULL)))))));
+    (void)((v3_temp_r3 = (int32_t)(({ uint32_t _c1 = a0_arg0; int32_t _c2 = ((int32_t)0x40ULL); uint32_t _f3 = ((uint32_t)(((int32_t)REX_LOAD_U32((((uint32_t)((((uint32_t)REX_LOAD_U32(a0_arg0))) + (uint32_t)(((int32_t)0x140ULL))))))))); ctx.r3.u64 = a0_arg0__raw; ctx.r4.s64 = (int64_t)_c2; ctx.ctr.u64 = _f3; ctx.lr = 0x82A25EE8u; REX_CALL_INDIRECT_FUNC(_f3); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; }))));
+    REX_STORE_U32(a2_arg2, sw_stfs(sw_lfs(REX_LOAD_U32((((uint32_t)((a0_arg0) + (uint32_t)(((int32_t)((uint32_t)((int32_t)((((int32_t)((uint32_t)((int32_t)(v3_temp_r3)) + (uint32_t)((int32_t)(((int32_t)0x14ULL)))))))) * (uint32_t)((int32_t)(((int32_t)0x4ULL)))))))))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82A25F10
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82A25F10(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82A25F10(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_arg0__raw = ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  uint32_t a2_arg2 = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v3_self = a0_arg0;
+    int32_t v4_index;
+    REX_STORE_U32(((uint32_t)((a1_arg1) + 24u)), (uint32_t)(int32_t)(((int32_t)((uint32_t)((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((a1_arg1) + 24u)))))) + (uint32_t)((int32_t)(((int32_t)0x1ULL)))))));
+    (void)((v4_index = (int32_t)(({ uint32_t _c1 = a0_arg0; int32_t _c2 = ((int32_t)0x80ULL); uint32_t _f3 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v3_self) + 0u))))) + (uint32_t)(((int32_t)0x50ULL)) * 4u)))); ctx.r3.u64 = a0_arg0__raw; ctx.r4.s64 = (int64_t)_c2; ctx.ctr.u64 = _f3; ctx.lr = 0x82A25F50u; REX_CALL_INDIRECT_FUNC(_f3); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; }))));
+    REX_STORE_U32(a2_arg2, sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a0_arg0) + (uint32_t)(((int32_t)((uint32_t)((int32_t)(v4_index)) + (uint32_t)((int32_t)(((int32_t)0x14ULL)))))) * 4u))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82A25FE0
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82A25FE0(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82A25FE0(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_self__raw = ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  uint32_t a2_arg2 = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    REX_STORE_U32(((uint32_t)((a1_arg1) + 24u)), (uint32_t)(int32_t)(((int32_t)((uint32_t)((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((a1_arg1) + 24u)))))) + (uint32_t)((int32_t)(((int32_t)0x1ULL)))))));
+    int32_t v3_index = ({ uint32_t _c1 = a0_self; int32_t _c2 = ((int32_t)0x200ULL); uint32_t _f3 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 0u))))) + (uint32_t)(((int32_t)0x50ULL)) * 4u)))); ctx.r3.u64 = a0_self__raw; ctx.r4.s64 = (int64_t)_c2; ctx.ctr.u64 = _f3; ctx.lr = 0x82A26020u; REX_CALL_INDIRECT_FUNC(_f3); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; });
+    REX_STORE_U32(a2_arg2, sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)(((a0_self)) + (uint32_t)(((int32_t)((uint32_t)((int32_t)(v3_index)) + (uint32_t)((int32_t)(((int32_t)0x14ULL)))))) * 4u))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82A26048
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82A26048(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82A26048(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_self__raw = ctx.r3.u64;
+  uint32_t a1_a = (uint32_t)ctx.r4.u64;
+  uint32_t a2_out = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    REX_STORE_U32((((uint32_t)((a1_a) + (uint32_t)(((int32_t)0x18ULL))))), (uint32_t)(int32_t)(((int32_t)((uint32_t)((int32_t)(((int32_t)REX_LOAD_U32((((uint32_t)((a1_a) + (uint32_t)(((int32_t)0x18ULL))))))))) + (uint32_t)((int32_t)(((int32_t)0x1ULL)))))));
+    int32_t v3_idx = ({ uint32_t _c1 = a0_self; int32_t _c2 = ((int32_t)0x400ULL); uint32_t _f3 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(a0_self))) + (uint32_t)(sw_divs32((int32_t)(((int32_t)0x140ULL)), (int32_t)(((int32_t)0x4ULL)))) * 4u)))); ctx.r3.u64 = a0_self__raw; ctx.r4.s64 = (int64_t)_c2; ctx.ctr.u64 = _f3; ctx.lr = 0x82A26088u; REX_CALL_INDIRECT_FUNC(_f3); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; });
+    REX_STORE_U32(a2_out, sw_stfs(sw_lfs(REX_LOAD_U32((((uint32_t)((a0_self) + (uint32_t)(((int32_t)((uint32_t)((int32_t)((((int32_t)((uint32_t)((int32_t)(v3_idx)) + (uint32_t)((int32_t)(((int32_t)0x14ULL)))))))) * (uint32_t)((int32_t)(((int32_t)0x4ULL)))))))))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82A260B0
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82A260B0(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82A260B0(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_a = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_a__raw = ctx.r3.u64;
+  uint32_t a1_b = (uint32_t)ctx.r4.u64;
+  uint32_t a2_out = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    int32_t v3_n = ((int32_t)REX_LOAD_U32((((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x18ULL)))))));
+    int32_t v4_idx;
+    REX_STORE_U32((((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x18ULL))))), (uint32_t)(int32_t)(((int32_t)((uint32_t)((int32_t)(v3_n)) + (uint32_t)((int32_t)(((int32_t)0x1ULL)))))));
+    (void)((v4_idx = (int32_t)(({ uint32_t _c1 = a0_a; int32_t _c2 = ((int32_t)0x800ULL); uint32_t _f3 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(a0_a))) + (uint32_t)(sw_divs32((int32_t)(((int32_t)0x140ULL)), (int32_t)(((int32_t)0x4ULL)))) * 4u)))); ctx.r3.u64 = a0_a__raw; ctx.r4.s64 = (int64_t)_c2; ctx.ctr.u64 = _f3; ctx.lr = 0x82A260F0u; REX_CALL_INDIRECT_FUNC(_f3); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; }))));
+    REX_STORE_U32(a2_out, sw_stfs(sw_lfs(REX_LOAD_U32((((uint32_t)((a0_a) + (uint32_t)(((int32_t)((uint32_t)((int32_t)((((int32_t)((uint32_t)((int32_t)(v4_idx)) + (uint32_t)((int32_t)(((int32_t)0x14ULL)))))))) * (uint32_t)((int32_t)(((int32_t)0x4ULL)))))))))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82A26118
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82A26118(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82A26118(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_arg0__raw = ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  uint32_t a2_arg2 = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v3_self = a0_arg0;
+    uint32_t v4_ptr = a1_arg1;
+    int32_t v5_value = ((int32_t)((uint32_t)((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v4_ptr) + 24u)))))) + (uint32_t)((int32_t)(((int32_t)0x1ULL)))));
+    REX_STORE_U32(((uint32_t)((v4_ptr) + 24u)), (uint32_t)(int32_t)(v5_value));
+    int32_t v6_index = ({ uint32_t _c1 = a0_arg0; int32_t _c2 = ((int32_t)0x1000ULL); uint32_t _f3 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v3_self) + 0u))))) + (uint32_t)(((int32_t)0x50ULL)) * 4u)))); ctx.r3.u64 = a0_arg0__raw; ctx.r4.s64 = (int64_t)_c2; ctx.ctr.u64 = _f3; ctx.lr = 0x82A26158u; REX_CALL_INDIRECT_FUNC(_f3); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; });
+    REX_STORE_U32(a2_arg2, sw_stfs(sw_lfs(REX_LOAD_U32((((uint32_t)((a0_arg0) + (uint32_t)(((int32_t)((uint32_t)((int32_t)((((int32_t)((uint32_t)((int32_t)(v6_index)) + (uint32_t)((int32_t)(((int32_t)0x14ULL)))))))) * (uint32_t)((int32_t)(((int32_t)0x4ULL)))))))))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82A26180
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82A26180(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82A26180(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_p = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_p__raw = ctx.r3.u64;
+  uint32_t a1_q = (uint32_t)ctx.r4.u64;
+  uint32_t a2_out = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    int32_t v3_n = ((int32_t)REX_LOAD_U32((((uint32_t)((a1_q) + (uint32_t)(((int32_t)0x18ULL)))))));
+    REX_STORE_U32((((uint32_t)((a1_q) + (uint32_t)(((int32_t)0x18ULL))))), (uint32_t)(int32_t)(((int32_t)((uint32_t)((int32_t)(v3_n)) + (uint32_t)((int32_t)(((int32_t)0x1ULL)))))));
+    int32_t v4_idx = ({ uint32_t _c1 = a0_p; int32_t _c2 = ((int32_t)0x2000ULL); uint32_t _f3 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(a0_p))) + (uint32_t)(sw_divs32((int32_t)(((int32_t)0x140ULL)), (int32_t)(((int32_t)0x4ULL)))) * 4u)))); ctx.r3.u64 = a0_p__raw; ctx.r4.s64 = (int64_t)_c2; ctx.ctr.u64 = _f3; ctx.lr = 0x82A261C0u; REX_CALL_INDIRECT_FUNC(_f3); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; });
+    REX_STORE_U32(a2_out, sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)(((a0_p)) + (uint32_t)(((int32_t)((uint32_t)((int32_t)(v4_idx)) + (uint32_t)((int32_t)(((int32_t)0x14ULL)))))) * 4u))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82A261E8
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82A261E8(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82A261E8(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_self__raw = ctx.r3.u64;
+  uint32_t a1_a = (uint32_t)ctx.r4.u64;
+  uint32_t a2_out = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    int32_t v3_n = ((int32_t)REX_LOAD_U32((((uint32_t)((a1_a) + (uint32_t)(((int32_t)0x18ULL)))))));
+    REX_STORE_U32((((uint32_t)((a1_a) + (uint32_t)(((int32_t)0x18ULL))))), (uint32_t)(int32_t)(((int32_t)((uint32_t)((int32_t)(v3_n)) + (uint32_t)((int32_t)(((int32_t)0x1ULL)))))));
+    uint32_t v4_vt = ((uint32_t)REX_LOAD_U32(a0_self));
+    int32_t v5_idx = ({ uint32_t _c1 = a0_self; int32_t _c2 = ((int32_t)0x4000ULL); uint32_t _f3 = ((uint32_t)REX_LOAD_U32(((uint32_t)((v4_vt) + (uint32_t)(((int32_t)0x50ULL)) * 4u)))); ctx.r3.u64 = a0_self__raw; ctx.r4.s64 = (int64_t)_c2; ctx.ctr.u64 = _f3; ctx.lr = 0x82A26228u; REX_CALL_INDIRECT_FUNC(_f3); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; });
+    REX_STORE_U32(a2_out, sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a0_self) + (uint32_t)(((int32_t)((uint32_t)((int32_t)(v5_idx)) + (uint32_t)((int32_t)(((int32_t)0x14ULL)))))) * 4u))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82A26250
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82A26250(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82A26250(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_self__raw = ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  uint32_t a2_arg2 = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v3_obj = a0_self;
+    uint32_t v4_state = a1_arg1;
+    int32_t v5_value = ((int32_t)((uint32_t)((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v4_state) + 24u)))))) + (uint32_t)((int32_t)(((int32_t)0x1ULL)))));
+    REX_STORE_U32(((uint32_t)((v4_state) + 24u)), (uint32_t)(int32_t)(v5_value));
+    int32_t v6_index = ({ uint32_t _c1 = a0_self; int32_t _c2 = ((int32_t)0x8000ULL); uint32_t _f3 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v3_obj) + 0u))))) + (uint32_t)(((int32_t)0x50ULL)) * 4u)))); ctx.r3.u64 = a0_self__raw; ctx.r4.s64 = (int64_t)_c2; ctx.ctr.u64 = _f3; ctx.lr = 0x82A26294u; REX_CALL_INDIRECT_FUNC(_f3); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; });
+    REX_STORE_U32(a2_arg2, sw_stfs(sw_lfs(REX_LOAD_U32((((uint32_t)((a0_self) + (uint32_t)(((int32_t)((uint32_t)((int32_t)((((int32_t)((uint32_t)((int32_t)(v6_index)) + (uint32_t)((int32_t)(((int32_t)0x14ULL)))))))) * (uint32_t)((int32_t)(((int32_t)0x4ULL)))))))))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82A262C0
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82A262C0(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82A262C0(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_dst = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_dst__raw = ctx.r3.u64;
+  uint32_t a1_b = (uint32_t)ctx.r4.u64;
+  uint32_t a2_out = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    REX_STORE_U32((((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x18ULL))))), (uint32_t)(int32_t)(((int32_t)((uint32_t)((int32_t)(((int32_t)REX_LOAD_U32((((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x18ULL))))))))) + (uint32_t)((int32_t)(((int32_t)0x1ULL)))))));
+    int32_t v3_n = ({ uint32_t _c1 = a0_dst; int32_t _c2 = ((int32_t)0x10000ULL); uint32_t _f3 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(a0_dst))) + (uint32_t)(sw_divs32((int32_t)(((int32_t)0x140ULL)), (int32_t)(((int32_t)0x4ULL)))) * 4u)))); ctx.r3.u64 = a0_dst__raw; ctx.r4.s64 = (int64_t)_c2; ctx.ctr.u64 = _f3; ctx.lr = 0x82A26300u; REX_CALL_INDIRECT_FUNC(_f3); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; });
+    REX_STORE_U32(a2_out, sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)(((a0_dst)) + (uint32_t)(((int32_t)((uint32_t)((int32_t)(v3_n)) + (uint32_t)((int32_t)(((int32_t)0x14ULL)))))) * 4u))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82A26328
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82A26328(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82A26328(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_self__raw = ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  uint32_t a2_arg2 = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    REX_STORE_U32(((uint32_t)((a1_arg1) + 24u)), (uint32_t)(int32_t)(((int32_t)((uint32_t)((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((a1_arg1) + 24u)))))) + (uint32_t)((int32_t)(((int32_t)0x1ULL)))))));
+    int32_t v3_value = ({ uint32_t _c1 = a0_self; int32_t _c2 = ((int32_t)0x20000ULL); uint32_t _f3 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 0u))))) + (uint32_t)(((int32_t)0x50ULL)) * 4u)))); ctx.r3.u64 = a0_self__raw; ctx.r4.s64 = (int64_t)_c2; ctx.ctr.u64 = _f3; ctx.lr = 0x82A26368u; REX_CALL_INDIRECT_FUNC(_f3); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; });
+    REX_STORE_U32(a2_arg2, sw_stfs(sw_lfs(REX_LOAD_U32((((uint32_t)((a0_self) + (uint32_t)(((int32_t)((uint32_t)((int32_t)((((int32_t)((uint32_t)((int32_t)(v3_value)) + (uint32_t)((int32_t)(((int32_t)0x14ULL)))))))) * (uint32_t)((int32_t)(((int32_t)0x4ULL)))))))))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82A26420
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82A26420(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82A26420(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_self__raw = ctx.r3.u64;
+  uint32_t a1_p = (uint32_t)ctx.r4.u64;
+  uint32_t a2_out = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    REX_STORE_U32((((uint32_t)((a1_p) + (uint32_t)(((int32_t)0x18ULL))))), (uint32_t)(uint32_t)(((uint32_t)(((uint32_t)(((uint32_t)REX_LOAD_U32((((uint32_t)((a1_p) + (uint32_t)(((int32_t)0x18ULL))))))))) + ((uint32_t)(((uint32_t)(((int32_t)0x1ULL)))))))));
+    uint32_t v3_idx = ({ uint32_t _c1 = a0_self; uint32_t _c2 = ((uint32_t)(((int32_t)0x1ULL))); uint32_t _f3 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(a0_self))) + (uint32_t)(sw_divs32((int32_t)((((int32_t)0x140ULL))), (int32_t)(((int32_t)0x4ULL)))) * 4u)))); ctx.r3.u64 = a0_self__raw; ctx.r4.u64 = (uint64_t)_c2; ctx.ctr.u64 = _f3; ctx.lr = 0x82A26460u; REX_CALL_INDIRECT_FUNC(_f3); ctx.fpscr.DisableFlushMode(); (uint32_t)ctx.r3.u64; });
+    REX_STORE_U32(a2_out, sw_stfs(sw_lfs(REX_LOAD_U32((((uint32_t)((a0_self) + (uint32_t)(((uint32_t)(((uint32_t)((((uint32_t)(((uint32_t)(v3_idx)) + ((uint32_t)(((uint32_t)(((int32_t)0x34ULL)))))))))) * ((uint32_t)(((uint32_t)(((int32_t)0x4ULL)))))))))))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82A26558
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82A26558(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82A26558(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  uint32_t a2_arg2 = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v3_self = a0_arg0;
+    int32_t v4_value = ((int32_t)((uint32_t)((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((a1_arg1) + 24u)))))) + (uint32_t)((int32_t)(((int32_t)0x1ULL)))));
+    REX_STORE_U32(((uint32_t)((a1_arg1) + 24u)), (uint32_t)(int32_t)(v4_value));
+    int32_t v5_index = ({ uint32_t _c1 = v3_self; int32_t _c2 = ((int32_t)0x8ULL); uint32_t _f3 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v3_self) + 0u))))) + (uint32_t)(sw_divs32((int32_t)(((int32_t)0x140ULL)), (int32_t)(((int32_t)0x4ULL)))) * 4u)))); ctx.r3.u64 = (uint64_t)_c1; ctx.r4.s64 = (int64_t)_c2; ctx.ctr.u64 = _f3; ctx.lr = 0x82A26598u; REX_CALL_INDIRECT_FUNC(_f3); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; });
+    REX_STORE_U32(a2_arg2, sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a0_arg0) + (uint32_t)(((int32_t)((uint32_t)((int32_t)(v5_index)) + (uint32_t)((int32_t)(((int32_t)0x34ULL)))))) * 4u))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82A26628
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82A26628(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82A26628(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_self__raw = ctx.r3.u64;
+  uint32_t a1_b = (uint32_t)ctx.r4.u64;
+  uint32_t a2_out = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    int32_t v3_n = ((int32_t)REX_LOAD_U32((((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x18ULL)))))));
+    REX_STORE_U32((((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x18ULL))))), (uint32_t)(int32_t)(((int32_t)((uint32_t)((int32_t)(v3_n)) + (uint32_t)((int32_t)(((int32_t)0x1ULL)))))));
+    int32_t v4_r = ({ uint32_t _c1 = a0_self; int32_t _c2 = ((int32_t)0x20ULL); uint32_t _f3 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(a0_self))) + (uint32_t)(sw_divs32((int32_t)(((int32_t)0x140ULL)), (int32_t)(((int32_t)0x4ULL)))) * 4u)))); ctx.r3.u64 = a0_self__raw; ctx.r4.s64 = (int64_t)_c2; ctx.ctr.u64 = _f3; ctx.lr = 0x82A26668u; REX_CALL_INDIRECT_FUNC(_f3); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; });
+    REX_STORE_U32(a2_out, sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a0_self) + (uint32_t)(((int32_t)((uint32_t)((int32_t)(v4_r)) + (uint32_t)((int32_t)(((int32_t)0x34ULL)))))) * 4u))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82A26690
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82A26690(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82A26690(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_a = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_a__raw = ctx.r3.u64;
+  uint32_t a1_b = (uint32_t)ctx.r4.u64;
+  uint32_t a2_out = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    int32_t v3_n = ((int32_t)REX_LOAD_U32((((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x18ULL)))))));
+    REX_STORE_U32((((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x18ULL))))), (uint32_t)(int32_t)(((int32_t)((uint32_t)((int32_t)(v3_n)) + (uint32_t)((int32_t)(((int32_t)0x1ULL)))))));
+    int32_t v4_idx = ({ uint32_t _c1 = a0_a; int32_t _c2 = ((int32_t)0x40ULL); uint32_t _f3 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(a0_a))) + (uint32_t)(((int32_t)0x50ULL)) * 4u)))); ctx.r3.u64 = a0_a__raw; ctx.r4.s64 = (int64_t)_c2; ctx.ctr.u64 = _f3; ctx.lr = 0x82A266D0u; REX_CALL_INDIRECT_FUNC(_f3); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; });
+    REX_STORE_U32(a2_out, sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a0_a) + (uint32_t)(((int32_t)((uint32_t)((int32_t)(v4_idx)) + (uint32_t)((int32_t)(((int32_t)0x34ULL)))))) * 4u))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82A266F8
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82A266F8(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82A266F8(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_self__raw = ctx.r3.u64;
+  uint32_t a1_obj = (uint32_t)ctx.r4.u64;
+  uint32_t a2_out = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    int32_t v3_idx = ((int32_t)REX_LOAD_U32((((uint32_t)((a1_obj) + (uint32_t)(((int32_t)0x18ULL)))))));
+    REX_STORE_U32((((uint32_t)((a1_obj) + (uint32_t)(((int32_t)0x18ULL))))), (uint32_t)(int32_t)(((int32_t)((uint32_t)((int32_t)(v3_idx)) + (uint32_t)((int32_t)(((int32_t)0x1ULL)))))));
+    uint32_t v4_base = ({ uint32_t _c1 = a0_self; int32_t _c2 = ((int32_t)0x80ULL); uint32_t _f3 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(a0_self))) + (uint32_t)(((int32_t)0x50ULL)) * 4u)))); ctx.r3.u64 = a0_self__raw; ctx.r4.s64 = (int64_t)_c2; ctx.ctr.u64 = _f3; ctx.lr = 0x82A26738u; REX_CALL_INDIRECT_FUNC(_f3); ctx.fpscr.DisableFlushMode(); (uint32_t)ctx.r3.u64; });
+    int32_t v5_off = ((int32_t)((uint32_t)((int32_t)(((int32_t)(v4_base)))) + (uint32_t)((int32_t)(((int32_t)0x34ULL)))));
+    REX_STORE_U32(a2_out, sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a0_self) + (uint32_t)(v5_off) * 4u))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82A26760
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82A26760(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82A26760(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_self__raw = ctx.r3.u64;
+  uint32_t a1_a = (uint32_t)ctx.r4.u64;
+  uint32_t a2_out = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    REX_STORE_U32((((uint32_t)((a1_a) + (uint32_t)(((int32_t)0x18ULL))))), (uint32_t)(int32_t)(((int32_t)((uint32_t)((int32_t)(((int32_t)REX_LOAD_U32((((uint32_t)((a1_a) + (uint32_t)(((int32_t)0x18ULL))))))))) + (uint32_t)((int32_t)(((int32_t)0x1ULL)))))));
+    uint32_t v3_f = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(a0_self))) + (uint32_t)(sw_divs32((int32_t)(((int32_t)0x140ULL)), (int32_t)(((int32_t)0x4ULL)))) * 4u))));
+    int32_t v4_idx = ({ uint32_t _c1 = a0_self; int32_t _c2 = ((int32_t)0x100ULL); uint32_t _f3 = v3_f; ctx.r3.u64 = a0_self__raw; ctx.r4.s64 = (int64_t)_c2; ctx.ctr.u64 = _f3; ctx.lr = 0x82A267A0u; REX_CALL_INDIRECT_FUNC(_f3); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; });
+    REX_STORE_U32(a2_out, sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a0_self) + (uint32_t)(((int32_t)((uint32_t)((int32_t)(v4_idx)) + (uint32_t)((int32_t)(((int32_t)0x34ULL)))))) * 4u))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82A267C8
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82A267C8(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82A267C8(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_a = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_a__raw = ctx.r3.u64;
+  uint32_t a1_b = (uint32_t)ctx.r4.u64;
+  uint32_t a2_out = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    int32_t v3_n = ((int32_t)REX_LOAD_U32((((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x18ULL)))))));
+    int32_t v4_idx;
+    REX_STORE_U32((((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x18ULL))))), (uint32_t)(int32_t)(((int32_t)((uint32_t)((int32_t)(v3_n)) + (uint32_t)((int32_t)(((int32_t)0x1ULL)))))));
+    (void)((v4_idx = (int32_t)(({ uint32_t _c1 = a0_a; int32_t _c2 = ((int32_t)0x200ULL); uint32_t _f3 = ((uint32_t)REX_LOAD_U32(((uint32_t)(((((uint32_t)REX_LOAD_U32(a0_a)))) + (uint32_t)(sw_divs32((int32_t)(((int32_t)0x140ULL)), (int32_t)(((int32_t)0x4ULL)))) * 4u)))); ctx.r3.u64 = a0_a__raw; ctx.r4.s64 = (int64_t)_c2; ctx.ctr.u64 = _f3; ctx.lr = 0x82A26808u; REX_CALL_INDIRECT_FUNC(_f3); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; }))));
+    REX_STORE_U32(a2_out, sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a0_a) + (uint32_t)(((int32_t)((uint32_t)((int32_t)(v4_idx)) + (uint32_t)((int32_t)(((int32_t)0x34ULL)))))) * 4u))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82A26830
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82A26830(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82A26830(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_self__raw = ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  uint32_t a2_arg2 = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    int32_t v3_n = ((int32_t)REX_LOAD_U32(((uint32_t)((a1_arg1) + 24u))));
+    REX_STORE_U32(((uint32_t)((a1_arg1) + 24u)), (uint32_t)(int32_t)(((int32_t)((uint32_t)((int32_t)(v3_n)) + (uint32_t)((int32_t)(((int32_t)0x1ULL)))))));
+    int32_t v4_idx = ({ uint32_t _c1 = a0_self; int32_t _c2 = ((int32_t)0x400ULL); uint32_t _f3 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 0u))))) + (uint32_t)(sw_divs32((int32_t)(((int32_t)0x140ULL)), (int32_t)(((int32_t)0x4ULL)))) * 4u)))); ctx.r3.u64 = a0_self__raw; ctx.r4.s64 = (int64_t)_c2; ctx.ctr.u64 = _f3; ctx.lr = 0x82A26870u; REX_CALL_INDIRECT_FUNC(_f3); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; });
+    REX_STORE_U32(a2_arg2, sw_stfs(sw_lfs(REX_LOAD_U32((((uint32_t)((a0_self) + (uint32_t)(((int32_t)((uint32_t)((int32_t)((((int32_t)((uint32_t)((int32_t)(v4_idx)) + (uint32_t)((int32_t)(((int32_t)0x34ULL)))))))) * (uint32_t)((int32_t)(((int32_t)0x4ULL)))))))))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82A26898
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82A26898(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82A26898(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_arg0__raw = ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  uint32_t a2_arg2 = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v3_self = a0_arg0;
+    uint32_t v4_ptr = a1_arg1;
+    int32_t v5_value;
+    double v6_result;
+    REX_STORE_U32(((uint32_t)((v4_ptr) + 24u)), (uint32_t)(int32_t)(((int32_t)((uint32_t)((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v4_ptr) + 24u)))))) + (uint32_t)((int32_t)(((int32_t)0x1ULL)))))));
+    (void)((v5_value = (int32_t)(({ uint32_t _c1 = a0_arg0; int32_t _c2 = ((int32_t)0x800ULL); uint32_t _f3 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v3_self) + 0u))))) + (uint32_t)(sw_divs32((int32_t)(((int32_t)0x140ULL)), (int32_t)(((int32_t)0x4ULL)))) * 4u)))); ctx.r3.u64 = a0_arg0__raw; ctx.r4.s64 = (int64_t)_c2; ctx.ctr.u64 = _f3; ctx.lr = 0x82A268D8u; REX_CALL_INDIRECT_FUNC(_f3); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; }))));
+    (void)((v6_result = (sw_lfs(REX_LOAD_U32((((uint32_t)((a0_arg0) + (uint32_t)(((int32_t)((uint32_t)((int32_t)((((int32_t)((uint32_t)((int32_t)(v5_value)) + (uint32_t)((int32_t)(((int32_t)0x34ULL)))))))) * (uint32_t)((int32_t)(((int32_t)0x4ULL))))))))))))));
+    REX_STORE_U32(a2_arg2, sw_stfs(v6_result));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82A26900
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82A26900(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82A26900(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_a = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_a__raw = ctx.r3.u64;
+  uint32_t a1_b = (uint32_t)ctx.r4.u64;
+  uint32_t a2_out = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    REX_STORE_U32((((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x18ULL))))), (uint32_t)(int32_t)(((int32_t)((uint32_t)((int32_t)(((int32_t)REX_LOAD_U32((((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x18ULL))))))))) + (uint32_t)((int32_t)(((int32_t)0x1ULL)))))));
+    int32_t v3_idx = ({ uint32_t _c1 = a0_a; int32_t _c2 = ((int32_t)0x1000ULL); uint32_t _f3 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(a0_a))) + (uint32_t)(((int32_t)0x50ULL)) * 4u)))); ctx.r3.u64 = a0_a__raw; ctx.r4.s64 = (int64_t)_c2; ctx.ctr.u64 = _f3; ctx.lr = 0x82A26940u; REX_CALL_INDIRECT_FUNC(_f3); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; });
+    REX_STORE_U32(a2_out, sw_stfs(sw_lfs(REX_LOAD_U32((((uint32_t)((a0_a) + (uint32_t)(((int32_t)((uint32_t)((int32_t)((((int32_t)((uint32_t)((int32_t)(v3_idx)) + (uint32_t)((int32_t)(((int32_t)0x34ULL)))))))) * (uint32_t)((int32_t)(((int32_t)0x4ULL)))))))))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82A26968
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82A26968(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82A26968(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_arg0__raw = ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  uint32_t a2_arg2 = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v3_self = a0_arg0;
+    uint32_t v4_ptr = a1_arg1;
+    int32_t v5_value;
+    double v6_result;
+    REX_STORE_U32(((uint32_t)((v4_ptr) + 24u)), (uint32_t)(int32_t)(((int32_t)((uint32_t)((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v4_ptr) + 24u)))))) + (uint32_t)((int32_t)(((int32_t)0x1ULL)))))));
+    (void)((v5_value = (int32_t)(({ uint32_t _c1 = a0_arg0; int32_t _c2 = ((int32_t)0x2000ULL); uint32_t _f3 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v3_self) + 0u))))) + (uint32_t)(sw_divs32((int32_t)(((int32_t)0x140ULL)), (int32_t)(((int32_t)0x4ULL)))) * 4u)))); ctx.r3.u64 = a0_arg0__raw; ctx.r4.s64 = (int64_t)_c2; ctx.ctr.u64 = _f3; ctx.lr = 0x82A269A8u; REX_CALL_INDIRECT_FUNC(_f3); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; }))));
+    (void)((v6_result = (sw_lfs(REX_LOAD_U32((((uint32_t)((a0_arg0) + (uint32_t)(((int32_t)((uint32_t)((int32_t)((((int32_t)((uint32_t)((int32_t)(v5_value)) + (uint32_t)((int32_t)(((int32_t)0x34ULL)))))))) * (uint32_t)((int32_t)(((int32_t)0x4ULL))))))))))))));
+    REX_STORE_U32(a2_arg2, sw_stfs(v6_result));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82A269D0
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82A269D0(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82A269D0(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_p = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_p__raw = ctx.r3.u64;
+  uint32_t a1_b = (uint32_t)ctx.r4.u64;
+  uint32_t a2_out = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    int32_t v3_n = ((int32_t)REX_LOAD_U32((((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x18ULL)))))));
+    int32_t v4_k = ((int32_t)((uint32_t)((int32_t)(v3_n)) + (uint32_t)((int32_t)(((int32_t)0x1ULL)))));
+    REX_STORE_U32((((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x18ULL))))), (uint32_t)(int32_t)(v4_k));
+    uint32_t v5_f = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(a0_p))) + (uint32_t)(sw_divs32((int32_t)(((int32_t)0x140ULL)), (int32_t)(((int32_t)0x4ULL)))) * 4u))));
+    int32_t v6_idx = ({ uint32_t _c1 = a0_p; int32_t _c2 = ((int32_t)0x4000ULL); uint32_t _f3 = v5_f; ctx.r3.u64 = a0_p__raw; ctx.r4.s64 = (int64_t)_c2; ctx.ctr.u64 = _f3; ctx.lr = 0x82A26A10u; REX_CALL_INDIRECT_FUNC(_f3); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; });
+    REX_STORE_U32(a2_out, sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)(((a0_p)) + (uint32_t)(((int32_t)((uint32_t)((int32_t)(v6_idx)) + (uint32_t)((int32_t)(((int32_t)0x34ULL)))))) * 4u))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82A26A38
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82A26A38(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82A26A38(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_arg0__raw = ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  uint32_t a2_arg2 = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v3_self = a0_arg0;
+    int32_t v4_result;
+    REX_STORE_U32(((uint32_t)((a1_arg1) + 24u)), (uint32_t)(int32_t)(((int32_t)((uint32_t)((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((a1_arg1) + 24u)))))) + (uint32_t)((int32_t)(((int32_t)0x1ULL)))))));
+    (void)((v4_result = (int32_t)(({ uint32_t _c1 = a0_arg0; int32_t _c2 = ((int32_t)0x8000ULL); uint32_t _f3 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v3_self) + 0u))))) + (uint32_t)(((int32_t)0x50ULL)) * 4u)))); ctx.r3.u64 = a0_arg0__raw; ctx.r4.s64 = (int64_t)_c2; ctx.ctr.u64 = _f3; ctx.lr = 0x82A26A7Cu; REX_CALL_INDIRECT_FUNC(_f3); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; }))));
+    REX_STORE_U32(a2_arg2, sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a0_arg0) + (uint32_t)(((int32_t)((uint32_t)((int32_t)(v4_result)) + (uint32_t)((int32_t)(((int32_t)0x34ULL)))))) * 4u))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82A26AA8
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82A26AA8(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82A26AA8(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_self__raw = ctx.r3.u64;
+  uint32_t a1_p = (uint32_t)ctx.r4.u64;
+  uint32_t a2_out = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    int32_t v3_n = ((int32_t)REX_LOAD_U32((((uint32_t)((a1_p) + (uint32_t)(((int32_t)0x18ULL)))))));
+    REX_STORE_U32((((uint32_t)((a1_p) + (uint32_t)(((int32_t)0x18ULL))))), (uint32_t)(int32_t)(((int32_t)((uint32_t)((int32_t)(v3_n)) + (uint32_t)((int32_t)(((int32_t)0x1ULL)))))));
+    int32_t v4_idx = ({ uint32_t _c1 = a0_self; int32_t _c2 = ((int32_t)0x10000ULL); uint32_t _f3 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(a0_self))) + (uint32_t)(sw_divs32((int32_t)(((int32_t)0x140ULL)), (int32_t)(((int32_t)0x4ULL)))) * 4u)))); ctx.r3.u64 = a0_self__raw; ctx.r4.s64 = (int64_t)_c2; ctx.ctr.u64 = _f3; ctx.lr = 0x82A26AE8u; REX_CALL_INDIRECT_FUNC(_f3); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; });
+    REX_STORE_U32(a2_out, sw_stfs(sw_lfs(REX_LOAD_U32((((uint32_t)((a0_self) + (uint32_t)((((int32_t)((uint32_t)((int32_t)(v4_idx)) + (uint32_t)((int32_t)(((int32_t)0x34ULL))))))) * 4u)))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
 // Guest address 0x82A2B338
 extern "C" void sub_82A2B338(PPCContext& __restrict ctx, uint8_t* base) {
@@ -5875,6 +8121,42 @@ extern "C" void sub_82A47140(PPCContext& __restrict ctx, uint8_t* base) {
     REX_STORE_U32(a2_arg2, sw_stfs(({ uint32_t _c1 = a0_arg0; uint32_t _c2 = a1_arg1; uint32_t _f3 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v4_self) + 0u))))) + 936u)))); ctx.r3.u64 = a0_arg0__raw; ctx.r4.u64 = a1_arg1__raw; ctx.ctr.u64 = _f3; ctx.lr = 0x82A47170u; REX_CALL_INDIRECT_FUNC(_f3); ctx.fpscr.DisableFlushMode(); ctx.f1.f64; })));
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82A4AAD8
+extern "C" void sub_82A4AAD8(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  int32_t a1_index = (int32_t)ctx.r4.u64;
+  double a2_arg2 = ctx.f1.f64;
+  {
+    uint32_t v3_p = ((uint32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 60u))));
+    (void)(({ uint32_t _t4 = (((uint32_t)((((uint32_t)((v3_p) + (uint32_t)(a1_index) * 68u))) + 8u))); double _t5 = sw_lfs(REX_LOAD_U32(_t4)); double _t6 = sw_rs(std::fma((sw_rs(({ double _t1 = (sw_lfs(REX_LOAD_U32(((uint32_t)((((uint32_t)((v3_p) + (uint32_t)(a1_index) * 68u))) + 36u))))); double _t2 = (sw_lfs(REX_LOAD_U32(((uint32_t)((((uint32_t)((v3_p) + (uint32_t)(a1_index) * 68u))) + 28u))))); double _t3 = _t1 * _t2; _t1 != _t1 ? __builtin_bit_cast(double, __builtin_bit_cast(uint64_t, _t1) | 0x0008000000000000ull) : _t2 != _t2 ? __builtin_bit_cast(double, __builtin_bit_cast(uint64_t, _t2) | 0x0008000000000000ull) : _t3; }))), a2_arg2, (_t5))); REX_STORE_U32(_t4, sw_stfs(_t6)); _t6; }));
+  }
+}
+// Guest address 0x82A4AB00
+extern "C" void sub_82A4AB00(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  int32_t a1_index = (int32_t)ctx.r4.u64;
+  double a2_arg2 = ctx.f1.f64;
+  {
+    uint32_t v3_p = ((uint32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 60u))));
+    (void)(({ uint32_t _t4 = (((uint32_t)((((uint32_t)((v3_p) + (uint32_t)(a1_index) * 68u))) + 8u))); double _t5 = sw_lfs(REX_LOAD_U32(_t4)); double _t6 = sw_rs(std::fma((sw_rs(({ double _t1 = (sw_lfs(REX_LOAD_U32(((uint32_t)((((uint32_t)((v3_p) + (uint32_t)(a1_index) * 68u))) + 36u))))); double _t2 = (sw_lfs(REX_LOAD_U32(((uint32_t)((((uint32_t)((v3_p) + (uint32_t)(a1_index) * 68u))) + 32u))))); double _t3 = _t1 * _t2; _t1 != _t1 ? __builtin_bit_cast(double, __builtin_bit_cast(uint64_t, _t1) | 0x0008000000000000ull) : _t2 != _t2 ? __builtin_bit_cast(double, __builtin_bit_cast(uint64_t, _t2) | 0x0008000000000000ull) : _t3; }))), a2_arg2, (_t5))); REX_STORE_U32(_t4, sw_stfs(_t6)); _t6; }));
+  }
+}
+// Guest address 0x82A4AB28
+extern "C" void sub_82A4AB28(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  int32_t a1_index = (int32_t)ctx.r4.u64;
+  double a2_arg2 = ctx.f1.f64;
+  {
+    uint32_t v3_entries = ((uint32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 60u))));
+    (void)(({ uint32_t _t4 = (((uint32_t)((((uint32_t)((v3_entries) + (uint32_t)(a1_index) * 68u))) + 8u))); double _t5 = sw_lfs(REX_LOAD_U32(_t4)); double _t6 = sw_rs(std::fma((sw_rs(({ double _t1 = (sw_lfs(REX_LOAD_U32(((uint32_t)((((uint32_t)((v3_entries) + (uint32_t)(a1_index) * 68u))) + 40u))))); double _t2 = (sw_lfs(REX_LOAD_U32(((uint32_t)((((uint32_t)((v3_entries) + (uint32_t)(a1_index) * 68u))) + 36u))))); double _t3 = _t1 * _t2; _t1 != _t1 ? __builtin_bit_cast(double, __builtin_bit_cast(uint64_t, _t1) | 0x0008000000000000ull) : _t2 != _t2 ? __builtin_bit_cast(double, __builtin_bit_cast(uint64_t, _t2) | 0x0008000000000000ull) : _t3; }))), a2_arg2, (_t5))); REX_STORE_U32(_t4, sw_stfs(_t6)); _t6; }));
+  }
 }
 // Guest address 0x82A4FCC8
 extern "C" void sub_82A4FCC8(PPCContext& __restrict ctx, uint8_t* base) {
@@ -6017,6 +8299,35 @@ extern "C" void sub_82A5E7E8(PPCContext& __restrict ctx, uint8_t* base) {
     REX_STORE_U32(((uint32_t)((a0_arg0) + 224u)), sw_stfs(a1_farg0));
   }
 }
+// Guest address 0x82A5EE50
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82A5EE50(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82A5EE50(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  {
+    switch (((int32_t)REX_LOAD_U32(((uint32_t)((a0_arg0) + 72u)))))
+    {
+      case 0LL:
+        { ctx.f1.f64 = sw_lfs(REX_LOAD_U32(((uint32_t)((a0_arg0) + 692u)))); return; }
+      case 1LL:
+        { ctx.f1.f64 = sw_lfs(REX_LOAD_U32(((uint32_t)((a0_arg0) + 696u)))); return; }
+      case 2LL:
+        { ctx.f1.f64 = sw_lfs(REX_LOAD_U32(((uint32_t)((a0_arg0) + 700u)))); return; }
+      case 3LL:
+        { ctx.f1.f64 = sw_lfs(REX_LOAD_U32(((uint32_t)((a0_arg0) + 704u)))); return; }
+      case 4LL:
+        { ctx.f1.f64 = sw_lfs(REX_LOAD_U32(((uint32_t)((a0_arg0) + 708u)))); return; }
+      case 5LL:
+        { ctx.f1.f64 = sw_lfs(REX_LOAD_U32(((uint32_t)((a0_arg0) + 712u)))); return; }
+      default:
+        { ctx.f1.f64 = sw_lfs(REX_LOAD_U32(((uint32_t)((0x820A07E0U) + 44u)))); return; }
+    }
+  }
+}
 // Guest address 0x82A5EFE0
 extern "C" void sub_82A5EFE0(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -6057,6 +8368,34 @@ extern "C" void sub_82A62D38(PPCContext& __restrict ctx, uint8_t* base) {
     uint32_t v5_ptr4 = ((uint32_t)REX_LOAD_U32(((uint32_t)((v4_ptr3) + 0u))));
     { ctx.f1.f64 = sw_rs((sw_lfs(REX_LOAD_U32(((uint32_t)((v5_ptr4) + 1188u)))) - v1_value)); return; }
   }
+}
+// Guest address 0x82A62D60
+extern "C" void sub_82A62D60(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_unused = (uint32_t)ctx.r3.u64;
+  uint32_t a1_obj = (uint32_t)ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 96u;  // original frame: stwu r1,-96(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    if (((uint8_t)(((uint32_t)(a1_obj)) == ((uint32_t)(((uint32_t)(((int32_t)0x0ULL))))))))
+      { int32_t _rv = ((int32_t)0x1ULL); ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(_rv); return; } }
+    uint32_t v2_p = ((uint32_t)REX_LOAD_U32(((uint32_t)(((a1_obj)) + 456u))));
+    if (((uint8_t)(((uint32_t)(v2_p)) == ((uint32_t)(((uint32_t)(((int32_t)0x0ULL))))))))
+      { int32_t _rv = ((int32_t)0x1ULL); ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(_rv); return; } }
+    (void)((v2_p = (uint32_t)(({ uint32_t _c1 = v2_p; ctx.r3.u64 = (uint64_t)_c1; ctx.lr = 0x82A62DA4u; sub_825A3F58(ctx, base); ctx.fpscr.DisableFlushMode(); (uint32_t)ctx.r3.u64; }))));
+    if (((uint8_t)(((uint32_t)(v2_p)) == ((uint32_t)(((uint32_t)(((int32_t)0x0ULL))))))))
+      { int32_t _rv = ((int32_t)0x1ULL); ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(_rv); return; } }
+    (void)((v2_p = (uint32_t)(({ uint32_t _c2 = v2_p; ctx.r3.u64 = (uint64_t)_c2; ctx.lr = 0x82A62DB0u; sub_825A62B0(ctx, base); ctx.fpscr.DisableFlushMode(); (uint32_t)ctx.r3.u64; }))));
+    if (((uint8_t)(((uint32_t)(v2_p)) == ((uint32_t)(((uint32_t)(((int32_t)0x0ULL))))))))
+      { int32_t _rv = ((int32_t)0x1ULL); ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(_rv); return; } }
+    double v3_x = ({ uint32_t _c3 = v2_p; uint32_t _f4 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)(((v2_p)) + 0u))))) + (uint32_t)(sw_divs32((int32_t)(((int32_t)0x17CULL)), (int32_t)(((int32_t)0x4ULL)))) * 4u)))); ctx.r3.u64 = (uint64_t)_c3; ctx.ctr.u64 = _f4; ctx.lr = 0x82A62DC8u; REX_CALL_INDIRECT_FUNC(_f4); ctx.fpscr.DisableFlushMode(); ctx.f1.f64; });
+    uint32_t v4_q = ((uint32_t)REX_LOAD_U32(((uint32_t)(((a1_obj)) + 456u))));
+    double v5_y = sw_lfs(REX_LOAD_U32(((uint32_t)(((v4_q)) + 340u))));
+    { int32_t _rv = ((int32_t)(((uint8_t)!sw_fgt(v3_x, v5_y)))); ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(_rv); return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
 // Guest address 0x82A62DF8
 extern "C" void sub_82A62DF8(PPCContext& __restrict ctx, uint8_t* base) {
@@ -6127,6 +8466,31 @@ extern "C" void sub_82A67BA0(PPCContext& __restrict ctx, uint8_t* base) {
     }
     { ctx.f1.f64 = sw_lfs(REX_LOAD_U32(((uint32_t)((v3_lbl) + 44u)))); return; }
   }
+}
+// Guest address 0x82A6C560
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82A6C560(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82A6C560(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 96u;  // original frame: stwu r1,-96(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v1_obj = a0_self;
+    (void)(({ uint32_t _t1 = (((uint32_t)((v1_obj) + 208u))); uint32_t _t2 = (uint32_t)REX_LOAD_U32(_t1); uint32_t _t3 = (uint32_t)((uint32_t)(((uint32_t)(_t2)) & ((uint32_t)(((uint32_t)0x7FFFFFFFULL))))); REX_STORE_U32(_t1, (uint32_t)_t3); _t3; }));
+    (void)(({ ctx.lr = 0x82A6C584u; sub_826B0520(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    if (((uint8_t)(((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v1_obj) + 200u)))))) == ((int32_t)(((int32_t)0x0ULL))))))
+    {
+      (void)(({ uint32_t _t4 = (((uint32_t)((v1_obj) + 208u))); uint32_t _t5 = (uint32_t)REX_LOAD_U32(_t4); uint32_t _t6 = (uint32_t)((uint32_t)(((uint32_t)(_t5)) | ((uint32_t)(((uint32_t)0x80000000ULL))))); REX_STORE_U32(_t4, (uint32_t)_t6); _t6; }));
+    }
+    REX_STORE_U32(((uint32_t)((v1_obj) + 232u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    REX_STORE_U32(((uint32_t)((v1_obj) + 228u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)(((0x820A07E0U)) + 44u))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
 // Guest address 0x82A6CA98
 extern "C" void sub_82A6CA98(PPCContext& __restrict ctx, uint8_t* base) {
@@ -6567,6 +8931,49 @@ extern "C" void sub_82B1A8D8(PPCContext& __restrict ctx, uint8_t* base) {
     { ctx.f1.f64 = sw_lfs(REX_LOAD_U32(0x82000B48U)); return; }
   }
 }
+// Guest address 0x82B1CCC8
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82B1CCC8(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82B1CCC8(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_a = (uint32_t)ctx.r3.u64;
+  uint32_t a1_b = (uint32_t)ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v2_obj = a0_a;
+    (void)(({ uint32_t _c1 = v2_obj; uint32_t _c2 = ((uint32_t)REX_LOAD_U32(((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x0ULL)) * 4u)))); ctx.r3.u64 = (uint64_t)_c1; ctx.r4.u64 = (uint64_t)_c2; ctx.lr = 0x82B1CCECu; sub_82B1EE60(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    uint32_t v3_src = ((uint32_t)REX_LOAD_U32(((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x1ULL)) * 4u))));
+    (void)(({ uint32_t _c3 = ((uint32_t)((v2_obj) + 4u)); uint32_t _c4 = v3_src; ctx.r3.u64 = (uint64_t)_c3; ctx.r4.u64 = (uint64_t)_c4; ctx.lr = 0x82B1CCECu; sub_82B1EE60(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    REX_STORE_U32(((uint32_t)((v2_obj) + 8u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v3_src) + 4u))))));
+    REX_STORE_U32(((uint32_t)((v2_obj) + 12u)), (uint32_t)(int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v3_src) + 8u))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82B1CE40
+extern "C" void sub_82B1CE40(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v2_ptr = a0_arg0;
+    uint32_t v3_ptr2 = a1_arg1;
+    (void)(({ uint32_t _c1 = ((uint32_t)(((uint32_t)((v2_ptr) + 0u)))); uint32_t _c2 = ((uint32_t)(((uint32_t)((v3_ptr2) + 0u)))); ctx.r3.u64 = (uint64_t)_c1; ctx.r4.u64 = (uint64_t)_c2; ctx.lr = 0x82B1CE60u; sub_82B1EE60(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    (void)(({ uint32_t _c3 = ((uint32_t)(((uint32_t)((v2_ptr) + 4u)))); uint32_t _c4 = ((uint32_t)(((uint32_t)((v3_ptr2) + 4u)))); ctx.r3.u64 = (uint64_t)_c3; ctx.r4.u64 = (uint64_t)_c4; ctx.lr = 0x82B1CE60u; sub_82B1EE60(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    REX_STORE_U32(((uint32_t)((v2_ptr) + 8u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v3_ptr2) + 8u))))));
+    REX_STORE_U32(((uint32_t)((v2_ptr) + 12u)), (uint32_t)(int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v3_ptr2) + 12u))))));
+    { uint32_t _rv = v2_ptr; ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.u64 = (uint64_t)(uint32_t)(uint32_t)(_rv); return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x82B1E0C0
 extern "C" void sub_82B1E0C0(PPCContext& __restrict ctx, uint8_t* base) {
   double a0_a = ctx.f1.f64;
@@ -6721,6 +9128,142 @@ extern "C" void sub_82B62778(PPCContext& __restrict ctx, uint8_t* base) {
     { ctx.f1.f64 = sw_lfd(REX_LOAD_U64(0x820285E0U)); return; }
   }
 }
+// Guest address 0x82B639F0
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82B639F0(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82B639F0(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_a = (uint32_t)ctx.r3.u64;
+  uint32_t a1_o = (uint32_t)ctx.r4.u64;
+  uint32_t a2_b = (uint32_t)ctx.r5.u64;
+  {
+    double v3_t = ({ double _t1 = sw_lfs(REX_LOAD_U32(((uint32_t)((a0_a) + 0u)))); __asm__ volatile("" : "+x"(_t1)); _t1; });
+    if (sw_fgt(v3_t, ({ double _t2 = sw_lfs(REX_LOAD_U32(((uint32_t)((a2_b) + 0u)))); __asm__ volatile("" : "+x"(_t2)); _t2; })))
+      (void)((v3_t = (({ double _t3 = sw_lfs(REX_LOAD_U32(((uint32_t)((a2_b) + 0u)))); __asm__ volatile("" : "+x"(_t3)); _t3; }))));
+    REX_STORE_U32(((uint32_t)((a1_o) + 0u)), sw_stfs(v3_t));
+    (void)((v3_t = (({ double _t4 = sw_lfs(REX_LOAD_U32(((uint32_t)((a0_a) + 8u)))); __asm__ volatile("" : "+x"(_t4)); _t4; }))));
+    if (((uint8_t)!((sw_fgt(v3_t, ({ double _t5 = sw_lfs(REX_LOAD_U32(((uint32_t)((a2_b) + 8u)))); __asm__ volatile("" : "+x"(_t5)); _t5; }))))))
+      (void)((v3_t = (({ double _t6 = sw_lfs(REX_LOAD_U32(((uint32_t)((a2_b) + 8u)))); __asm__ volatile("" : "+x"(_t6)); _t6; }))));
+    REX_STORE_U32(((uint32_t)((a1_o) + 8u)), sw_stfs(v3_t));
+    (void)((v3_t = (({ double _t7 = sw_lfs(REX_LOAD_U32(((uint32_t)((a0_a) + 4u)))); __asm__ volatile("" : "+x"(_t7)); _t7; }))));
+    if (sw_fgt(v3_t, ({ double _t8 = sw_lfs(REX_LOAD_U32(((uint32_t)((a2_b) + 4u)))); __asm__ volatile("" : "+x"(_t8)); _t8; })))
+      (void)((v3_t = (({ double _t9 = sw_lfs(REX_LOAD_U32(((uint32_t)((a2_b) + 4u)))); __asm__ volatile("" : "+x"(_t9)); _t9; }))));
+    REX_STORE_U32(((uint32_t)((a1_o) + 4u)), sw_stfs(v3_t));
+    (void)((v3_t = (({ double _t10 = sw_lfs(REX_LOAD_U32(((uint32_t)((a0_a) + 12u)))); __asm__ volatile("" : "+x"(_t10)); _t10; }))));
+    if (sw_fgt(v3_t, ({ double _t11 = sw_lfs(REX_LOAD_U32(((uint32_t)((a2_b) + 12u)))); __asm__ volatile("" : "+x"(_t11)); _t11; })))
+    {
+      REX_STORE_U32(((uint32_t)((a1_o) + 12u)), sw_stfs(v3_t));
+    }
+    else
+    {
+      REX_STORE_U32(((uint32_t)((a1_o) + 12u)), sw_stfs(({ double _t12 = sw_lfs(REX_LOAD_U32(((uint32_t)((a2_b) + 12u)))); __asm__ volatile("" : "+x"(_t12)); _t12; })));
+    }
+  }
+}
+// Guest address 0x82B65DB8
+extern "C" void sub_82B65DB8(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_a = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_a__raw = ctx.r3.u64;
+  uint32_t a1_b = (uint32_t)ctx.r4.u64;
+  double a2_f1 = ctx.f1.f64;
+  double a3_f2 = ctx.f2.f64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 128u;  // original frame: stwu r1,-128(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    double v4_f = sw_lfs(REX_LOAD_U32((((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x4ULL)))))));
+    int32_t v5_r29 = ((int32_t)((uint32_t)((int32_t)(((int32_t)sw_fctiwz((sw_rs((v4_f * a2_f1))))))) - (uint32_t)((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x3ULL)) * 4u))))))));
+    int32_t v6_r30 = ((int32_t)((uint32_t)((int32_t)(((int32_t)sw_fctiwz((sw_rs((v4_f * a3_f2))))))) - (uint32_t)((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x4ULL)) * 4u))))))));
+    if (((uint8_t)(((int32_t)(v6_r30)) == ((int32_t)(((int32_t)0x0ULL))))))
+    {
+      (void)(({ uint32_t _c1 = a0_a; int32_t _c2 = v5_r29; ctx.r3.u64 = a0_a__raw; ctx.r4.s64 = (int64_t)_c2; ctx.lr = 0x82B65E08u; sub_82B64870(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    }
+    else
+      if (((uint8_t)(((int32_t)(v5_r29)) == ((int32_t)(((int32_t)0x0ULL))))))
+      {
+        (void)(({ uint32_t _c3 = a0_a; int32_t _c4 = v6_r30; ctx.r3.u64 = a0_a__raw; ctx.r4.s64 = (int64_t)_c4; ctx.lr = 0x82B65E1Cu; sub_82B64940(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+      }
+      else
+      {
+        (void)(({ uint32_t _c5 = a0_a; int32_t _c6 = v5_r29; int32_t _c7 = v6_r30; ctx.r3.u64 = a0_a__raw; ctx.r4.s64 = (int64_t)_c6; ctx.r5.s64 = (int64_t)_c7; ctx.lr = 0x82B65E2Cu; sub_82B64A10(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+      }
+    (void)(({ uint32_t _t8 = (((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x3ULL)) * 4u))); int32_t _t9 = (int32_t)REX_LOAD_U32(_t8); int32_t _t10 = (int32_t)((int32_t)((uint32_t)((int32_t)(_t9)) + (uint32_t)((int32_t)(v5_r29)))); REX_STORE_U32(_t8, (uint32_t)_t10); _t10; }));
+    (void)(({ uint32_t _t11 = (((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x4ULL)) * 4u))); int32_t _t12 = (int32_t)REX_LOAD_U32(_t11); int32_t _t13 = (int32_t)((int32_t)((uint32_t)((int32_t)(_t12)) + (uint32_t)((int32_t)(v6_r30)))); REX_STORE_U32(_t11, (uint32_t)_t13); _t13; }));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82B65E50
+extern "C" void sub_82B65E50(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_a = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_a__raw = ctx.r3.u64;
+  uint32_t a1_b = (uint32_t)ctx.r4.u64;
+  double a2_f1 = ctx.f1.f64;
+  double a3_f2 = ctx.f2.f64;
+  double a4_f3 = ctx.f3.f64;
+  double a5_f4 = ctx.f4.f64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 128u;  // original frame: stwu r1,-128(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    double v6_f = sw_lfs(REX_LOAD_U32((((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x4ULL)))))));
+    int32_t v7_x1 = ((int32_t)((uint32_t)((int32_t)(((int32_t)sw_fctiwz((sw_rs((v6_f * a2_f1))))))) - (uint32_t)((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x3ULL)) * 4u))))))));
+    int32_t v8_x3 = ((int32_t)((uint32_t)((int32_t)(((int32_t)sw_fctiwz((sw_rs((v6_f * a4_f3))))))) - (uint32_t)((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x3ULL)) * 4u))))))));
+    int32_t v9_x2 = ((int32_t)((uint32_t)((int32_t)(((int32_t)sw_fctiwz((sw_rs((v6_f * a5_f4))))))) - (uint32_t)((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x4ULL)) * 4u))))))));
+    int32_t v10_x4 = ((int32_t)((uint32_t)((int32_t)(((int32_t)sw_fctiwz((sw_rs((v6_f * a3_f2))))))) - (uint32_t)((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x4ULL)) * 4u))))))));
+    (void)(({ uint32_t _c1 = a0_a; int32_t _c2 = v7_x1; int32_t _c3 = v10_x4; int32_t _c4 = v8_x3; int32_t _c5 = v9_x2; ctx.r3.u64 = a0_a__raw; ctx.r4.s64 = (int64_t)_c2; ctx.r5.s64 = (int64_t)_c3; ctx.r6.s64 = (int64_t)_c4; ctx.r7.s64 = (int64_t)_c5; ctx.lr = 0x82B65EC8u; sub_82B64C30(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    (void)(({ uint32_t _t6 = (((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x3ULL)) * 4u))); int32_t _t7 = (int32_t)REX_LOAD_U32(_t6); int32_t _t8 = (int32_t)((int32_t)((uint32_t)((int32_t)(_t7)) + (uint32_t)((int32_t)(v8_x3)))); REX_STORE_U32(_t6, (uint32_t)_t8); _t8; }));
+    (void)(({ uint32_t _t9 = (((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x4ULL)) * 4u))); int32_t _t10 = (int32_t)REX_LOAD_U32(_t9); int32_t _t11 = (int32_t)((int32_t)((uint32_t)((int32_t)(_t10)) + (uint32_t)((int32_t)(v9_x2)))); REX_STORE_U32(_t9, (uint32_t)_t11); _t11; }));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82B765E0
+extern "C" void sub_82B765E0(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_out = (uint32_t)ctx.r3.u64;
+  uint32_t a1_a = (uint32_t)ctx.r4.u64;
+  uint32_t a2_b = (uint32_t)ctx.r5.u64;
+  double a3_t = ctx.f1.f64;
+  {
+    REX_STORE_U32(((uint32_t)((a0_out) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), sw_stfs(sw_rs(std::fma((sw_rs((sw_lfs(REX_LOAD_U32(((uint32_t)((a2_b) + (uint32_t)(((int32_t)0x0ULL)) * 4u)))) - sw_lfs(REX_LOAD_U32(((uint32_t)((a1_a) + (uint32_t)(((int32_t)0x0ULL)) * 4u))))))), a3_t, (sw_lfs(REX_LOAD_U32(((uint32_t)((a1_a) + (uint32_t)(((int32_t)0x0ULL)) * 4u)))))))));
+    REX_STORE_U32(((uint32_t)((a0_out) + (uint32_t)(((int32_t)0x4ULL)) * 4u)), sw_stfs(sw_rs(std::fma((sw_rs((sw_lfs(REX_LOAD_U32(((uint32_t)((a2_b) + (uint32_t)(((int32_t)0x4ULL)) * 4u)))) - sw_lfs(REX_LOAD_U32(((uint32_t)((a1_a) + (uint32_t)(((int32_t)0x4ULL)) * 4u))))))), a3_t, (sw_lfs(REX_LOAD_U32(((uint32_t)((a1_a) + (uint32_t)(((int32_t)0x4ULL)) * 4u)))))))));
+    REX_STORE_U32(((uint32_t)((a0_out) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), sw_stfs(sw_rs(std::fma((sw_rs((sw_lfs(REX_LOAD_U32(((uint32_t)((a2_b) + (uint32_t)(((int32_t)0x1ULL)) * 4u)))) - sw_lfs(REX_LOAD_U32(((uint32_t)((a1_a) + (uint32_t)(((int32_t)0x1ULL)) * 4u))))))), a3_t, (sw_lfs(REX_LOAD_U32(((uint32_t)((a1_a) + (uint32_t)(((int32_t)0x1ULL)) * 4u)))))))));
+    REX_STORE_U32(((uint32_t)((a0_out) + (uint32_t)(((int32_t)0x5ULL)) * 4u)), sw_stfs(sw_rs(std::fma((sw_rs((sw_lfs(REX_LOAD_U32(((uint32_t)((a2_b) + (uint32_t)(((int32_t)0x5ULL)) * 4u)))) - sw_lfs(REX_LOAD_U32(((uint32_t)((a1_a) + (uint32_t)(((int32_t)0x5ULL)) * 4u))))))), a3_t, (sw_lfs(REX_LOAD_U32(((uint32_t)((a1_a) + (uint32_t)(((int32_t)0x5ULL)) * 4u)))))))));
+    REX_STORE_U32(((uint32_t)((a0_out) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), sw_stfs(sw_rs(std::fma((sw_rs((sw_lfs(REX_LOAD_U32(((uint32_t)((a2_b) + (uint32_t)(((int32_t)0x2ULL)) * 4u)))) - sw_lfs(REX_LOAD_U32(((uint32_t)((a1_a) + (uint32_t)(((int32_t)0x2ULL)) * 4u))))))), a3_t, (sw_lfs(REX_LOAD_U32(((uint32_t)((a1_a) + (uint32_t)(((int32_t)0x2ULL)) * 4u)))))))));
+    REX_STORE_U32(((uint32_t)((a0_out) + (uint32_t)(((int32_t)0x6ULL)) * 4u)), sw_stfs(sw_rs(std::fma((sw_rs((sw_lfs(REX_LOAD_U32(((uint32_t)((a2_b) + (uint32_t)(((int32_t)0x6ULL)) * 4u)))) - sw_lfs(REX_LOAD_U32(((uint32_t)((a1_a) + (uint32_t)(((int32_t)0x6ULL)) * 4u))))))), a3_t, (sw_lfs(REX_LOAD_U32(((uint32_t)((a1_a) + (uint32_t)(((int32_t)0x6ULL)) * 4u)))))))));
+    REX_STORE_U32(((uint32_t)((a0_out) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), sw_stfs(sw_rs(std::fma((sw_rs((sw_lfs(REX_LOAD_U32(((uint32_t)((a2_b) + (uint32_t)(((int32_t)0x3ULL)) * 4u)))) - sw_lfs(REX_LOAD_U32(((uint32_t)((a1_a) + (uint32_t)(((int32_t)0x3ULL)) * 4u))))))), a3_t, (sw_lfs(REX_LOAD_U32(((uint32_t)((a1_a) + (uint32_t)(((int32_t)0x3ULL)) * 4u)))))))));
+    REX_STORE_U32(((uint32_t)((a0_out) + (uint32_t)(((int32_t)0x7ULL)) * 4u)), sw_stfs(sw_rs(std::fma((sw_rs((sw_lfs(REX_LOAD_U32(((uint32_t)((a2_b) + (uint32_t)(((int32_t)0x7ULL)) * 4u)))) - sw_lfs(REX_LOAD_U32(((uint32_t)((a1_a) + (uint32_t)(((int32_t)0x7ULL)) * 4u))))))), a3_t, (sw_lfs(REX_LOAD_U32(((uint32_t)((a1_a) + (uint32_t)(((int32_t)0x7ULL)) * 4u)))))))));
+  }
+}
+// Guest address 0x82B8BED8
+extern "C" void sub_82B8BED8(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_a = (uint32_t)ctx.r3.u64;
+  uint32_t a1_b = (uint32_t)ctx.r4.u64;
+  uint32_t a2_c = (uint32_t)ctx.r5.u64;
+  {
+    double v3_t = sw_lfs(REX_LOAD_U32(0x82000B48U));
+    double v4_d0 = sw_rs((sw_lfs(REX_LOAD_U32(((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x0ULL)) * 4u)))) - sw_lfs(REX_LOAD_U32(((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x0ULL)) * 4u))))));
+    double v5_d1 = sw_rs((sw_lfs(REX_LOAD_U32(((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x1ULL)) * 4u)))) - sw_lfs(REX_LOAD_U32(((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x1ULL)) * 4u))))));
+    if (((uint8_t)((sw_feq(v4_d0, v3_t)) && (sw_feq(v5_d1, v3_t)))))
+    {
+      { ctx.f1.f64 = v3_t; return; }
+    }
+    double v6_e0 = sw_rs((sw_lfs(REX_LOAD_U32(((uint32_t)((a2_c) + (uint32_t)(((int32_t)0x0ULL)) * 4u)))) - sw_lfs(REX_LOAD_U32(((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x0ULL)) * 4u))))));
+    double v7_e1 = sw_rs((sw_lfs(REX_LOAD_U32(((uint32_t)((a2_c) + (uint32_t)(((int32_t)0x1ULL)) * 4u)))) - sw_lfs(REX_LOAD_U32(((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x1ULL)) * 4u))))));
+    double v8_num = sw_rs(std::fma(v7_e1, v5_d1, (sw_rs(({ double _t1 = (v6_e0); double _t2 = (v4_d0); double _t3 = _t1 * _t2; _t2 != _t2 ? __builtin_bit_cast(double, __builtin_bit_cast(uint64_t, _t2) | 0x0008000000000000ull) : _t1 != _t1 ? __builtin_bit_cast(double, __builtin_bit_cast(uint64_t, _t1) | 0x0008000000000000ull) : _t3; })))));
+    double v9_den = sw_rs(std::fma(v5_d1, v5_d1, (sw_rs(({ double _t4 = (v4_d0); double _t5 = (v4_d0); double _t6 = _t4 * _t5; _t5 != _t5 ? __builtin_bit_cast(double, __builtin_bit_cast(uint64_t, _t5) | 0x0008000000000000ull) : _t4 != _t4 ? __builtin_bit_cast(double, __builtin_bit_cast(uint64_t, _t4) | 0x0008000000000000ull) : _t6; })))));
+    { ctx.f1.f64 = sw_rs((v8_num / v9_den)); return; }
+  }
+}
 // Guest address 0x82B92508
 extern "C" void sub_82B92508(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -6756,11 +9299,7 @@ extern "C" void sub_82B925E8(PPCContext& __restrict ctx, uint8_t* base) {
   }
 }
 // Guest address 0x82B98FC8
-#if defined(KID_RESNAP2_SHADOW)
-extern "C" void kid_resnap2_plain_82B98FC8(PPCContext& __restrict ctx, uint8_t* base) {
-#else
 extern "C" void sub_82B98FC8(PPCContext& __restrict ctx, uint8_t* base) {
-#endif
 #pragma clang fp contract(off)
   ctx.fpscr.DisableFlushMode();
   uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
@@ -6789,6 +9328,19 @@ extern "C" void sub_82B98FC8(PPCContext& __restrict ctx, uint8_t* base) {
       }
     }
     { int32_t _rv = ((int32_t)0x0ULL); ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(_rv); return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82B99460
+extern "C" void sub_82B99460(PPCContext& __restrict ctx, uint8_t* base) {
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  uint32_t a1_arg0 = (uint32_t)ctx.r4.u64;
+  uint32_t a2_arg1 = (uint32_t)ctx.r5.u64;
+  const uint64_t a2_arg1__raw = ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  {
+    (void)(({ uint32_t _c1 = a2_arg1; uint32_t _c2 = ((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 16u))))) + (uint32_t)((((uint32_t)(((uint32_t)(((uint32_t)(((uint32_t)(((uint32_t)(((uint32_t)(a1_arg0)) * ((uint32_t)(((uint32_t)(((int32_t)0x3ULL))))))))) + ((uint32_t)(((uint32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 20u)))))))))))) - ((uint32_t)(((uint32_t)(((int32_t)0x3ULL))))))))) * 8u)); ctx.r3.u64 = a2_arg1__raw; ctx.r4.u64 = (uint64_t)_c2; ctx.r1.u64 = sp0; ctx.lr = lr0; sub_82B168D0(ctx, base); (void)0; }));
+    (void)(((uint32_t)0x10ULL));
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
@@ -6993,6 +9545,40 @@ extern "C" void sub_82BADF50(PPCContext& __restrict ctx, uint8_t* base) {
     { ctx.f1.f64 = sw_lfs(REX_LOAD_U32((((uint32_t)((((uint32_t)((v5_entry) + (uint32_t)((sw_shlu32((uint32_t)((((uint32_t)(((uint32_t)(v3_n)) & ((uint32_t)(((uint32_t)(((int32_t)0xFULL))))))))), (uint32_t)(((int32_t)0x3ULL)))))))) + (uint32_t)(((int32_t)0x4ULL))))))); return; }
   }
 }
+// Guest address 0x82BC3800
+extern "C" void sub_82BC3800(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_a = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_a__raw = ctx.r3.u64;
+  uint32_t a1_b = (uint32_t)ctx.r4.u64;
+  double a2_f1 = ctx.f1.f64;
+  double a3_f2 = ctx.f2.f64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 128u;  // original frame: stwu r1,-128(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    double v4_f = sw_lfs(REX_LOAD_U32((((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x4ULL)))))));
+    int32_t v5_r29 = ((int32_t)((uint32_t)((int32_t)(((int32_t)sw_fctiwz((sw_rs((v4_f * a2_f1))))))) - (uint32_t)((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x3ULL)) * 4u))))))));
+    int32_t v6_r30 = ((int32_t)((uint32_t)((int32_t)(((int32_t)sw_fctiwz((sw_rs((v4_f * a3_f2))))))) - (uint32_t)((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x4ULL)) * 4u))))))));
+    if (((uint8_t)(((int32_t)(v6_r30)) == ((int32_t)(((int32_t)0x0ULL))))))
+    {
+      (void)(({ uint32_t _c1 = a0_a; int32_t _c2 = v5_r29; ctx.r3.u64 = a0_a__raw; ctx.r4.s64 = (int64_t)_c2; ctx.lr = 0x82BC3850u; sub_82BC2458(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    }
+    else
+      if (((uint8_t)(((int32_t)(v5_r29)) == ((int32_t)(((int32_t)0x0ULL))))))
+      {
+        (void)(({ uint32_t _c3 = a0_a; int32_t _c4 = v6_r30; ctx.r3.u64 = a0_a__raw; ctx.r4.s64 = (int64_t)_c4; ctx.lr = 0x82BC3864u; sub_82BC2528(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+      }
+      else
+      {
+        (void)(({ uint32_t _c5 = a0_a; int32_t _c6 = v5_r29; int32_t _c7 = v6_r30; ctx.r3.u64 = a0_a__raw; ctx.r4.s64 = (int64_t)_c6; ctx.r5.s64 = (int64_t)_c7; ctx.lr = 0x82BC3874u; sub_82BC25F8(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+      }
+    (void)(({ uint32_t _t8 = (((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x3ULL)) * 4u))); int32_t _t9 = (int32_t)REX_LOAD_U32(_t8); int32_t _t10 = (int32_t)((int32_t)((uint32_t)((int32_t)(_t9)) + (uint32_t)((int32_t)(v5_r29)))); REX_STORE_U32(_t8, (uint32_t)_t10); _t10; }));
+    (void)(({ uint32_t _t11 = (((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x4ULL)) * 4u))); int32_t _t12 = (int32_t)REX_LOAD_U32(_t11); int32_t _t13 = (int32_t)((int32_t)((uint32_t)((int32_t)(_t12)) + (uint32_t)((int32_t)(v6_r30)))); REX_STORE_U32(_t11, (uint32_t)_t13); _t13; }));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x82BDA2A8
 extern "C" void sub_82BDA2A8(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -7114,6 +9700,80 @@ extern "C" void sub_82BE29A0(PPCContext& __restrict ctx, uint8_t* base) {
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
+// Guest address 0x82BF0E58
+extern "C" void sub_82BF0E58(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  int32_t a1_a4 = (int32_t)ctx.r4.u64;
+  int32_t a2_a5 = (int32_t)ctx.r5.u64;
+  int32_t a3_a6 = (int32_t)ctx.r6.u64;
+  int32_t a4_a7 = (int32_t)ctx.r7.u64;
+  int32_t a5_a8 = (int32_t)ctx.r8.u64;
+  double a6_f1 = ctx.f1.f64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 128u;  // original frame: stwu r1,-128(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  const uint32_t fp = (uint32_t)sp0 - 128u;  // r1 inside the body; frame objects live at fp+off
+  {
+    uint8_t v7_fl = ((uint8_t)(((int32_t)0x0ULL)));
+    uint8_t v8_t;
+    uint32_t v9_q;
+    uint32_t v10_n;
+    (void)((v8_t = (uint8_t)(((uint8_t)(a3_a6)))));
+    if (((uint8_t)(((int32_t)(((int32_t)(v8_t)))) != ((int32_t)(((int32_t)0x0ULL))))))
+      (void)((v7_fl = (uint8_t)(((uint8_t)(((int32_t)0x1ULL))))));
+    (void)((v8_t = (uint8_t)(((uint8_t)(a4_a7)))));
+    if (((uint8_t)(((int32_t)(((int32_t)(v8_t)))) != ((int32_t)(((int32_t)0x0ULL))))))
+      (void)((v7_fl = (uint8_t)(((uint8_t)((((int32_t)(((int32_t)(((int32_t)(v7_fl)))) | ((int32_t)(((int32_t)0x2ULL)))))))))));
+    (void)((v8_t = (uint8_t)(((uint8_t)(a5_a8)))));
+    if (((uint8_t)(((int32_t)(((int32_t)(v8_t)))) != ((int32_t)(((int32_t)0x0ULL))))))
+      (void)((v7_fl = (uint8_t)(((uint8_t)((((int32_t)(((int32_t)(((int32_t)(v7_fl)))) | ((int32_t)(((int32_t)0x4ULL)))))))))));
+    REX_STORE_U8(((uint32_t)((((uint32_t)(fp + 80))) + 0u)), (uint8_t)(uint8_t)(((uint8_t)(((int32_t)0x0ULL)))));
+    REX_STORE_U8(((uint32_t)((((uint32_t)(fp + 80))) + 1u)), (uint8_t)(uint8_t)(v7_fl));
+    REX_STORE_U16(((uint32_t)((((uint32_t)(fp + 80))) + 2u)), (uint16_t)(int16_t)(((int16_t)(a1_a4))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + 4u)), sw_stfs(a6_f1));
+    (void)((v9_q = (uint32_t)(((uint32_t)(((uint32_t)(fp + 80)))))));
+    (void)((v10_n = (uint32_t)(((uint32_t)(((int32_t)0x8ULL))))));
+    do
+    {
+      (void)((v10_n = (uint32_t)(((uint32_t)(((uint32_t)(v10_n)) - ((uint32_t)(((uint32_t)(((int32_t)0x1ULL))))))))));
+      (void)(({ uint32_t _c1 = ((uint32_t)((a0_self) + (uint32_t)(((int32_t)0x50ULL)))); uint32_t _c2 = v9_q; ctx.r3.u64 = (uint64_t)_c1; ctx.r4.u64 = (uint64_t)_c2; ctx.lr = 0x82BF0ED0u; sub_82BF0B98(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+      (void)(({ uint32_t _t3 = v9_q; v9_q = ((uint32_t)(_t3 + 1u)); _t3; }));
+    }
+    while (((uint8_t)(((uint32_t)(v10_n)) != ((uint32_t)(((uint32_t)(((int32_t)0x0ULL))))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82BF1110
+extern "C" void sub_82BF1110(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  double a1_a = ctx.f1.f64;
+  double a2_b = ctx.f2.f64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 128u;  // original frame: stwu r1,-128(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  const uint32_t fp = (uint32_t)sp0 - 128u;  // r1 inside the body; frame objects live at fp+off
+  {
+    REX_STORE_U8(((uint32_t)((((uint32_t)(fp + 80))) + 0u)), (uint8_t)(uint8_t)(((uint8_t)(((int32_t)0x3ULL)))));
+    REX_STORE_U8(((uint32_t)((((uint32_t)(fp + 80))) + 1u)), (uint8_t)(uint8_t)(((uint8_t)(((int32_t)0x0ULL)))));
+    REX_STORE_U16(((uint32_t)((((uint32_t)(fp + 80))) + 2u)), (uint16_t)(uint16_t)(((uint16_t)(((int32_t)0x0ULL)))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + 4u)), sw_stfs(a1_a));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + 8u)), sw_stfs(a2_b));
+    uint32_t v3_p = ((uint32_t)(((uint32_t)(fp + 80))));
+    uint32_t v4_n = ((uint32_t)(((int32_t)0xCULL)));
+    do
+    {
+      (void)((v4_n = ((uint32_t)((uint32_t)(v4_n) - 1u))));
+      (void)(({ uint32_t _c3 = ((uint32_t)((a0_self) + (uint32_t)(((int32_t)0x50ULL)))); uint32_t _c4 = v3_p; ctx.r3.u64 = (uint64_t)_c3; ctx.r4.u64 = (uint64_t)_c4; ctx.lr = 0x82BF1154u; sub_82BF0B98(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+      (void)((v3_p = ((uint32_t)(v3_p + 1u))));
+    }
+    while (((uint8_t)(((uint32_t)(v4_n)) != ((uint32_t)(((uint32_t)(((int32_t)0x0ULL))))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x82BF6770
 extern "C" void sub_82BF6770(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -7189,6 +9849,31 @@ extern "C" void sub_82BFDBB0(PPCContext& __restrict ctx, uint8_t* base) {
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
+// Guest address 0x82C05068
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82C05068(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82C05068(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  const uint64_t a1_arg1__raw = ctx.r4.u64;
+  double a2_arg2 = ctx.f1.f64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    if (((uint8_t)(((uint32_t)(a1_arg1)) >= ((uint32_t)(((uint32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((a0_arg0) + 52u)))))))))))
+    {
+      { int32_t _rv = ((int32_t)(0 - (uint32_t)(((int32_t)0x1ULL)))); ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(_rv); return; } }
+    }
+    (void)(({ int32_t _c1 = ((int32_t)(a0_arg0)); ctx.r3.s64 = (int64_t)_c1; ctx.lr = 0x82C050A8u; sub_82C024B0(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; }));
+    { int32_t _rv = ({ int32_t _c2 = ((int32_t)(a0_arg0)); uint32_t _c3 = a1_arg1; double _c4 = a2_arg2; ctx.r3.s64 = (int64_t)_c2; ctx.r4.u64 = a1_arg1__raw; ctx.f1.f64 = _c4; ctx.lr = 0x82C050B8u; sub_82C04700(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; }); ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(_rv); return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x82C06468
 extern "C" void sub_82C06468(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -7228,6 +9913,23 @@ extern "C" void sub_82C0BC78(PPCContext& __restrict ctx, uint8_t* base) {
     { ctx.r3.u64 = (uint64_t)(uint32_t)(uint8_t)(((uint8_t)(v2_r))); return; }
   }
 }
+// Guest address 0x82C19C50
+extern "C" void sub_82C19C50(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_a = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_a__raw = ctx.r3.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 160u;  // original frame: stwu r1,-160(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  const uint32_t fp = (uint32_t)sp0 - 160u;  // r1 inside the body; frame objects live at fp+off
+  {
+    uint32_t v1_t = ({ uint32_t _c1 = a0_a; uint32_t _c2 = ((uint32_t)(fp + 80)); int32_t _c3 = ((int32_t)0x40ULL); int32_t _c4 = ((int32_t)0xAULL); double _c5 = sw_lfd(REX_LOAD_U64((((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x28ULL))))))); ctx.r3.u64 = a0_a__raw; ctx.r4.u64 = (uint64_t)_c2; ctx.r5.s64 = (int64_t)_c3; ctx.r6.s64 = (int64_t)_c4; ctx.f1.f64 = _c5; ctx.lr = 0x82C19C78u; sub_82B63740(ctx, base); ctx.fpscr.DisableFlushMode(); (uint32_t)ctx.r3.u64; });
+    (void)(({ uint32_t _c6 = ((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x30ULL)))); uint32_t _c7 = v1_t; ctx.r3.u64 = (uint64_t)_c6; ctx.r4.u64 = (uint64_t)_c7; ctx.lr = 0x82C19C88u; sub_82B1ED18(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    { int32_t _rv = ((int32_t)(((uint32_t)(((uint32_t)((((uint32_t)(((uint32_t)(((uint32_t)REX_LOAD_U32((((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x30ULL))))))))) & ((uint32_t)(((uint32_t)~(uint32_t)(((uint32_t)0x3ULL)))))))))) + ((uint32_t)(((uint32_t)(((int32_t)0x8ULL))))))))); ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(_rv); return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x82C1A438
 extern "C" void sub_82C1A438(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -7246,6 +9948,28 @@ extern "C" void sub_82C1A438(PPCContext& __restrict ctx, uint8_t* base) {
     }
     { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(((int32_t)(v2_result))); return; }
   }
+}
+// Guest address 0x82C1A9F8
+extern "C" void sub_82C1A9F8(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  int32_t a0_arg0 = (int32_t)ctx.r3.u64;
+  const uint64_t a0_arg0__raw = ctx.r3.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  const uint32_t fp = (uint32_t)sp0 - 112u;  // r1 inside the body; frame objects live at fp+off
+  {
+    uint32_t v1_temp_r3;
+    uint8_t v2_var_r11;
+    (void)((v1_temp_r3 = (uint32_t)(({ uint32_t _c1 = ((uint32_t)(fp + 80)); int32_t _c2 = a0_arg0; ctx.r3.u64 = (uint64_t)_c1; ctx.r4.u64 = a0_arg0__raw; ctx.lr = 0x82C1AA10u; sub_82B5C458(ctx, base); ctx.fpscr.DisableFlushMode(); (uint32_t)ctx.r3.u64; }))));
+    if (((void)((((((uint8_t)(((sw_flt(sw_lfs(REX_LOAD_U32(((uint32_t)((v1_temp_r3) + (uint32_t)(((int32_t)0x0ULL)) * 4u)))), sw_lfs(REX_LOAD_U32(((uint32_t)((v1_temp_r3) + (uint32_t)(((int32_t)0x2ULL)) * 4u))))))) && ((sw_flt(sw_lfs(REX_LOAD_U32(((uint32_t)((v1_temp_r3) + (uint32_t)(((int32_t)0x1ULL)) * 4u)))), sw_lfs(REX_LOAD_U32(((uint32_t)((v1_temp_r3) + (uint32_t)(((int32_t)0x3ULL)) * 4u))))))))))) ? (uint8_t)(((v2_var_r11 = (uint8_t)(((uint8_t)(((int32_t)0x0ULL))))))) : (uint8_t)(((v2_var_r11 = (uint8_t)(((uint8_t)(((int32_t)0x1ULL))))))))), ((uint8_t)(((int32_t)(((int32_t)(v2_var_r11)))) == ((int32_t)(((int32_t)0x0ULL)))))))
+    {
+      { int32_t _rv = ((int32_t)0x1ULL); ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(_rv); return; } }
+    }
+    { int32_t _rv = ((int32_t)0x0ULL); ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(_rv); return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
 // Guest address 0x82C1EF38
 extern "C" void sub_82C1EF38(PPCContext& __restrict ctx, uint8_t* base) {
@@ -7307,6 +10031,48 @@ extern "C" void sub_82C1F2B8(PPCContext& __restrict ctx, uint8_t* base) {
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
+// Guest address 0x82C1F418
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82C1F418(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82C1F418(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 96u;  // original frame: stwu r1,-96(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v0_obj = ({ ctx.lr = 0x82C1F428u; sub_82C1F190(ctx, base); ctx.fpscr.DisableFlushMode(); (uint32_t)ctx.r3.u64; });
+    if (((uint8_t)(((int32_t)(((int32_t)(((uint8_t)REX_LOAD_U8(((uint32_t)((v0_obj) + 28u)))))))) == ((int32_t)(((int32_t)0x0ULL))))))
+    {
+      { double _rv = sw_lfs(REX_LOAD_U32(0x82000B48U)); ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.f1.f64 = _rv; return; } }
+    }
+    { double _rv = sw_rs((sw_rs((double)(int64_t)(((uint8_t)REX_LOAD_U8(((uint32_t)((v0_obj) + 28u)))))) * sw_lfs(REX_LOAD_U32(0x82022BF4U)))); ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.f1.f64 = _rv; return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82C1F480
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82C1F480(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82C1F480(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 96u;  // original frame: stwu r1,-96(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint8_t v0_v = ((uint8_t)REX_LOAD_U8((((uint32_t)((({ ctx.lr = 0x82C1F490u; sub_82C1F190(ctx, base); ctx.fpscr.DisableFlushMode(); (uint32_t)ctx.r3.u64; })) + (uint32_t)(((int32_t)0x20ULL)))))));
+    if (((uint8_t)(((int32_t)(((int32_t)(v0_v)))) == ((int32_t)(((int32_t)0x0ULL))))))
+    {
+      { double _rv = sw_lfs(REX_LOAD_U32(0x82000B48U)); ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.f1.f64 = _rv; return; } }
+    }
+    { double _rv = sw_rs((sw_rs((double)(int64_t)(((int32_t)(v0_v)))) * sw_lfs(REX_LOAD_U32(0x82022BF4U)))); ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.f1.f64 = _rv; return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x82C2B7E8
 extern "C" void sub_82C2B7E8(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -7363,6 +10129,85 @@ extern "C" void sub_82C36250(PPCContext& __restrict ctx, uint8_t* base) {
     REX_STORE_U64(((uint32_t)((v2_dst) + 8u)), sw_stfd(sw_lfd(REX_LOAD_U64(((uint32_t)((v3_src) + 56u))))));
     REX_STORE_U8(((uint32_t)((v2_dst) + 0u)), (uint8_t)(int8_t)(((int8_t)(((int32_t)0x3ULL)))));
   }
+}
+// Guest address 0x82C47D10
+extern "C" void sub_82C47D10(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_a = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_a__raw = ctx.r3.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    double v1_f = ({ ctx.lr = 0x82C47D2Cu; sub_82C47748(ctx, base); ctx.fpscr.DisableFlushMode(); ctx.f1.f64; });
+    if (((uint8_t)(((int32_t)(((int32_t)(((uint8_t)REX_LOAD_U8(a0_a)))))) >= ((int32_t)(((int32_t)0x5ULL))))))
+    {
+      (void)(({ uint32_t _c1 = a0_a; ctx.r3.u64 = a0_a__raw; ctx.lr = 0x82C47D44u; sub_82C2AD10(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    }
+    REX_STORE_U64((((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x8ULL))))), sw_stfd(v1_f));
+    REX_STORE_U8(a0_a, (uint8_t)(uint8_t)(((uint8_t)(((int32_t)0x3ULL)))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82C47DE0
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82C47DE0(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82C47DE0(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_self__raw = ctx.r3.u64;
+  int32_t a1_arg1 = (int32_t)ctx.r4.u64;
+  const uint64_t a1_arg1__raw = ctx.r4.u64;
+  int32_t a2_arg2 = (int32_t)ctx.r5.u64;
+  const uint64_t a2_arg2__raw = ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 128u;  // original frame: stwu r1,-128(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v3_obj = a0_self;
+    double v4_value0 = ({ int32_t _c1 = ((int32_t)(a0_self)); int32_t _c2 = a1_arg1; ctx.r3.s64 = (int64_t)_c1; ctx.r4.u64 = a1_arg1__raw; ctx.lr = 0x82C47E04u; sub_82C47748(ctx, base); ctx.fpscr.DisableFlushMode(); ctx.f1.f64; });
+    double v5_value1 = ({ int32_t _c3 = a2_arg2; int32_t _c4 = a1_arg1; ctx.r3.u64 = a2_arg2__raw; ctx.r4.u64 = a1_arg1__raw; ctx.lr = 0x82C47E04u; sub_82C47748(ctx, base); ctx.fpscr.DisableFlushMode(); ctx.f1.f64; });
+    if (((uint8_t)(((int32_t)(((int32_t)(((uint8_t)REX_LOAD_U8(((uint32_t)((v3_obj) + 0u)))))))) >= ((int32_t)(((int32_t)0x5ULL))))))
+    {
+      (void)(({ uint32_t _c5 = a0_self; ctx.r3.u64 = a0_self__raw; ctx.lr = 0x82C47E2Cu; sub_82C2AD10(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    }
+    REX_STORE_U64(((uint32_t)((v3_obj) + 8u)), sw_stfd((v4_value0 - v5_value1)));
+    REX_STORE_U8(((uint32_t)((v3_obj) + 0u)), (uint8_t)(uint8_t)(((uint8_t)(((int32_t)0x3ULL)))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82C47EC8
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82C47EC8(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82C47EC8(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_self__raw = ctx.r3.u64;
+  int32_t a1_a = (int32_t)ctx.r4.u64;
+  const uint64_t a1_a__raw = ctx.r4.u64;
+  int32_t a2_b = (int32_t)ctx.r5.u64;
+  const uint64_t a2_b__raw = ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 128u;  // original frame: stwu r1,-128(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    double v3_d1 = ({ int32_t _c1 = ((int32_t)(a0_self)); int32_t _c2 = a1_a; ctx.r3.s64 = (int64_t)_c1; ctx.r4.u64 = a1_a__raw; ctx.lr = 0x82C47EECu; sub_82C47748(ctx, base); ctx.fpscr.DisableFlushMode(); ctx.f1.f64; });
+    double v4_d2 = ({ int32_t _c3 = a2_b; int32_t _c4 = a1_a; ctx.r3.u64 = a2_b__raw; ctx.r4.u64 = a1_a__raw; ctx.lr = 0x82C47EECu; sub_82C47748(ctx, base); ctx.fpscr.DisableFlushMode(); ctx.f1.f64; });
+    if (((uint8_t)(((int32_t)(((int32_t)(((uint8_t)REX_LOAD_U8(a0_self)))))) >= ((int32_t)(((int32_t)0x5ULL))))))
+    {
+      (void)(({ uint32_t _c5 = a0_self; ctx.r3.u64 = a0_self__raw; ctx.lr = 0x82C47F14u; sub_82C2AD10(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    }
+    REX_STORE_U64((((uint32_t)((a0_self) + (uint32_t)(((int32_t)0x8ULL))))), sw_stfd(({ double _t6 = (v4_d2); double _t7 = (v3_d1); double _t8 = _t6 * _t7; _t6 != _t6 ? __builtin_bit_cast(double, __builtin_bit_cast(uint64_t, _t6) | 0x0008000000000000ull) : _t7 != _t7 ? __builtin_bit_cast(double, __builtin_bit_cast(uint64_t, _t7) | 0x0008000000000000ull) : _t8; })));
+    REX_STORE_U8(a0_self, (uint8_t)(uint8_t)(((uint8_t)(((int32_t)0x3ULL)))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
 // Guest address 0x82C5BAF0
 extern "C" void sub_82C5BAF0(PPCContext& __restrict ctx, uint8_t* base) {
@@ -7945,6 +10790,63 @@ extern "C" void sub_82CD2248(PPCContext& __restrict ctx, uint8_t* base) {
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
+// Guest address 0x82CDC340
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82CDC340(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82CDC340(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    (void)(({ ctx.lr = 0x82CDC360u; sub_82CDC120(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    uint32_t v2_p = ((uint32_t)REX_LOAD_U32(((uint32_t)((a0_arg0) + 0u))));
+    REX_STORE_U64(((uint32_t)((v2_p) + 96u)), sw_stfd(sw_lfd(REX_LOAD_U64(((uint32_t)((a1_arg1) + 96u))))));
+    REX_STORE_U64(((uint32_t)((v2_p) + 104u)), sw_stfd(sw_lfd(REX_LOAD_U64(((uint32_t)((a1_arg1) + 104u))))));
+    REX_STORE_U64(((uint32_t)((v2_p) + 128u)), sw_stfd(sw_lfd(REX_LOAD_U64(((uint32_t)((a1_arg1) + 128u))))));
+    REX_STORE_U64(((uint32_t)((v2_p) + 136u)), sw_stfd(sw_lfd(REX_LOAD_U64(((uint32_t)((a1_arg1) + 136u))))));
+    REX_STORE_U64(((uint32_t)((v2_p) + 144u)), sw_stfd(sw_lfd(REX_LOAD_U64(((uint32_t)((a1_arg1) + 144u))))));
+    { uint32_t _rv = a0_arg0; ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.u64 = (uint64_t)(uint32_t)(uint32_t)(_rv); return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82CE28C0
+extern "C" void sub_82CE28C0(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_a = (uint32_t)ctx.r3.u64;
+  uint32_t a1_out = (uint32_t)ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v2_p = ((uint32_t)REX_LOAD_U32((((uint32_t)((((uint32_t)REX_LOAD_U32((((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x2CULL)))))))) + (uint32_t)(((int32_t)0x80ULL)))))));
+    uint32_t v3_v = ({ int32_t _c1 = ((int32_t)(v2_p)); ctx.r3.s64 = (int64_t)_c1; ctx.lr = 0x82CE28E0u; sub_82C04470(ctx, base); ctx.fpscr.DisableFlushMode(); (uint32_t)ctx.r3.u64; });
+    REX_STORE_U32(a1_out, (uint32_t)(int32_t)(((int32_t)sw_fctiwz(((((double)(int64_t)(v3_v)) * sw_lfd(REX_LOAD_U64(0x82011EB0U))))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82CE2B98
+extern "C" void sub_82CE2B98(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_a = (uint32_t)ctx.r3.u64;
+  uint32_t a1_out = (uint32_t)ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v2_p = ((uint32_t)REX_LOAD_U32((((uint32_t)((((uint32_t)REX_LOAD_U32((((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x2CULL)))))))) + (uint32_t)(((int32_t)0x80ULL)))))));
+    uint32_t v3_v = ({ int32_t _c1 = ((int32_t)(v2_p)); ctx.r3.s64 = (int64_t)_c1; ctx.lr = 0x82CE2BB8u; sub_82C0B2A8(ctx, base); ctx.fpscr.DisableFlushMode(); (uint32_t)ctx.r3.u64; });
+    REX_STORE_U32(a1_out, (uint32_t)(int32_t)(((int32_t)sw_fctiwz(((((double)(int64_t)(v3_v)) * sw_lfd(REX_LOAD_U64(0x82011EB0U))))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x82CE2F48
 extern "C" void sub_82CE2F48(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -7970,6 +10872,29 @@ extern "C" void sub_82CE2F80(PPCContext& __restrict ctx, uint8_t* base) {
   REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
   {
     REX_STORE_U64(a1_out, sw_stfd(({ int32_t _c1 = ((int32_t)REX_LOAD_U32((((uint32_t)((a0_p) + (uint32_t)(((int32_t)0x2CULL))))))); ctx.r3.s64 = (int64_t)_c1; ctx.lr = 0x82CE2F9Cu; sub_82BE1C20(ctx, base); ctx.fpscr.DisableFlushMode(); ctx.f1.f64; })));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82CE51A0
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82CE51A0(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82CE51A0(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_a = (uint32_t)ctx.r3.u64;
+  uint32_t a1_out = (uint32_t)ctx.r4.u64;
+  double a2_x = ctx.f1.f64;
+  double a3_y = ctx.f2.f64;
+  double a4_z = ctx.f3.f64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    double v5_c = sw_lfd(REX_LOAD_U64(0x82028138U));
+    int32_t v6_r = ({ uint32_t _c1 = ((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x1CULL)))); double _c2 = sw_rs(((a2_x * v5_c))); double _c3 = sw_rs(((a3_y * v5_c))); double _c4 = sw_rs(((a4_z * v5_c))); ctx.r3.u64 = (uint64_t)_c1; ctx.f1.f64 = _c2; ctx.f2.f64 = _c3; ctx.f3.f64 = _c4; ctx.lr = 0x82CE51DCu; sub_82B8D420(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; });
+    REX_STORE_U64(a1_out, sw_stfd(((double)(int64_t)(v6_r))));
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
@@ -8268,6 +11193,29 @@ extern "C" void sub_82CF4280(PPCContext& __restrict ctx, uint8_t* base) {
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
+// Guest address 0x82CF4E70
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82CF4E70(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82CF4E70(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  double a1_arg1 = ctx.f1.f64;
+  double a2_arg2 = ctx.f2.f64;
+  double a3_arg3 = ctx.f3.f64;
+  double a4_arg4 = ctx.f4.f64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 96u;  // original frame: stwu r1,-96(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    double v5_scale = sw_lfs(REX_LOAD_U32(0x82005230U));
+    (void)(({ uint32_t _c1 = ((uint32_t)REX_LOAD_U32(((uint32_t)((a0_arg0) + 28u)))); double _c2 = sw_rs((sw_rs(a1_arg1) * v5_scale)); double _c3 = sw_rs((sw_rs(a2_arg2) * v5_scale)); double _c4 = sw_rs((sw_rs(a3_arg3) * v5_scale)); double _c5 = sw_rs((sw_rs(a4_arg4) * v5_scale)); ctx.r3.u64 = (uint64_t)_c1; ctx.f1.f64 = _c2; ctx.f2.f64 = _c3; ctx.f3.f64 = _c4; ctx.f4.f64 = _c5; ctx.lr = 0x82CF4EB4u; sub_82B66618(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    (void)(({ uint32_t _c6 = ((uint32_t)REX_LOAD_U32(((uint32_t)((a0_arg0) + 32u)))); ctx.r3.u64 = (uint64_t)_c6; ctx.lr = 0x82CF4EBCu; sub_82B59810(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x82CF6390
 extern "C" void sub_82CF6390(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -8282,6 +11230,146 @@ extern "C" void sub_82CF6390(PPCContext& __restrict ctx, uint8_t* base) {
     double v3_d = sw_lfd(REX_LOAD_U64(0x82028138U));
     (void)(({ int32_t _c1 = ((int32_t)REX_LOAD_U32((((uint32_t)((a0_p) + (uint32_t)(((int32_t)0x1CULL))))))); double _c2 = sw_rs(((a1_a * v3_d))); double _c3 = sw_rs(((a2_b * v3_d))); ctx.r3.s64 = (int64_t)_c1; ctx.f1.f64 = _c2; ctx.f2.f64 = _c3; ctx.lr = 0x82CF63C4u; sub_82B66578(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
     (void)(({ int32_t _c4 = ((int32_t)REX_LOAD_U32((((uint32_t)((a0_p) + (uint32_t)(((int32_t)0x20ULL))))))); ctx.r3.s64 = (int64_t)_c4; ctx.lr = 0x82CF63CCu; sub_82B59810(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82CF8780
+extern "C" void sub_82CF8780(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 96u;  // original frame: stwu r1,-96(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v2_ptr0 = ((uint32_t)REX_LOAD_U32(((uint32_t)((a0_arg0) + 16u))));
+    uint32_t v3_ptr1 = ((uint32_t)REX_LOAD_U32(((uint32_t)((v2_ptr0) + 60u))));
+    uint32_t v4_ptr2 = ((uint32_t)REX_LOAD_U32(((uint32_t)((v3_ptr1) + 344u))));
+    uint32_t v5_ptr3 = ((uint32_t)REX_LOAD_U32(((uint32_t)((v4_ptr2) + 8u))));
+    uint32_t v6_ptr4 = ({ uint32_t _c1 = v5_ptr3; uint32_t _f2 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v5_ptr3) + 0u))))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)))); ctx.r3.u64 = (uint64_t)_c1; ctx.ctr.u64 = _f2; ctx.lr = 0x82CF87B4u; REX_CALL_INDIRECT_FUNC(_f2); ctx.fpscr.DisableFlushMode(); (uint32_t)ctx.r3.u64; });
+    REX_STORE_U64(a1_arg1, sw_stfd(({ uint32_t _c3 = v6_ptr4; uint32_t _f4 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(v6_ptr4))) + (uint32_t)(((int32_t)0x9ULL)) * 4u)))); ctx.r3.u64 = (uint64_t)_c3; ctx.ctr.u64 = _f4; ctx.lr = 0x82CF87C4u; REX_CALL_INDIRECT_FUNC(_f4); ctx.fpscr.DisableFlushMode(); ctx.f1.f64; })));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82CF8DE8
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82CF8DE8(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82CF8DE8(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  const uint32_t fp = (uint32_t)sp0 - 112u;  // r1 inside the body; frame objects live at fp+off
+  {
+    uint32_t v2_ptr1 = ((uint32_t)REX_LOAD_U32(((uint32_t)((a0_arg0) + 16u))));
+    uint32_t v3_ptr2 = ((uint32_t)REX_LOAD_U32(((uint32_t)((v2_ptr1) + 60u))));
+    uint32_t v4_ptr3 = ((uint32_t)REX_LOAD_U32(((uint32_t)((v3_ptr2) + 344u))));
+    uint32_t v5_ptr4 = ((uint32_t)REX_LOAD_U32(((uint32_t)((v4_ptr3) + 8u))));
+    uint32_t v6_result = ({ uint32_t _c1 = ((uint32_t)(((uint32_t)(fp + 80)))); uint32_t _c2 = v5_ptr4; uint32_t _f3 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v5_ptr4) + 0u))))) + 68u)))); ctx.r3.u64 = (uint64_t)_c1; ctx.r4.u64 = (uint64_t)_c2; ctx.ctr.u64 = _f3; ctx.lr = 0x82CF8E20u; REX_CALL_INDIRECT_FUNC(_f3); ctx.fpscr.DisableFlushMode(); (uint32_t)ctx.r3.u64; });
+    double v7_f0 = sw_lfs(REX_LOAD_U32(((uint32_t)((v6_result) + 8u))));
+    double v8_f1 = sw_lfs(REX_LOAD_U32(((uint32_t)((v6_result) + 0u))));
+    REX_STORE_U32(a1_arg1, (uint32_t)(int32_t)(((int32_t)sw_fctiwz((sw_rs((v7_f0 - v8_f1)))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82CF8EE8
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82CF8EE8(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82CF8EE8(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  uint32_t a1_out = (uint32_t)ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 128u;  // original frame: stwu r1,-128(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  const uint32_t fp = (uint32_t)sp0 - 128u;  // r1 inside the body; frame objects live at fp+off
+  {
+    uint32_t v2_obj = a0_self;
+    uint32_t v3_s = ((uint32_t)REX_LOAD_U32(((uint32_t)((v2_obj) + 44u))));
+    uint32_t v4_vt = ((uint32_t)REX_LOAD_U32(((uint32_t)((v3_s) + 0u))));
+    int32_t v5_a = ({ uint32_t _c1 = v3_s; uint32_t _f2 = ((uint32_t)REX_LOAD_U32(((uint32_t)((v4_vt) + 8u)))); ctx.r3.u64 = (uint64_t)_c1; ctx.ctr.u64 = _f2; ctx.lr = 0x82CF8F10u; REX_CALL_INDIRECT_FUNC(_f2); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; });
+    (void)(({ uint32_t _c3 = ((uint32_t)(fp + 80)); uint32_t _c4 = v3_s; int32_t _c5 = v5_a; uint32_t _f6 = ((uint32_t)REX_LOAD_U32(((uint32_t)((v4_vt) + 220u)))); ctx.r3.u64 = (uint64_t)_c3; ctx.r4.u64 = (uint64_t)_c4; ctx.r5.s64 = (int64_t)_c5; ctx.ctr.u64 = _f6; ctx.lr = 0x82CF8F28u; REX_CALL_INDIRECT_FUNC(_f6); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    REX_STORE_U64(a1_out, sw_stfd((((sw_rs((sw_lfs(REX_LOAD_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)))) - sw_lfs(REX_LOAD_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)))))))) * sw_lfd(REX_LOAD_U64(0x82011EB0U)))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82D0DB40
+extern "C" void sub_82D0DB40(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_p = (uint32_t)ctx.r3.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 96u;  // original frame: stwu r1,-96(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    double v1_r = ({ double _c1 = sw_lfd(REX_LOAD_U64(((uint32_t)((a0_p) + (uint32_t)(((int32_t)0x0ULL)) * 8u)))); double _c2 = sw_lfd(REX_LOAD_U64(((uint32_t)((a0_p) + (uint32_t)(((int32_t)0x1ULL)) * 8u)))); double _c3 = sw_lfd(REX_LOAD_U64(((uint32_t)((a0_p) + (uint32_t)(((int32_t)0x2ULL)) * 8u)))); double _c4 = sw_lfd(REX_LOAD_U64(((uint32_t)((a0_p) + (uint32_t)(((int32_t)0x3ULL)) * 8u)))); ctx.f1.f64 = _c1; ctx.f2.f64 = _c2; ctx.f3.f64 = _c3; ctx.f4.f64 = _c4; ctx.lr = 0x82D0DB68u; sub_82D0D440(ctx, base); ctx.fpscr.DisableFlushMode(); ctx.f1.f64; });
+    (void)(({ double _c5 = (((std::fma(sw_lfd(REX_LOAD_U64(((uint32_t)((a0_p) + (uint32_t)(((int32_t)0x4ULL)) * 8u)))), sw_lfd(REX_LOAD_U64(0x8202F7B8U)), (v1_r)))) - sw_lfd(REX_LOAD_U64(((uint32_t)((a0_p) + (uint32_t)(((int32_t)0x5ULL)) * 8u))))); ctx.f1.f64 = _c5; ctx.lr = 0x82D0DB84u; sub_82D0D718(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82D0E068
+extern "C" void sub_82D0E068(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_self__raw = ctx.r3.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 96u;  // original frame: stwu r1,-96(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v1_ptr = a0_self;
+    (void)(({ uint32_t _c1 = a0_self; ctx.r3.u64 = a0_self__raw; ctx.lr = 0x82D0E080u; sub_82D8E848(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    double v2_d0 = sw_lfd(REX_LOAD_U64(0x82032228U));
+    double v3_d1 = sw_lfd(REX_LOAD_U64(0x82032298U));
+    double v4_d2 = sw_lfd(REX_LOAD_U64(0x82032248U));
+    double v5_d3 = sw_lfd(REX_LOAD_U64(0x82032218U));
+    double v6_d4 = sw_lfd(REX_LOAD_U64(0x82032238U));
+    double v7_d5 = sw_lfd(REX_LOAD_U64(0x8201E110U));
+    double v8_d6 = sw_lfd(REX_LOAD_U64(0x82032200U));
+    double v9_d7 = sw_lfd(REX_LOAD_U64(0x820321F0U));
+    REX_STORE_U32(((uint32_t)((v1_ptr) + 0u)), (uint32_t)(uint32_t)(((uint32_t)(0x82042B28U))));
+    REX_STORE_U64(((uint32_t)((v1_ptr) + 40u)), sw_stfd(v2_d0));
+    REX_STORE_U64(((uint32_t)((v1_ptr) + 48u)), sw_stfd(v3_d1));
+    REX_STORE_U64(((uint32_t)((v1_ptr) + 56u)), sw_stfd(v4_d2));
+    REX_STORE_U64(((uint32_t)((v1_ptr) + 64u)), sw_stfd(v5_d3));
+    REX_STORE_U64(((uint32_t)((v1_ptr) + 72u)), sw_stfd(v6_d4));
+    REX_STORE_U64(((uint32_t)((v1_ptr) + 80u)), sw_stfd(v7_d5));
+    REX_STORE_U64(((uint32_t)((v1_ptr) + 88u)), sw_stfd(v8_d6));
+    REX_STORE_U64(((uint32_t)((v1_ptr) + 96u)), sw_stfd(v9_d7));
+    { uint32_t _rv = a0_self; ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.u64 = (uint64_t)(uint32_t)(uint32_t)(_rv); return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82D0E108
+extern "C" void sub_82D0E108(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  int32_t a0_unused = (int32_t)ctx.r3.u64;
+  uint32_t a1_out = (uint32_t)ctx.r4.u64;
+  double a2_x = ctx.f1.f64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    double v3_v;
+    if (((uint8_t)(((int32_t)(((int32_t)(((uint8_t)(({ ctx.lr = 0x82D0E128u; sub_82B627C8(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; }))))))) != ((int32_t)(((int32_t)0x0ULL))))))
+    {
+      (void)((v3_v = (sw_lfd(REX_LOAD_U64(0x82000B00U)))));
+    }
+    else
+    {
+      (void)((v3_v = (sw_fabs(a2_x))));
+    }
+    REX_STORE_U64(a1_out, sw_stfd(v3_v));
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
@@ -8552,6 +11640,33 @@ extern "C" void sub_82D146A0(PPCContext& __restrict ctx, uint8_t* base) {
   {
     (void)(({ int32_t _c1 = a2_arg2; int32_t _c2 = a3_arg3; double _c3 = sw_lfd(REX_LOAD_U64(0x82000B00U)); ctx.r3.u64 = a2_arg2__raw; ctx.r4.u64 = a3_arg3__raw; ctx.f1.f64 = _c3; ctx.lr = 0x82D146C8u; sub_82D0D7C0(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; }));
     (void)(({ int32_t _c4 = a1_arg1; ctx.r3.u64 = a1_arg1__raw; ctx.lr = 0x82D146D0u; sub_82CBCE70(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; }));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82D18DA0
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82D18DA0(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82D18DA0(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  int32_t a0_a = (int32_t)ctx.r3.u64;
+  int32_t a1_b = (int32_t)ctx.r4.u64;
+  int32_t a2_c = (int32_t)ctx.r5.u64;
+  const uint64_t a2_c__raw = ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  const uint32_t fp = (uint32_t)sp0 - 112u;  // r1 inside the body; frame objects live at fp+off
+  {
+    uint32_t v3_p = ((uint32_t)(({ uint32_t _c1 = ((uint32_t)((((uint32_t)(fp + 80))) + 0u)); uint32_t _c2 = ((uint32_t)(a1_b)); uint32_t _c3 = ((uint32_t)(((uint32_t)((((uint32_t)(fp + 80))) + 8u)))); ctx.r3.u64 = (uint64_t)_c1; ctx.r4.u64 = (uint64_t)_c2; ctx.r5.u64 = (uint64_t)_c3; ctx.lr = 0x82D18DC0u; sub_82D7E0F8(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; })));
+    if (((uint8_t)(((int32_t)(((int32_t)(((uint8_t)REX_LOAD_U8(v3_p)))))) != ((int32_t)(((int32_t)0x0ULL))))))
+    {
+      (void)(({ int32_t _c4 = a2_c; double _c5 = sw_lfd(REX_LOAD_U64(((uint32_t)((((uint32_t)(fp + 80))) + 8u)))); ctx.r3.u64 = a2_c__raw; ctx.f1.f64 = _c5; ctx.lr = 0x82D18DD8u; sub_82CBCE70(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+      { int32_t _rv = ((int32_t)0x1ULL); ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(_rv); return; } }
+    }
+    { int32_t _rv = ((int32_t)0x0ULL); ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(_rv); return; } }
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
@@ -8851,6 +11966,29 @@ extern "C" void sub_82D1A7D8(PPCContext& __restrict ctx, uint8_t* base) {
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
+// Guest address 0x82D284B8
+extern "C" void sub_82D284B8(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  uint32_t a2_arg2 = (uint32_t)ctx.r5.u64;
+  const uint64_t a2_arg2__raw = ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 160u;  // original frame: stwu r1,-160(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  const uint32_t fp = (uint32_t)sp0 - 160u;  // r1 inside the body; frame objects live at fp+off
+  {
+    if (((uint8_t)(((int32_t)(((int32_t)(((uint8_t)REX_LOAD_U8(({ uint32_t _c1 = ((uint32_t)((((uint32_t)(fp + 80))) + 0u)); uint32_t _c2 = a2_arg2; uint32_t _c3 = ((uint32_t)(((uint32_t)((((uint32_t)(fp + 80))) + 8u)))); ctx.r3.u64 = (uint64_t)_c1; ctx.r4.u64 = a2_arg2__raw; ctx.r5.u64 = (uint64_t)_c3; ctx.lr = 0x82D284E0u; sub_82D7E0F8(ctx, base); ctx.fpscr.DisableFlushMode(); (uint32_t)ctx.r3.u64; }))))))) != ((int32_t)(((int32_t)0x0ULL))))))
+    {
+      REX_STORE_U64(((uint32_t)((((uint32_t)(fp + 96))) + 0u)), sw_stfd(sw_lfd(REX_LOAD_U64(((uint32_t)((((uint32_t)(fp + 80))) + 8u))))));
+      REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 96))) + 8u)), (uint32_t)(uint32_t)(a2_arg2));
+      REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 96))) + 16u)), (uint32_t)(uint32_t)(a1_arg1));
+      (void)(({ uint32_t _c4 = ((uint32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 4u)))); uint32_t _c5 = ((uint32_t)(((uint32_t)(fp + 96)))); ctx.r3.u64 = (uint64_t)_c4; ctx.r4.u64 = (uint64_t)_c5; ctx.lr = 0x82D28508u; sub_82D1E518(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x82D35B18
 extern "C" void sub_82D35B18(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -8896,6 +12034,25 @@ extern "C" void sub_82D35E10(PPCContext& __restrict ctx, uint8_t* base) {
     uint32_t v4_q = ((uint32_t)REX_LOAD_U32(((uint32_t)((v3_p) + 344u))));
     uint32_t v5_r = ((uint32_t)REX_LOAD_U32(((uint32_t)((v4_q) + 8u))));
     (void)(({ uint32_t _c1 = v5_r; double _c2 = sw_rs(a1_arg1); uint32_t _f3 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v5_r) + 0u))))) + (uint32_t)(((int32_t)0x20ULL)) * 4u)))); ctx.r3.u64 = (uint64_t)_c1; ctx.f1.f64 = _c2; ctx.ctr.u64 = _f3; ctx.r1.u64 = sp0; ctx.lr = lr0; REX_CALL_INDIRECT_FUNC(_f3); ctx.fpscr.DisableFlushMode(); (void)0; }));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82D3BD70
+extern "C" void sub_82D3BD70(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    (void)(({ ctx.lr = 0x82D3BD90u; sub_82CD9218(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    uint32_t v2_ptr = ((uint32_t)REX_LOAD_U32(((uint32_t)((a0_arg0) + 0u))));
+    REX_STORE_U32(((uint32_t)((v2_ptr) + 52u)), (uint32_t)(int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((a1_arg1) + 52u))))));
+    REX_STORE_U64(((uint32_t)((v2_ptr) + 56u)), sw_stfd(sw_lfd(REX_LOAD_U64(((uint32_t)((a1_arg1) + 56u))))));
+    REX_STORE_U64(((uint32_t)((v2_ptr) + 64u)), sw_stfd(sw_lfd(REX_LOAD_U64(((uint32_t)((a1_arg1) + 64u))))));
+    { uint32_t _rv = a0_arg0; ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.u64 = (uint64_t)(uint32_t)(uint32_t)(_rv); return; } }
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
@@ -9034,6 +12191,27 @@ extern "C" void sub_82D3DF88(PPCContext& __restrict ctx, uint8_t* base) {
     REX_STORE_U64(((uint32_t)((a0_self) + 48u)), sw_stfd(({ double _t7 = (a1_arg1); double _t8 = (sw_lfd(REX_LOAD_U64(((uint32_t)((a0_self) + 48u))))); double _t9 = _t7 * _t8; _t7 != _t7 ? __builtin_bit_cast(double, __builtin_bit_cast(uint64_t, _t7) | 0x0008000000000000ull) : _t8 != _t8 ? __builtin_bit_cast(double, __builtin_bit_cast(uint64_t, _t8) | 0x0008000000000000ull) : _t9; })));
   }
 }
+// Guest address 0x82D3E0E0
+extern "C" void sub_82D3E0E0(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_p0 = (uint32_t)ctx.r3.u64;
+  uint32_t a1_out = (uint32_t)ctx.r4.u64;
+  uint32_t a2_a = (uint32_t)ctx.r5.u64;
+  uint32_t a3_b = (uint32_t)ctx.r6.u64;
+  {
+    double v4_x1 = sw_lfd(REX_LOAD_U64(((uint32_t)((a2_a) + (uint32_t)(((int32_t)0x5ULL)) * 8u))));
+    double v5_y1 = sw_lfd(REX_LOAD_U64(((uint32_t)((a3_b) + (uint32_t)(((int32_t)0x5ULL)) * 8u))));
+    double v6_d2 = (v4_x1 - v5_y1);
+    double v7_x0 = sw_lfd(REX_LOAD_U64(((uint32_t)((a2_a) + (uint32_t)(((int32_t)0x4ULL)) * 8u))));
+    double v8_y0 = sw_lfd(REX_LOAD_U64(((uint32_t)((a3_b) + (uint32_t)(((int32_t)0x4ULL)) * 8u))));
+    double v9_d1 = (v7_x0 - v8_y0);
+    double v10_x = sw_lfd(REX_LOAD_U64(((uint32_t)((a2_a) + (uint32_t)(((int32_t)0x6ULL)) * 8u))));
+    double v11_y = sw_lfd(REX_LOAD_U64(((uint32_t)((a3_b) + (uint32_t)(((int32_t)0x6ULL)) * 8u))));
+    double v12_d0 = (v10_x - v11_y);
+    REX_STORE_U64(a1_out, sw_stfd(sw_fsqrt((std::fma(v12_d0, v12_d0, (((std::fma(v9_d1, v9_d1, ((v6_d2 * v6_d2)))))))))));
+  }
+}
 // Guest address 0x82D3E420
 extern "C" void sub_82D3E420(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -9074,6 +12252,38 @@ extern "C" void sub_82D3E498(PPCContext& __restrict ctx, uint8_t* base) {
     }
     REX_STORE_U8(a1_out, (uint8_t)(uint8_t)(v2_v));
   }
+}
+// Guest address 0x82D3EEC8
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82D3EEC8(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82D3EEC8(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 96u;  // original frame: stwu r1,-96(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v1_self = a0_arg0;
+    double v2_value0;
+    double v3_value1;
+    (void)(({ ctx.lr = 0x82D3EEE0u; sub_82D0CB48(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; }));
+    (void)((v2_value0 = (sw_lfd(REX_LOAD_U64(0x82000AF8U)))));
+    (void)((v3_value1 = (sw_lfd(REX_LOAD_U64(0x82000B00U)))));
+    REX_STORE_U32(((uint32_t)((v1_self) + 0u)), (uint32_t)(uint32_t)(((uint32_t)(0x82046350U))));
+    REX_STORE_U64(((uint32_t)((v1_self) + 80u)), sw_stfd(v2_value0));
+    REX_STORE_U64(((uint32_t)((v1_self) + 64u)), sw_stfd(v2_value0));
+    REX_STORE_U64(((uint32_t)((v1_self) + 48u)), sw_stfd(v2_value0));
+    REX_STORE_U64(((uint32_t)((v1_self) + 32u)), sw_stfd(v2_value0));
+    REX_STORE_U64(((uint32_t)((v1_self) + 88u)), sw_stfd(v3_value1));
+    REX_STORE_U64(((uint32_t)((v1_self) + 72u)), sw_stfd(v3_value1));
+    REX_STORE_U64(((uint32_t)((v1_self) + 56u)), sw_stfd(v3_value1));
+    REX_STORE_U64(((uint32_t)((v1_self) + 40u)), sw_stfd(v3_value1));
+    { uint32_t _rv = a0_arg0; ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.u64 = (uint64_t)(uint32_t)(uint32_t)(_rv); return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
 // Guest address 0x82D422F8
 extern "C" void sub_82D422F8(PPCContext& __restrict ctx, uint8_t* base) {
@@ -9151,6 +12361,32 @@ extern "C" void sub_82D44788(PPCContext& __restrict ctx, uint8_t* base) {
     REX_STORE_U64(((uint32_t)((a0_out) + (uint32_t)(((int32_t)0x7ULL)) * 8u)), sw_stfd(v7_y));
   }
 }
+// Guest address 0x82D447D0
+extern "C" void sub_82D447D0(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  {
+    uint32_t v2_out = a0_arg0;
+    uint32_t v3_src = a1_arg1;
+    double v4_value0 = sw_rs(sw_lfd(REX_LOAD_U64(((uint32_t)((v3_src) + 32u)))));
+    double v5_value1 = sw_rs(sw_lfd(REX_LOAD_U64(((uint32_t)((v3_src) + 40u)))));
+    double v6_value2 = sw_rs(sw_lfd(REX_LOAD_U64(((uint32_t)((v3_src) + 48u)))));
+    double v7_value3 = sw_rs(sw_lfd(REX_LOAD_U64(((uint32_t)((v3_src) + 56u)))));
+    double v8_value4 = sw_rs(sw_lfd(REX_LOAD_U64(((uint32_t)((v3_src) + 64u)))));
+    double v9_value5 = sw_rs(sw_lfd(REX_LOAD_U64(((uint32_t)((v3_src) + 72u)))));
+    double v10_value6 = sw_lfs(REX_LOAD_U32(0x82000B48U));
+    REX_STORE_U32(((uint32_t)((v2_out) + 8u)), sw_stfs(v10_value6));
+    REX_STORE_U32(((uint32_t)((v2_out) + 24u)), sw_stfs(v10_value6));
+    REX_STORE_U32(((uint32_t)((v2_out) + 0u)), sw_stfs(v4_value0));
+    REX_STORE_U32(((uint32_t)((v2_out) + 16u)), sw_stfs(v5_value1));
+    REX_STORE_U32(((uint32_t)((v2_out) + 4u)), sw_stfs(v6_value2));
+    REX_STORE_U32(((uint32_t)((v2_out) + 20u)), sw_stfs(v7_value3));
+    REX_STORE_U32(((uint32_t)((v2_out) + 12u)), sw_stfs(v8_value4));
+    REX_STORE_U32(((uint32_t)((v2_out) + 28u)), sw_stfs(v9_value5));
+  }
+}
 // Guest address 0x82D4DB40
 extern "C" void sub_82D4DB40(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -9214,6 +12450,40 @@ extern "C" void sub_82D4DC30(PPCContext& __restrict ctx, uint8_t* base) {
     uint32_t v3_r = ({ uint32_t _c1 = a0_a; uint32_t _f2 = ((uint32_t)REX_LOAD_U32(((uint32_t)((v2_vt) + (uint32_t)(((int32_t)0x12ULL)) * 4u)))); ctx.r3.u64 = a0_a__raw; ctx.ctr.u64 = _f2; ctx.lr = 0x82D4DC54u; REX_CALL_INDIRECT_FUNC(_f2); ctx.fpscr.DisableFlushMode(); (uint32_t)ctx.r3.u64; });
     double v4_d = (sw_rs((sw_lfs(REX_LOAD_U32((((uint32_t)((v3_r) + (uint32_t)(((int32_t)0x34ULL))))))) * sw_lfs(REX_LOAD_U32(0x82005218U)))));
     REX_STORE_U64(a1_b, sw_stfd(v4_d));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82D4DC80
+extern "C" void sub_82D4DC80(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_arg0__raw = ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v2_ptr;
+    (void)((v2_ptr = (uint32_t)(({ uint32_t _c1 = a0_arg0; uint32_t _f2 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((a0_arg0) + 0u))))) + (uint32_t)(((int32_t)0x12ULL)) * 4u)))); ctx.r3.u64 = a0_arg0__raw; ctx.ctr.u64 = _f2; ctx.lr = 0x82D4DCA4u; REX_CALL_INDIRECT_FUNC(_f2); ctx.fpscr.DisableFlushMode(); (uint32_t)ctx.r3.u64; }))));
+    REX_STORE_U64(a1_arg1, sw_stfd((((double)(int64_t)(((uint8_t)REX_LOAD_U8(((uint32_t)((v2_ptr) + 48u)))))) * sw_lfd(REX_LOAD_U64(0x820475F0U)))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82D4DE48
+extern "C" void sub_82D4DE48(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_self__raw = ctx.r3.u64;
+  uint32_t a1_out = (uint32_t)ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v2_p = ({ uint32_t _c1 = a0_self; uint32_t _f2 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 0u))))) + (uint32_t)(((int32_t)0x12ULL)) * 4u)))); ctx.r3.u64 = a0_self__raw; ctx.ctr.u64 = _f2; ctx.lr = 0x82D4DE6Cu; REX_CALL_INDIRECT_FUNC(_f2); ctx.fpscr.DisableFlushMode(); (uint32_t)ctx.r3.u64; });
+    uint32_t v3_v = ((uint32_t)(((uint8_t)REX_LOAD_U8(((uint32_t)((v2_p) + 44u))))));
+    REX_STORE_U64(a1_out, sw_stfd((((double)(int64_t)(v3_v)) * sw_lfd(REX_LOAD_U64(0x820475F0U)))));
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
@@ -9467,11 +12737,7 @@ extern "C" void sub_82E11398(PPCContext& __restrict ctx, uint8_t* base) {
   }
 }
 // Guest address 0x82E16BF0
-#if defined(KID_RESNAP2_SHADOW)
-extern "C" void kid_resnap2_plain_82E16BF0(PPCContext& __restrict ctx, uint8_t* base) {
-#else
 extern "C" void sub_82E16BF0(PPCContext& __restrict ctx, uint8_t* base) {
-#endif
 #pragma clang fp contract(off)
   ctx.fpscr.DisableFlushMode();
   uint32_t a0_self = (uint32_t)ctx.r3.u64;
@@ -9494,11 +12760,7 @@ extern "C" void sub_82E1CB68(PPCContext& __restrict ctx, uint8_t* base) {
   }
 }
 // Guest address 0x82E1CE38
-#if defined(KID_RESNAP2_SHADOW)
-extern "C" void kid_resnap2_plain_82E1CE38(PPCContext& __restrict ctx, uint8_t* base) {
-#else
 extern "C" void sub_82E1CE38(PPCContext& __restrict ctx, uint8_t* base) {
-#endif
 #pragma clang fp contract(off)
   ctx.fpscr.DisableFlushMode();
   uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
@@ -9513,6 +12775,37 @@ extern "C" void sub_82E1CE38(PPCContext& __restrict ctx, uint8_t* base) {
     REX_STORE_U32(((uint32_t)((v1_self) + 4u)), (uint32_t)(uint32_t)(((uint32_t)(((uint32_t)((((uint32_t)((v2_ptr) + 0u))) + (uint32_t)(((int32_t)0x1ULL)) * 8u))))));
     REX_STORE_U64(((uint32_t)((((uint32_t)(fp + -2056))) + 0u)), (uint64_t)(uint64_t)(v3_value));
     { ctx.f1.f64 = sw_lfd(REX_LOAD_U64(((uint32_t)((((uint32_t)(fp + -2056))) + 0u)))); return; }
+  }
+}
+// Guest address 0x82E1FFE8
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82E1FFE8(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82E1FFE8(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  {
+    uint32_t v2_dst = a0_arg0;
+    uint32_t v3_src = a1_arg1;
+    if (((uint8_t)(((uint32_t)(v2_dst)) == ((uint32_t)(((uint32_t)(((int32_t)0x0ULL))))))))
+    {
+      { return; }
+    }
+    REX_STORE_U32(((uint32_t)((v2_dst) + 0u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v3_src) + 0u))))));
+    REX_STORE_U32(((uint32_t)((v2_dst) + 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v3_src) + 4u))))));
+    REX_STORE_U32(((uint32_t)((v2_dst) + 8u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v3_src) + 8u))))));
+    REX_STORE_U32(((uint32_t)((v2_dst) + 12u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v3_src) + 12u))))));
+    REX_STORE_U32(((uint32_t)((v2_dst) + 16u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v3_src) + 16u))))));
+    REX_STORE_U32(((uint32_t)((v2_dst) + 20u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v3_src) + 20u))))));
+    REX_STORE_U32(((uint32_t)((v2_dst) + 24u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v3_src) + 24u))))));
+    REX_STORE_U32(((uint32_t)((v2_dst) + 28u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v3_src) + 28u))))));
+    REX_STORE_U32(((uint32_t)((v2_dst) + 32u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v3_src) + 32u))))));
+    REX_STORE_U32(((uint32_t)((v2_dst) + 36u)), (uint32_t)(int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v3_src) + 36u))))));
+    REX_STORE_U32(((uint32_t)((v2_dst) + 40u)), (uint32_t)(int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v3_src) + 40u))))));
+    REX_STORE_U8(((uint32_t)((v2_dst) + 44u)), (uint8_t)(uint8_t)(((uint8_t)REX_LOAD_U8(((uint32_t)((v3_src) + 44u))))));
   }
 }
 // Guest address 0x82E202E8
@@ -9532,6 +12825,41 @@ extern "C" void sub_82E202E8(PPCContext& __restrict ctx, uint8_t* base) {
     { double _rv = sw_lfs(REX_LOAD_U32(0x82000B48U)); ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.f1.f64 = _rv; return; } }
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82E24E78
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82E24E78(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82E24E78(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  int32_t a1_arg1 = (int32_t)ctx.r4.u64;
+  int32_t a2_arg2 = (int32_t)ctx.r5.u64;
+  int32_t a3_arg3 = (int32_t)ctx.r6.u64;
+  {
+    uint32_t v4_obj = a0_arg0;
+    REX_STORE_U32(((uint32_t)((v4_obj) + 0u)), (uint32_t)(int32_t)(a1_arg1));
+    REX_STORE_U32(((uint32_t)((v4_obj) + 4u)), (uint32_t)(int32_t)(a2_arg2));
+    REX_STORE_U32(((uint32_t)((v4_obj) + 8u)), (uint32_t)(int32_t)(a3_arg3));
+    REX_STORE_U8(((uint32_t)((v4_obj) + 12u)), (uint8_t)(uint8_t)(((uint8_t)(((int32_t)0x0ULL)))));
+    REX_STORE_U32(((uint32_t)((v4_obj) + 16u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    double v5_value = sw_lfs(REX_LOAD_U32(0x82000B48U));
+    REX_STORE_U32(((uint32_t)((v4_obj) + 20u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    REX_STORE_U32(((uint32_t)((v4_obj) + 60u)), sw_stfs(v5_value));
+    REX_STORE_U32(((uint32_t)((v4_obj) + 24u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    REX_STORE_U32(((uint32_t)((v4_obj) + 72u)), sw_stfs(v5_value));
+    REX_STORE_U32(((uint32_t)((v4_obj) + 28u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    REX_STORE_U32(((uint32_t)((v4_obj) + 76u)), sw_stfs(v5_value));
+    REX_STORE_U32(((uint32_t)((v4_obj) + 32u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    REX_STORE_U32(((uint32_t)((v4_obj) + 36u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    REX_STORE_U32(((uint32_t)((v4_obj) + 40u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    REX_STORE_U32(((uint32_t)((v4_obj) + 44u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    REX_STORE_U32(((uint32_t)((v4_obj) + 48u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    REX_STORE_U32(((uint32_t)((v4_obj) + 56u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    REX_STORE_U32(((uint32_t)((v4_obj) + 64u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+  }
 }
 // Guest address 0x82E24ED0
 extern "C" void sub_82E24ED0(PPCContext& __restrict ctx, uint8_t* base) {
@@ -9654,6 +12982,62 @@ extern "C" void sub_82E2E050(PPCContext& __restrict ctx, uint8_t* base) {
     REX_STORE_U32(((uint32_t)((a0_arg0) + 16u)), (uint32_t)(int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((a1_arg1) + 16u))))));
   }
 }
+// Guest address 0x82E2E948
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82E2E948(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82E2E948(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v2_self = a0_arg0;
+    uint32_t v3_ptr = a1_arg1;
+    (void)(({ uint32_t _c1 = v2_self; ctx.r3.u64 = (uint64_t)_c1; ctx.lr = 0x82E2E968u; sub_82E24B60(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    REX_STORE_U32(((uint32_t)((v2_self) + 0u)), (uint32_t)(uint32_t)(0x8205AF94U));
+    REX_STORE_U32(((uint32_t)((v2_self) + 8u)), (uint32_t)(int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v3_ptr) + 8u))))));
+    REX_STORE_U32(((uint32_t)((v2_self) + 12u)), (uint32_t)(int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v3_ptr) + 12u))))));
+    REX_STORE_U32(((uint32_t)((v2_self) + 16u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v3_ptr) + 16u))))));
+    (void)(({ uint32_t _c2 = ((uint32_t)((v2_self) + 20u)); uint32_t _c3 = ((uint32_t)((v3_ptr) + 20u)); ctx.r3.u64 = (uint64_t)_c2; ctx.r4.u64 = (uint64_t)_c3; ctx.lr = 0x82E2E998u; sub_82E2E5C0(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    { uint32_t _rv = v2_self; ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.u64 = (uint64_t)(uint32_t)(uint32_t)(_rv); return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82E2EB68
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82E2EB68(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82E2EB68(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_arg0__raw = ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v2_self = a0_arg0;
+    uint32_t v3_other = a1_arg1;
+    if (((uint8_t)(((uint32_t)(v2_self)) != ((uint32_t)(v3_other)))))
+    {
+      (void)(({ uint32_t _c1 = a0_arg0; ctx.r3.u64 = a0_arg0__raw; ctx.lr = 0x82E2EB90u; sub_82E24C48(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+      REX_STORE_U32(((uint32_t)((v2_self) + 8u)), (uint32_t)(int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v3_other) + 8u))))));
+      REX_STORE_U32(((uint32_t)((v2_self) + 12u)), (uint32_t)(int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v3_other) + 12u))))));
+      REX_STORE_U32(((uint32_t)((v2_self) + 16u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v3_other) + 16u))))));
+      (void)(({ uint32_t _c2 = ((uint32_t)((v2_self) + 20u)); uint32_t _c3 = ((uint32_t)((v3_other) + 20u)); ctx.r3.u64 = (uint64_t)_c2; ctx.r4.u64 = (uint64_t)_c3; ctx.lr = 0x82E2EBB4u; sub_82E2EA00(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+      { uint32_t _rv = a0_arg0; ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.u64 = (uint64_t)(uint32_t)(uint32_t)(_rv); return; } }
+    }
+    { uint32_t _rv = a0_arg0; ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.u64 = (uint64_t)(uint32_t)(uint32_t)(_rv); return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x82E2EE58
 extern "C" void sub_82E2EE58(PPCContext& __restrict ctx, uint8_t* base) {
   double a0_arg0 = ctx.f1.f64;
@@ -9738,6 +13122,36 @@ extern "C" void sub_82E2FD68(PPCContext& __restrict ctx, uint8_t* base) {
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
+// Guest address 0x82E2FDB0
+extern "C" void sub_82E2FDB0(PPCContext& __restrict ctx, uint8_t* base) {
+  double a0_arg0 = ctx.f1.f64;
+  int32_t a1_arg1 = (int32_t)ctx.r4.u64;
+  const uint64_t a1_arg1__raw = ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 96u;  // original frame: stwu r1,-96(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    (void)(({ ctx.lr = 0x82E2FDC8u; sub_82E2F010(ctx, base); (int32_t)ctx.r3.u64; }));
+    (void)(({ int32_t _c1 = a1_arg1; uint32_t _c2 = ((uint32_t)(0x8205B0BCU)); int32_t _c3 = ((int32_t)0x0ULL); int32_t _c4 = ((int32_t)0x0ULL); ctx.r3.u64 = a1_arg1__raw; ctx.r4.u64 = (uint64_t)_c2; ctx.r5.s64 = (int64_t)_c3; ctx.r6.s64 = (int64_t)_c4; ctx.lr = 0x82E2FDE0u; sub_82E26870(ctx, base); (int32_t)ctx.r3.u64; }));
+    (void)(({ int32_t _c5 = a1_arg1; uint32_t _c6 = ((uint32_t)(0x8205AC9CU)); int32_t _c7 = ((int32_t)0x0ULL); int32_t _c8 = ((int32_t)0x0ULL); ctx.r3.u64 = a1_arg1__raw; ctx.r4.u64 = (uint64_t)_c6; ctx.r5.s64 = (int64_t)_c7; ctx.r6.s64 = (int64_t)_c8; ctx.lr = 0x82E2FDE0u; sub_82E26870(ctx, base); (int32_t)ctx.r3.u64; }));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82E2FE10
+extern "C" void sub_82E2FE10(PPCContext& __restrict ctx, uint8_t* base) {
+  double a0_arg0 = ctx.f1.f64;
+  int32_t a1_arg1 = (int32_t)ctx.r4.u64;
+  const uint64_t a1_arg1__raw = ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 96u;  // original frame: stwu r1,-96(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    (void)(({ ctx.lr = 0x82E2FE28u; sub_82E2F010(ctx, base); (int32_t)ctx.r3.u64; }));
+    (void)(({ int32_t _c1 = a1_arg1; uint32_t _c2 = ((uint32_t)(0x8205B0BCU)); int32_t _c3 = ((int32_t)0x0ULL); int32_t _c4 = ((int32_t)0x0ULL); ctx.r3.u64 = a1_arg1__raw; ctx.r4.u64 = (uint64_t)_c2; ctx.r5.s64 = (int64_t)_c3; ctx.r6.s64 = (int64_t)_c4; ctx.lr = 0x82E2FE40u; sub_82E26870(ctx, base); (int32_t)ctx.r3.u64; }));
+    (void)(({ int32_t _c5 = a1_arg1; uint32_t _c6 = ((uint32_t)(0x8205ACB4U)); int32_t _c7 = ((int32_t)0x0ULL); int32_t _c8 = ((int32_t)0x0ULL); ctx.r3.u64 = a1_arg1__raw; ctx.r4.u64 = (uint64_t)_c6; ctx.r5.s64 = (int64_t)_c7; ctx.r6.s64 = (int64_t)_c8; ctx.lr = 0x82E2FE40u; sub_82E26870(ctx, base); (int32_t)ctx.r3.u64; }));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x82E30BD0
 extern "C" void sub_82E30BD0(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -9769,6 +13183,118 @@ extern "C" void sub_82E31168(PPCContext& __restrict ctx, uint8_t* base) {
     { ctx.f1.f64 = sw_lfs(REX_LOAD_U32(((uint32_t)((v3_entry) + 4u)))); return; }
   }
 }
+// Guest address 0x82E32040
+extern "C" void sub_82E32040(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_self__raw = ctx.r3.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 128u;  // original frame: stwu r1,-128(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  const uint32_t fp = (uint32_t)sp0 - 128u;  // r1 inside the body; frame objects live at fp+off
+  {
+    (void)(({ uint32_t _c1 = a0_self; ctx.r3.u64 = a0_self__raw; ctx.lr = 0x82E3205Cu; sub_82E31D60(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    REX_STORE_U32(((uint32_t)((a0_self) + 0u)), (uint32_t)(uint32_t)(((uint32_t)(0x8205B280U))));
+    (void)(({ uint32_t _c2 = ((uint32_t)((a0_self) + (uint32_t)(((int32_t)0x24ULL)))); uint32_t _c3 = ((uint32_t)(0x8205B428U)); int32_t _c4 = ((int32_t)(0 - (uint32_t)(((int32_t)0x1ULL)))); ctx.r3.u64 = (uint64_t)_c2; ctx.r4.u64 = (uint64_t)_c3; ctx.r5.s64 = (int64_t)_c4; ctx.lr = 0x82E3207Cu; sub_82E1D108(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    REX_STORE_U32(((uint32_t)((a0_self) + 48u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    REX_STORE_U32(((uint32_t)((a0_self) + 52u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    REX_STORE_U32(((uint32_t)((a0_self) + 56u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (void)(({ uint32_t _c5 = ((uint32_t)(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x0ULL)) * 8u)))); uint32_t _c6 = ((uint32_t)(0x8205B41CU)); ctx.r3.u64 = (uint64_t)_c5; ctx.r4.u64 = (uint64_t)_c6; ctx.lr = 0x82E320A0u; sub_82E1E078(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    (void)(({ uint32_t _c7 = a0_self; uint32_t _c8 = ((uint32_t)(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x0ULL)) * 8u)))); ctx.r3.u64 = a0_self__raw; ctx.r4.u64 = (uint64_t)_c8; ctx.lr = 0x82E320ACu; sub_82E24C88(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    (void)(({ uint32_t _c9 = ((uint32_t)(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x0ULL)) * 8u)))); ctx.r3.u64 = (uint64_t)_c9; ctx.lr = 0x82E320B4u; sub_82E1E310(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    (void)(({ uint32_t _c10 = ((uint32_t)(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x1ULL)) * 8u)))); uint32_t _c11 = ((uint32_t)(0x8202AF30U)); ctx.r3.u64 = (uint64_t)_c10; ctx.r4.u64 = (uint64_t)_c11; ctx.lr = 0x82E320A0u; sub_82E1E078(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    REX_STORE_U32(((uint32_t)((((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x1ULL)) * 8u))) + 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(0x82000B34U))));
+    (void)(({ uint32_t _c12 = ((uint32_t)((a0_self) + (uint32_t)(((int32_t)0x30ULL)))); uint32_t _c13 = ((uint32_t)(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x1ULL)) * 8u)))); ctx.r3.u64 = (uint64_t)_c12; ctx.r4.u64 = (uint64_t)_c13; ctx.lr = 0x82E320DCu; sub_82E30D68(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    (void)(({ uint32_t _c14 = ((uint32_t)(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x1ULL)) * 8u)))); ctx.r3.u64 = (uint64_t)_c14; ctx.lr = 0x82E320B4u; sub_82E1E310(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    { uint32_t _rv = a0_self; ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.u64 = (uint64_t)(uint32_t)(uint32_t)(_rv); return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82E32150
+extern "C" void sub_82E32150(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_self__raw = ctx.r3.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 128u;  // original frame: stwu r1,-128(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  const uint32_t fp = (uint32_t)sp0 - 128u;  // r1 inside the body; frame objects live at fp+off
+  {
+    (void)(({ uint32_t _c1 = a0_self; ctx.r3.u64 = a0_self__raw; ctx.lr = 0x82E3216Cu; sub_82E31D60(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    REX_STORE_U32(((uint32_t)((a0_self) + 0u)), (uint32_t)(uint32_t)(((uint32_t)(0x8205B2A4U))));
+    (void)(({ uint32_t _c2 = ((uint32_t)((a0_self) + (uint32_t)(((int32_t)0x24ULL)))); uint32_t _c3 = ((uint32_t)(0x8205B440U)); int32_t _c4 = ((int32_t)(0 - (uint32_t)(((int32_t)0x1ULL)))); ctx.r3.u64 = (uint64_t)_c2; ctx.r4.u64 = (uint64_t)_c3; ctx.r5.s64 = (int64_t)_c4; ctx.lr = 0x82E3218Cu; sub_82E1D108(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    REX_STORE_U32(((uint32_t)((a0_self) + 48u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    REX_STORE_U32(((uint32_t)((a0_self) + 52u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    REX_STORE_U32(((uint32_t)((a0_self) + 56u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (void)(({ uint32_t _c5 = ((uint32_t)(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x0ULL)) * 8u)))); uint32_t _c6 = ((uint32_t)(0x8205B438U)); ctx.r3.u64 = (uint64_t)_c5; ctx.r4.u64 = (uint64_t)_c6; ctx.lr = 0x82E321B0u; sub_82E1E078(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    (void)(({ uint32_t _c7 = a0_self; uint32_t _c8 = ((uint32_t)(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x0ULL)) * 8u)))); ctx.r3.u64 = a0_self__raw; ctx.r4.u64 = (uint64_t)_c8; ctx.lr = 0x82E321BCu; sub_82E24C88(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    (void)(({ uint32_t _c9 = ((uint32_t)(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x0ULL)) * 8u)))); ctx.r3.u64 = (uint64_t)_c9; ctx.lr = 0x82E321C4u; sub_82E1E310(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    (void)(({ uint32_t _c10 = ((uint32_t)(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x1ULL)) * 8u)))); uint32_t _c11 = ((uint32_t)(0x8202AF30U)); ctx.r3.u64 = (uint64_t)_c10; ctx.r4.u64 = (uint64_t)_c11; ctx.lr = 0x82E321B0u; sub_82E1E078(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    REX_STORE_U32(((uint32_t)((((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x1ULL)) * 8u))) + 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(0x82000B34U))));
+    (void)(({ uint32_t _c12 = ((uint32_t)((a0_self) + (uint32_t)(((int32_t)0x30ULL)))); uint32_t _c13 = ((uint32_t)(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x1ULL)) * 8u)))); ctx.r3.u64 = (uint64_t)_c12; ctx.r4.u64 = (uint64_t)_c13; ctx.lr = 0x82E321ECu; sub_82E30D68(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    (void)(({ uint32_t _c14 = ((uint32_t)(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x1ULL)) * 8u)))); ctx.r3.u64 = (uint64_t)_c14; ctx.lr = 0x82E321C4u; sub_82E1E310(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    { uint32_t _rv = a0_self; ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.u64 = (uint64_t)(uint32_t)(uint32_t)(_rv); return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82E32260
+extern "C" void sub_82E32260(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_self__raw = ctx.r3.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 128u;  // original frame: stwu r1,-128(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  const uint32_t fp = (uint32_t)sp0 - 128u;  // r1 inside the body; frame objects live at fp+off
+  {
+    (void)(({ uint32_t _c1 = a0_self; ctx.r3.u64 = a0_self__raw; ctx.lr = 0x82E3227Cu; sub_82E31D60(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    REX_STORE_U32(((uint32_t)((a0_self) + 0u)), (uint32_t)(uint32_t)(((uint32_t)(0x8205B2C8U))));
+    (void)(({ uint32_t _c2 = ((uint32_t)((a0_self) + (uint32_t)(((int32_t)0x24ULL)))); uint32_t _c3 = ((uint32_t)(0x8205B45CU)); int32_t _c4 = ((int32_t)(0 - (uint32_t)(((int32_t)0x1ULL)))); ctx.r3.u64 = (uint64_t)_c2; ctx.r4.u64 = (uint64_t)_c3; ctx.r5.s64 = (int64_t)_c4; ctx.lr = 0x82E3229Cu; sub_82E1D108(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    REX_STORE_U32(((uint32_t)((a0_self) + 48u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    REX_STORE_U32(((uint32_t)((a0_self) + 52u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    REX_STORE_U32(((uint32_t)((a0_self) + 56u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (void)(({ uint32_t _c5 = ((uint32_t)(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x0ULL)) * 8u)))); uint32_t _c6 = ((uint32_t)(0x8205B450U)); ctx.r3.u64 = (uint64_t)_c5; ctx.r4.u64 = (uint64_t)_c6; ctx.lr = 0x82E322C0u; sub_82E1E078(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    (void)(({ uint32_t _c7 = a0_self; uint32_t _c8 = ((uint32_t)(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x0ULL)) * 8u)))); ctx.r3.u64 = a0_self__raw; ctx.r4.u64 = (uint64_t)_c8; ctx.lr = 0x82E322CCu; sub_82E24C88(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    (void)(({ uint32_t _c9 = ((uint32_t)(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x0ULL)) * 8u)))); ctx.r3.u64 = (uint64_t)_c9; ctx.lr = 0x82E322D4u; sub_82E1E310(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    (void)(({ uint32_t _c10 = ((uint32_t)(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x1ULL)) * 8u)))); uint32_t _c11 = ((uint32_t)(0x8202AF30U)); ctx.r3.u64 = (uint64_t)_c10; ctx.r4.u64 = (uint64_t)_c11; ctx.lr = 0x82E322C0u; sub_82E1E078(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    REX_STORE_U32(((uint32_t)((((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x1ULL)) * 8u))) + 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(0x82000B34U))));
+    (void)(({ uint32_t _c12 = ((uint32_t)((a0_self) + (uint32_t)(((int32_t)0x30ULL)))); uint32_t _c13 = ((uint32_t)(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x1ULL)) * 8u)))); ctx.r3.u64 = (uint64_t)_c12; ctx.r4.u64 = (uint64_t)_c13; ctx.lr = 0x82E322FCu; sub_82E30D68(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    (void)(({ uint32_t _c14 = ((uint32_t)(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x1ULL)) * 8u)))); ctx.r3.u64 = (uint64_t)_c14; ctx.lr = 0x82E322D4u; sub_82E1E310(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    { uint32_t _rv = a0_self; ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.u64 = (uint64_t)(uint32_t)(uint32_t)(_rv); return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82E325F8
+extern "C" void sub_82E325F8(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_self__raw = ctx.r3.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 128u;  // original frame: stwu r1,-128(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  const uint32_t fp = (uint32_t)sp0 - 128u;  // r1 inside the body; frame objects live at fp+off
+  {
+    (void)(({ uint32_t _c1 = a0_self; ctx.r3.u64 = a0_self__raw; ctx.lr = 0x82E32614u; sub_82E31D60(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    REX_STORE_U32(((uint32_t)((a0_self) + 0u)), (uint32_t)(uint32_t)(((uint32_t)(0x8205B358U))));
+    (void)(({ uint32_t _c2 = ((uint32_t)((a0_self) + (uint32_t)(((int32_t)0x24ULL)))); uint32_t _c3 = ((uint32_t)(0x8205B4D0U)); int32_t _c4 = ((int32_t)(0 - (uint32_t)(((int32_t)0x1ULL)))); ctx.r3.u64 = (uint64_t)_c2; ctx.r4.u64 = (uint64_t)_c3; ctx.r5.s64 = (int64_t)_c4; ctx.lr = 0x82E32634u; sub_82E1D108(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    REX_STORE_U32(((uint32_t)((a0_self) + 48u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    REX_STORE_U32(((uint32_t)((a0_self) + 52u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    REX_STORE_U32(((uint32_t)((a0_self) + 56u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (void)(({ uint32_t _c5 = ((uint32_t)(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x0ULL)) * 8u)))); uint32_t _c6 = ((uint32_t)(0x8205B4C4U)); ctx.r3.u64 = (uint64_t)_c5; ctx.r4.u64 = (uint64_t)_c6; ctx.lr = 0x82E32658u; sub_82E1E078(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    (void)(({ uint32_t _c7 = a0_self; uint32_t _c8 = ((uint32_t)(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x0ULL)) * 8u)))); ctx.r3.u64 = a0_self__raw; ctx.r4.u64 = (uint64_t)_c8; ctx.lr = 0x82E32664u; sub_82E24C88(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    (void)(({ uint32_t _c9 = ((uint32_t)(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x0ULL)) * 8u)))); ctx.r3.u64 = (uint64_t)_c9; ctx.lr = 0x82E3266Cu; sub_82E1E310(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    (void)(({ uint32_t _c10 = ((uint32_t)(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x1ULL)) * 8u)))); uint32_t _c11 = ((uint32_t)(0x8202EAB0U)); ctx.r3.u64 = (uint64_t)_c10; ctx.r4.u64 = (uint64_t)_c11; ctx.lr = 0x82E32658u; sub_82E1E078(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    REX_STORE_U32(((uint32_t)((((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x1ULL)) * 8u))) + 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(0x82000B34U))));
+    (void)(({ uint32_t _c12 = ((uint32_t)((a0_self) + (uint32_t)(((int32_t)0x30ULL)))); uint32_t _c13 = ((uint32_t)(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x1ULL)) * 8u)))); ctx.r3.u64 = (uint64_t)_c12; ctx.r4.u64 = (uint64_t)_c13; ctx.lr = 0x82E32694u; sub_82E30D68(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    (void)(({ uint32_t _c14 = ((uint32_t)(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x1ULL)) * 8u)))); ctx.r3.u64 = (uint64_t)_c14; ctx.lr = 0x82E3266Cu; sub_82E1E310(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    { uint32_t _rv = a0_self; ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.u64 = (uint64_t)(uint32_t)(uint32_t)(_rv); return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x82E4CEB8
 extern "C" void sub_82E4CEB8(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -9781,6 +13307,34 @@ extern "C" void sub_82E4CEB8(PPCContext& __restrict ctx, uint8_t* base) {
     REX_STORE_U32(((uint32_t)((((uint32_t)((a0_d) + 0u))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32((((uint32_t)(((int32_t)0xCULL))))))));
     REX_STORE_U32(((uint32_t)((((uint32_t)((a0_d) + 0u))) + (uint32_t)(((int32_t)0x4ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32((((uint32_t)(((int32_t)0x10ULL))))))));
     REX_STORE_U32(((uint32_t)((((uint32_t)((a0_d) + 0u))) + (uint32_t)(((int32_t)0x5ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32((((uint32_t)(((int32_t)0x14ULL))))))));
+  }
+}
+// Guest address 0x82E4DBE0
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82E4DBE0(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82E4DBE0(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  {
+    uint32_t v2_self = a0_arg0;
+    uint32_t v3_ptr = a1_arg1;
+    REX_STORE_U32(((uint32_t)((v3_ptr) + 24u)), (uint32_t)(int32_t)(((int32_t)(((uint32_t)(((uint32_t)(((uint32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v2_self) + 96u)))))))) & ((uint32_t)(((uint32_t)0xFFFFFFFCULL)))))))));
+    REX_STORE_U32(((uint32_t)((v3_ptr) + 0u)), (uint32_t)(int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v2_self) + 4u))))));
+    REX_STORE_U32(((uint32_t)((v3_ptr) + 4u)), (uint32_t)(int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v2_self) + 8u))))));
+    REX_STORE_U32(((uint32_t)((v3_ptr) + 16u)), (uint32_t)(int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v2_self) + 12u))))));
+    REX_STORE_U32(((uint32_t)((v3_ptr) + 20u)), (uint32_t)(int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v2_self) + 16u))))));
+    REX_STORE_U32(((uint32_t)((v3_ptr) + 8u)), (uint32_t)(int32_t)(((int32_t)0xCULL)));
+    REX_STORE_U32(((uint32_t)((v3_ptr) + 12u)), (uint32_t)(int32_t)(((int32_t)0xCULL)));
+    REX_STORE_U32(((uint32_t)((v3_ptr) + 32u)), (uint32_t)(int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v2_self) + 80u))))));
+    REX_STORE_U32(((uint32_t)((v3_ptr) + 28u)), (uint32_t)(int32_t)(((int32_t)0x2ULL)));
+    REX_STORE_U32(((uint32_t)((v3_ptr) + 36u)), (uint32_t)(int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v2_self) + 180u))))));
+    REX_STORE_U32(((uint32_t)((v3_ptr) + 40u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_self) + 184u))))));
+    REX_STORE_U32(((uint32_t)((v3_ptr) + 44u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(((int32_t)0x1ULL)); return; }
   }
 }
 // Guest address 0x82E4DC50
@@ -9838,6 +13392,26 @@ extern "C" void sub_82E4F798(PPCContext& __restrict ctx, uint8_t* base) {
     { double _rv = (sw_rs(({ double _t5 = ((sw_rs(({ double _c1 = (sw_rs(({ double _t2 = (sw_rs((a0_a / a1_b))); double _t3 = (sw_lfs(REX_LOAD_U32(0x82000AE4U))); double _t4 = _t2 + _t3; _t2 != _t2 ? __builtin_bit_cast(double, __builtin_bit_cast(uint64_t, _t2) | 0x0008000000000000ull) : _t3 != _t3 ? __builtin_bit_cast(double, __builtin_bit_cast(uint64_t, _t3) | 0x0008000000000000ull) : _t4; }))); ctx.f1.f64 = _c1; ctx.lr = 0x82E4F7C0u; sub_82DD6AA8(ctx, base); ctx.fpscr.DisableFlushMode(); ctx.f1.f64; })))); double _t6 = (a1_b); double _t7 = _t5 * _t6; _t5 != _t5 ? __builtin_bit_cast(double, __builtin_bit_cast(uint64_t, _t5) | 0x0008000000000000ull) : _t6 != _t6 ? __builtin_bit_cast(double, __builtin_bit_cast(uint64_t, _t6) | 0x0008000000000000ull) : _t7; }))); ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.f1.f64 = _rv; return; } }
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82E4F9E8
+extern "C" void sub_82E4F9E8(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_out = (uint32_t)ctx.r3.u64;
+  uint32_t a1_v = (uint32_t)ctx.r4.u64;
+  double a2_s = ctx.f1.f64;
+  {
+    double v3_k = sw_rs((sw_lfs(REX_LOAD_U32(0x82000B34U)) / a2_s));
+    double v4_y = sw_lfs(REX_LOAD_U32(((uint32_t)((a1_v) + (uint32_t)(((int32_t)0x1ULL)) * 4u))));
+    double v5_x = sw_lfs(REX_LOAD_U32(((uint32_t)((a1_v) + (uint32_t)(((int32_t)0x0ULL)) * 4u))));
+    double v6_z = sw_lfs(REX_LOAD_U32(((uint32_t)((a1_v) + (uint32_t)(((int32_t)0x2ULL)) * 4u))));
+    double v7_k_c97 = v3_k;
+    uint32_t v8_out_c86 = a0_out;
+    uint32_t v9_out_c86_c95 = v8_out_c86;
+    REX_STORE_U32(((uint32_t)((v9_out_c86_c95) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), sw_stfs(sw_rs((v5_x * v7_k_c97))));
+    REX_STORE_U32(((uint32_t)((a0_out) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), sw_stfs(sw_rs((v4_y * v3_k))));
+    REX_STORE_U32(((uint32_t)((a0_out) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), sw_stfs(sw_rs((v6_z * v3_k))));
+  }
 }
 // Guest address 0x82E4FA80
 extern "C" void sub_82E4FA80(PPCContext& __restrict ctx, uint8_t* base) {
@@ -9909,11 +13483,7 @@ extern "C" void sub_82E53CE0(PPCContext& __restrict ctx, uint8_t* base) {
   }
 }
 // Guest address 0x82E548E0
-#if defined(KID_RESNAP2_SHADOW)
-extern "C" void kid_resnap2_plain_82E548E0(PPCContext& __restrict ctx, uint8_t* base) {
-#else
 extern "C" void sub_82E548E0(PPCContext& __restrict ctx, uint8_t* base) {
-#endif
 #pragma clang fp contract(off)
   ctx.fpscr.DisableFlushMode();
   double a0_arg0 = ctx.f1.f64;
@@ -9968,6 +13538,33 @@ extern "C" void sub_82E834A8(PPCContext& __restrict ctx, uint8_t* base) {
     REX_STORE_U32(((uint32_t)((v3_q) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_p) + (uint32_t)(((int32_t)(0 - (uint32_t)(((int32_t)0x33ULL))))) * 4u))))));
     REX_STORE_U32(((uint32_t)((v3_q) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_p) + (uint32_t)(((int32_t)(0 - (uint32_t)(((int32_t)0x32ULL))))) * 4u))))));
   }
+}
+// Guest address 0x82E83750
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82E83750(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82E83750(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_arg0__raw = ctx.r3.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 96u;  // original frame: stwu r1,-96(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v1_self = a0_arg0;
+    REX_STORE_U32(((uint32_t)((v1_self) + 96u)), sw_stfs(sw_lfs(REX_LOAD_U32(0x82000B3CU))));
+    REX_STORE_U32(((uint32_t)((v1_self) + 76u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    REX_STORE_U32(((uint32_t)((v1_self) + 80u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    REX_STORE_U32(((uint32_t)((v1_self) + 84u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    REX_STORE_U32(((uint32_t)((v1_self) + 88u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    REX_STORE_U32(((uint32_t)((v1_self) + 92u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    (void)(({ uint32_t _c1 = ((uint32_t)(((uint32_t)((v1_self) + 100u)))); ctx.r3.u64 = (uint64_t)_c1; ctx.lr = 0x82E83790u; sub_82E86090(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    (void)(({ uint32_t _c2 = a0_arg0; int32_t _c3 = ((int32_t)0x0ULL); int32_t _c4 = ((int32_t)0x4CULL); ctx.r3.u64 = a0_arg0__raw; ctx.r4.s64 = (int64_t)_c3; ctx.r5.s64 = (int64_t)_c4; ctx.lr = 0x82E837A0u; sub_82DDB280(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    { uint32_t _rv = a0_arg0; ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.u64 = (uint64_t)(uint32_t)(uint32_t)(_rv); return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
 // Guest address 0x82E84588
 extern "C" void sub_82E84588(PPCContext& __restrict ctx, uint8_t* base) {
@@ -10103,6 +13700,30 @@ extern "C" void sub_82E87BE8(PPCContext& __restrict ctx, uint8_t* base) {
     { ctx.f1.f64 = sw_rs(-std::fma(sw_lfs(REX_LOAD_U32(((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x3ULL)) * 4u)))), sw_lfs(REX_LOAD_U32(((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x3ULL)) * 4u)))), -((sw_rs(std::fma(v7_dz, v7_dz, (v6_s))))))); return; }
   }
 }
+// Guest address 0x82E87C28
+extern "C" void sub_82E87C28(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  {
+    double v2_temp_f12;
+    double v3_temp_f9;
+    double v4_temp_f6;
+    double v5_temp_f4;
+    double v6_temp_f3;
+    double v7_temp_f2;
+    double v8_temp_f1;
+    (void)((v2_temp_f12 = (sw_rs((sw_lfs(REX_LOAD_U32(((uint32_t)((a0_arg0) + (uint32_t)(((int32_t)0x1ULL)) * 4u)))) - sw_lfs(REX_LOAD_U32(((uint32_t)((a1_arg1) + (uint32_t)(((int32_t)0x1ULL)) * 4u)))))))));
+    (void)((v3_temp_f9 = (sw_rs((sw_lfs(REX_LOAD_U32(((uint32_t)((a0_arg0) + (uint32_t)(((int32_t)0x2ULL)) * 4u)))) - sw_lfs(REX_LOAD_U32(((uint32_t)((a1_arg1) + (uint32_t)(((int32_t)0x2ULL)) * 4u)))))))));
+    (void)((v4_temp_f6 = (sw_rs((sw_lfs(REX_LOAD_U32(((uint32_t)((a0_arg0) + (uint32_t)(((int32_t)0x0ULL)) * 4u)))) - sw_lfs(REX_LOAD_U32(((uint32_t)((a1_arg1) + (uint32_t)(((int32_t)0x0ULL)) * 4u)))))))));
+    (void)((v5_temp_f4 = (sw_rs((v2_temp_f12 * v2_temp_f12)))));
+    (void)((v6_temp_f3 = (sw_rs(std::fma(v3_temp_f9, v3_temp_f9, (v5_temp_f4))))));
+    (void)((v7_temp_f2 = (sw_rs(std::fma(v4_temp_f6, v4_temp_f6, (v6_temp_f3))))));
+    (void)((v8_temp_f1 = (sw_rs(-std::fma(sw_lfs(REX_LOAD_U32(((uint32_t)((a1_arg1) + (uint32_t)(((int32_t)0x3ULL)) * 4u)))), sw_lfs(REX_LOAD_U32(((uint32_t)((a1_arg1) + (uint32_t)(((int32_t)0x3ULL)) * 4u)))), -(v7_temp_f2))))));
+    { ctx.f1.f64 = v8_temp_f1; return; }
+  }
+}
 // Guest address 0x82E8C898
 extern "C" void sub_82E8C898(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -10154,6 +13775,36 @@ extern "C" void sub_82E8CE68(PPCContext& __restrict ctx, uint8_t* base) {
     REX_STORE_U32((((uint32_t)((a0_arg0) + (uint32_t)(((int32_t)0xCULL))))), sw_stfs(v2_f));
   }
 }
+// Guest address 0x82E8D158
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82E8D158(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82E8D158(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_self__raw = ctx.r3.u64;
+  double a1_f = ctx.f1.f64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 96u;  // original frame: stwu r1,-96(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    REX_STORE_U32(a0_self, (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    REX_STORE_U32((((uint32_t)((a0_self) + (uint32_t)(((int32_t)0x4ULL))))), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    double v2_t = a1_f;
+    double v3_c = sw_lfs(REX_LOAD_U32(0x82000B48U));
+    REX_STORE_U32((((uint32_t)((a0_self) + (uint32_t)(((int32_t)0x8ULL))))), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    if (sw_flt(a1_f, v3_c))
+    {
+      (void)((v2_t = (v3_c)));
+    }
+    REX_STORE_U32((((uint32_t)((a0_self) + (uint32_t)(((int32_t)0xCULL))))), sw_stfs(v2_t));
+    (void)(({ uint32_t _c1 = a0_self; ctx.r3.u64 = a0_self__raw; ctx.lr = 0x82E8D1A0u; sub_82E8CA50(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    { uint32_t _rv = a0_self; ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.u64 = (uint64_t)(uint32_t)(uint32_t)(_rv); return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x82E8D238
 extern "C" void sub_82E8D238(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -10192,6 +13843,41 @@ extern "C" void sub_82E8D278(PPCContext& __restrict ctx, uint8_t* base) {
     REX_STORE_U32(((uint32_t)((a0_self) + 12u)), sw_stfs(sw_lfs(REX_LOAD_U32(0x8200521CU))));
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82E9A758
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82E9A758(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82E9A758(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  {
+    uint32_t v1_self = a0_arg0;
+    double v2_value;
+    REX_STORE_U32(((uint32_t)((v1_self) + 72u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    (void)((v2_value = (sw_lfs(REX_LOAD_U32(0x82000B48U)))));
+    REX_STORE_U32(((uint32_t)((v1_self) + 0u)), (uint32_t)(uint32_t)(0x82060A44U));
+    REX_STORE_U32(((uint32_t)((v1_self) + 32u)), sw_stfs(v2_value));
+    REX_STORE_U32(((uint32_t)((v1_self) + 76u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    REX_STORE_U32(((uint32_t)((v1_self) + 28u)), sw_stfs(v2_value));
+    REX_STORE_U32(((uint32_t)((v1_self) + 4u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    REX_STORE_U32(((uint32_t)((v1_self) + 24u)), sw_stfs(v2_value));
+    REX_STORE_U32(((uint32_t)((v1_self) + 8u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    REX_STORE_U32(((uint32_t)((v1_self) + 12u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    REX_STORE_U32(((uint32_t)((v1_self) + 16u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    REX_STORE_U32(((uint32_t)((v1_self) + 20u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    REX_STORE_U32(((uint32_t)((v1_self) + 36u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    REX_STORE_U32(((uint32_t)((v1_self) + 40u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    REX_STORE_U32(((uint32_t)((v1_self) + 44u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    REX_STORE_U32(((uint32_t)((v1_self) + 48u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    REX_STORE_U32(((uint32_t)((v1_self) + 52u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    REX_STORE_U32(((uint32_t)((v1_self) + 56u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    REX_STORE_U32(((uint32_t)((v1_self) + 60u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    REX_STORE_U32(((uint32_t)((v1_self) + 64u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+    REX_STORE_U32(((uint32_t)((v1_self) + 68u)), (uint32_t)(int32_t)(((int32_t)0x0ULL)));
+  }
 }
 // Guest address 0x82E9CD60
 extern "C" void sub_82E9CD60(PPCContext& __restrict ctx, uint8_t* base) {
@@ -10267,6 +13953,31 @@ extern "C" void sub_82EA01A8(PPCContext& __restrict ctx, uint8_t* base) {
       (void)((v2_ret = (sw_rs(({ double _t10 = (v3_value); double _t11 = (a1_arg1); double _t12 = _t10 * _t11; _t10 != _t10 ? __builtin_bit_cast(double, __builtin_bit_cast(uint64_t, _t10) | 0x0008000000000000ull) : _t11 != _t11 ? __builtin_bit_cast(double, __builtin_bit_cast(uint64_t, _t11) | 0x0008000000000000ull) : _t12; })))));
     }
     { ctx.f1.f64 = v2_ret; return; }
+  }
+}
+// Guest address 0x82EA01F8
+extern "C" void sub_82EA01F8(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  double a1_arg1 = ctx.f1.f64;
+  {
+    uint32_t v2_flags = a0_arg0;
+    double v3_value = sw_lfs(REX_LOAD_U32(0x82000B34U));
+    if (((uint8_t)(((uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((v2_flags) + 0u)))))) != ((uint32_t)(((uint32_t)0x0ULL))))))
+    {
+      (void)((v3_value = (sw_lfs(REX_LOAD_U32(((uint32_t)((a0_arg0) + 0u)))))));
+    }
+    if (((uint8_t)(((uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((v2_flags) + 4u)))))) != ((uint32_t)(((uint32_t)0x0ULL))))))
+    {
+      (void)((v3_value = (sw_rs(({ double _t1 = (sw_lfs(REX_LOAD_U32(((uint32_t)((a0_arg0) + 4u))))); double _t2 = (v3_value); double _t3 = _t1 * _t2; _t1 != _t1 ? __builtin_bit_cast(double, __builtin_bit_cast(uint64_t, _t1) | 0x0008000000000000ull) : _t2 != _t2 ? __builtin_bit_cast(double, __builtin_bit_cast(uint64_t, _t2) | 0x0008000000000000ull) : _t3; })))));
+    }
+    if (((uint8_t)(((uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((v2_flags) + 8u)))))) != ((uint32_t)(((uint32_t)0x0ULL))))))
+    {
+      double v4_mul_b = sw_rs(({ double _t4 = (sw_lfs(REX_LOAD_U32(((uint32_t)((a0_arg0) + 8u))))); double _t5 = (v3_value); double _t6 = _t4 * _t5; _t4 != _t4 ? __builtin_bit_cast(double, __builtin_bit_cast(uint64_t, _t4) | 0x0008000000000000ull) : _t5 != _t5 ? __builtin_bit_cast(double, __builtin_bit_cast(uint64_t, _t5) | 0x0008000000000000ull) : _t6; }));
+      { ctx.f1.f64 = sw_rs((a1_arg1 / v4_mul_b)); return; }
+    }
+    { ctx.f1.f64 = sw_rs((a1_arg1 / v3_value)); return; }
   }
 }
 // Guest address 0x82EA03F8
@@ -10565,6 +14276,52 @@ extern "C" void sub_82EFE030(PPCContext& __restrict ctx, uint8_t* base) {
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
+// Guest address 0x82EFE078
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82EFE078(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82EFE078(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_a = (uint32_t)ctx.r3.u64;
+  uint32_t a1_b = (uint32_t)ctx.r4.u64;
+  uint32_t a2_c = (uint32_t)ctx.r5.u64;
+  int32_t a3_d = (int32_t)ctx.r6.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 128u;  // original frame: stwu r1,-128(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  const uint32_t fp = (uint32_t)sp0 - 128u;  // r1 inside the body; frame objects live at fp+off
+  {
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x0ULL)) * 4u))))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x1ULL)) * 4u))))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x2ULL)) * 4u))))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a2_c) + (uint32_t)(((int32_t)0x0ULL)) * 4u))))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x4ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a2_c) + (uint32_t)(((int32_t)0x1ULL)) * 4u))))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x5ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a2_c) + (uint32_t)(((int32_t)0x2ULL)) * 4u))))));
+    REX_STORE_U32((((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x18ULL))))), (uint32_t)(int32_t)(a3_d));
+    (void)(({ uint32_t _c1 = ((uint32_t)((a0_a) + (uint32_t)(((int32_t)0xCULL)))); uint32_t _c2 = ((uint32_t)(fp + 80)); ctx.r3.u64 = (uint64_t)_c1; ctx.r4.u64 = (uint64_t)_c2; ctx.lr = 0x82EFE0C8u; sub_82EFEF48(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82F035B8
+extern "C" void sub_82F035B8(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 96u;  // original frame: stwu r1,-96(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v1_obj = ((uint32_t)REX_LOAD_U32(((uint32_t)((a0_arg0) + 32u))));
+    if (((uint8_t)(((uint32_t)(v1_obj)) != ((uint32_t)(((uint32_t)(((int32_t)0x0ULL))))))))
+    {
+      { double _rv = sw_rs((sw_lfs(REX_LOAD_U32(0x82000B34U)) / ({ uint32_t _c1 = v1_obj; uint32_t _f2 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v1_obj) + 0u))))) + (uint32_t)(((int32_t)0xFULL)) * 4u)))); ctx.r3.u64 = (uint64_t)_c1; ctx.ctr.u64 = _f2; ctx.lr = 0x82F035E0u; REX_CALL_INDIRECT_FUNC(_f2); ctx.fpscr.DisableFlushMode(); ctx.f1.f64; }))); ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.f1.f64 = _rv; return; } }
+    }
+    { double _rv = sw_lfs(REX_LOAD_U32(0x82000B48U)); ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.f1.f64 = _rv; return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x82F05218
 extern "C" void sub_82F05218(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -10580,6 +14337,25 @@ extern "C" void sub_82F05218(PPCContext& __restrict ctx, uint8_t* base) {
     { double _rv = sw_lfs(REX_LOAD_U32(0x82000B48U)); ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.f1.f64 = _rv; return; } }
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82F154A8
+extern "C" void sub_82F154A8(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_p = (uint32_t)ctx.r3.u64;
+  {
+    double v1_a = sw_lfs(REX_LOAD_U32(((uint32_t)((a0_p) + (uint32_t)(((int32_t)0x1ULL)) * 4u))));
+    if (sw_flt(v1_a, sw_lfs(REX_LOAD_U32(0x82000B48U))))
+      { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(((int32_t)0x1ULL)); return; }
+    if (sw_fgt(v1_a, sw_lfs(REX_LOAD_U32(0x82000B34U))))
+      { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(((int32_t)0x2ULL)); return; }
+    double v2_b = sw_lfs(REX_LOAD_U32(((uint32_t)((a0_p) + (uint32_t)(((int32_t)0x2ULL)) * 4u))));
+    if (sw_flt(v2_b, sw_lfs(REX_LOAD_U32(0x82000B48U))))
+      { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(((int32_t)0x3ULL)); return; }
+    if (sw_fgt(v2_b, sw_lfs(REX_LOAD_U32(0x82000B34U))))
+      { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(((int32_t)0x4ULL)); return; }
+    { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(((int32_t)0x0ULL)); return; }
+  }
 }
 // Guest address 0x82F21F18
 extern "C" void sub_82F21F18(PPCContext& __restrict ctx, uint8_t* base) {
@@ -10604,6 +14380,23 @@ extern "C" void sub_82F22168(PPCContext& __restrict ctx, uint8_t* base) {
   uint32_t a0_p = (uint32_t)ctx.r3.u64;
   {
     { ctx.f1.f64 = sw_lfs(REX_LOAD_U32((((uint32_t)((a0_p) + (uint32_t)(((int32_t)0x80ULL))))))); return; }
+  }
+}
+// Guest address 0x82F222C0
+extern "C" void sub_82F222C0(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_out = (uint32_t)ctx.r3.u64;
+  uint32_t a1_base = (uint32_t)ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64;
+  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
+  {
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -2064))) + 0u)), sw_stfs(sw_lfs(REX_LOAD_U32((((uint32_t)((a1_base) + (uint32_t)(((int32_t)0x74ULL)))))))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -2064))) + 4u)), sw_stfs(sw_lfs(REX_LOAD_U32((((uint32_t)((a1_base) + (uint32_t)(((int32_t)0x78ULL)))))))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -2064))) + 8u)), sw_stfs(sw_lfs(REX_LOAD_U32((((uint32_t)((a1_base) + (uint32_t)(((int32_t)0x7CULL)))))))));
+    REX_STORE_U32(((uint32_t)((a0_out) + 0u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((((uint32_t)(fp + -2064))) + 0u))))));
+    REX_STORE_U32(((uint32_t)((a0_out) + 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((((uint32_t)(fp + -2064))) + 4u))))));
+    REX_STORE_U32(((uint32_t)((a0_out) + 8u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((((uint32_t)(fp + -2064))) + 8u))))));
   }
 }
 // Guest address 0x82F22380
@@ -10645,6 +14438,26 @@ extern "C" void sub_82F269C8(PPCContext& __restrict ctx, uint8_t* base) {
   {
     { ctx.f1.f64 = sw_lfs(REX_LOAD_U32(((uint32_t)((a0_p) + (uint32_t)(((int32_t)0x1EULL)) * 4u)))); return; }
   }
+}
+// Guest address 0x82F2B540
+extern "C" void sub_82F2B540(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_self__raw = ctx.r3.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 96u;  // original frame: stwu r1,-96(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    (void)(({ uint32_t _c1 = a0_self; ctx.r3.u64 = a0_self__raw; ctx.lr = 0x82F2B558u; sub_82F27EB8(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    (void)(({ int32_t _c2 = ((int32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 336u)))); double _c3 = sw_lfs(REX_LOAD_U32(((uint32_t)((a0_self) + 120u)))); ctx.r3.s64 = (int64_t)_c2; ctx.f1.f64 = _c3; ctx.lr = 0x82F2B564u; sub_82F6F1A0(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    if (((uint8_t)(((uint32_t)(((uint32_t)(((uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 144u)))))) + ((uint32_t)(((uint32_t)(((int32_t)0x1ULL))))))))) == ((uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 128u)))))))))
+    {
+      (void)(({ uint32_t _c4 = a0_self; ctx.r3.u64 = a0_self__raw; ctx.lr = 0x82F2B580u; sub_82F28220(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    }
+    (void)(({ uint32_t _c5 = a0_self; ctx.r3.u64 = a0_self__raw; ctx.lr = 0x82F2B588u; sub_82F29A00(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
 // Guest address 0x82F30EA0
 extern "C" void sub_82F30EA0(PPCContext& __restrict ctx, uint8_t* base) {
@@ -10802,6 +14615,37 @@ extern "C" void sub_82F42D80(PPCContext& __restrict ctx, uint8_t* base) {
     { ctx.f1.f64 = sw_lfs(REX_LOAD_U32(((((uint32_t)((a0_p) + (uint32_t)(((int32_t)0x1D8ULL)))))))); return; }
   }
 }
+// Guest address 0x82F42D88
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82F42D88(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82F42D88(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  double a1_arg1 = ctx.f1.f64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 96u;  // original frame: stwu r1,-96(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  const uint32_t fp = (uint32_t)sp0 - 96u;  // r1 inside the body; frame objects live at fp+off
+  {
+    uint32_t v2_obj = a0_self;
+    uint32_t v3_flags = ((uint32_t)REX_LOAD_U32(((uint32_t)((v2_obj) + 332u))));
+    REX_STORE_U32(((uint32_t)((v2_obj) + 472u)), sw_stfs(a1_arg1));
+    if (((uint8_t)(((uint32_t)((((uint32_t)(((uint32_t)(v3_flags)) & ((uint32_t)(((uint32_t)(((int32_t)0x80ULL)))))))))) == ((uint32_t)(((uint32_t)(((int32_t)0x0ULL))))))))
+    {
+      uint32_t v4_ptr = ((uint32_t)REX_LOAD_U32(((uint32_t)((v2_obj) + 236u))));
+      REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_obj) + 476u))))));
+      REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), sw_stfs(a1_arg1));
+      if (((uint8_t)(((uint32_t)(v4_ptr)) != ((uint32_t)(((uint32_t)(((int32_t)0x0ULL))))))))
+      {
+        (void)(({ uint32_t _c1 = v4_ptr; int32_t _c2 = ((int32_t)0x4ULL); uint32_t _c3 = ((uint32_t)(fp + 80)); int32_t _c4 = ((int32_t)0x8ULL); ctx.r3.u64 = (uint64_t)_c1; ctx.r4.s64 = (int64_t)_c2; ctx.r5.u64 = (uint64_t)_c3; ctx.r6.s64 = (int64_t)_c4; ctx.lr = 0x82F42DD4u; sub_82F68070(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+      }
+    }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x82F42DE8
 extern "C" void sub_82F42DE8(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -10810,6 +14654,31 @@ extern "C" void sub_82F42DE8(PPCContext& __restrict ctx, uint8_t* base) {
   {
     { ctx.f1.f64 = sw_lfs(REX_LOAD_U32(((((uint32_t)((a0_p) + (uint32_t)(((int32_t)0x1DCULL)))))))); return; }
   }
+}
+// Guest address 0x82F42DF0
+extern "C" void sub_82F42DF0(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  double a1_arg1 = ctx.f1.f64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 96u;  // original frame: stwu r1,-96(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  const uint32_t fp = (uint32_t)sp0 - 96u;  // r1 inside the body; frame objects live at fp+off
+  {
+    REX_STORE_U32(((uint32_t)((a0_self) + 476u)), sw_stfs(a1_arg1));
+    if (((uint8_t)(((uint32_t)((((uint32_t)(((uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 332u)))))) & ((uint32_t)(((uint32_t)(((int32_t)0x80ULL)))))))))) == ((uint32_t)(((uint32_t)(((int32_t)0x0ULL))))))))
+    {
+      REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a0_self) + 472u))))));
+      REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), sw_stfs(a1_arg1));
+      uint32_t v2_ptr = ((uint32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 236u))));
+      if (((uint8_t)(((uint32_t)(v2_ptr)) != ((uint32_t)(((uint32_t)(((int32_t)0x0ULL))))))))
+      {
+        (void)(({ uint32_t _c1 = v2_ptr; int32_t _c2 = ((int32_t)0x4ULL); uint32_t _c3 = ((uint32_t)(fp + 80)); int32_t _c4 = ((int32_t)0x8ULL); ctx.r3.u64 = (uint64_t)_c1; ctx.r4.s64 = (int64_t)_c2; ctx.r5.u64 = (uint64_t)_c3; ctx.r6.s64 = (int64_t)_c4; ctx.lr = 0x82F42E3Cu; sub_82F68070(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+      }
+    }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
 // Guest address 0x82F42E58
 extern "C" void sub_82F42E58(PPCContext& __restrict ctx, uint8_t* base) {
@@ -10858,6 +14727,17 @@ extern "C" void sub_82F42E78(PPCContext& __restrict ctx, uint8_t* base) {
     { ctx.f1.f64 = sw_lfs(REX_LOAD_U32((((uint32_t)((a0_p) + (uint32_t)(((int32_t)0x17CULL))))))); return; }
   }
 }
+// Guest address 0x82F42E80
+extern "C" void sub_82F42E80(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  double a1_arg1 = ctx.f1.f64;
+  {
+    uint32_t v2_self = a0_arg0;
+    REX_STORE_U32(((uint32_t)((v2_self) + 380u)), sw_stfs(a1_arg1));
+  }
+}
 // Guest address 0x82F42E88
 extern "C" void sub_82F42E88(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -10887,9 +14767,10 @@ extern "C" void sub_82F42F18(PPCContext& __restrict ctx, uint8_t* base) {
 extern "C" void sub_82F42F68(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
   ctx.fpscr.DisableFlushMode();
-  uint32_t a0_p = (uint32_t)ctx.r3.u64;
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
   {
-    { ctx.f1.f64 = sw_lfs(REX_LOAD_U32((((uint32_t)((a0_p) + (uint32_t)(((int32_t)0x1FCULL))))))); return; }
+    uint32_t v1_obj = a0_arg0;
+    { ctx.f1.f64 = sw_lfs(REX_LOAD_U32(((uint32_t)((v1_obj) + 508u)))); return; }
   }
 }
 // Guest address 0x82F42F70
@@ -10901,6 +14782,28 @@ extern "C" void sub_82F42F70(PPCContext& __restrict ctx, uint8_t* base) {
   {
     REX_STORE_U32(((uint32_t)((a0_p) + (uint32_t)(((int32_t)0x7FULL)) * 4u)), sw_stfs(a1_v));
   }
+}
+// Guest address 0x82F42FA0
+extern "C" void sub_82F42FA0(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_arg0__raw = ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  {
+    uint32_t v2_self = a0_arg0;
+    uint32_t v3_ptr = ((uint32_t)REX_LOAD_U32(((uint32_t)((v2_self) + 612u))));
+    REX_STORE_U32(((uint32_t)((v3_ptr) + 0u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a1_arg1) + (uint32_t)(((int32_t)0x0ULL)) * 4u))))));
+    REX_STORE_U32(((uint32_t)((v3_ptr) + 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a1_arg1) + (uint32_t)(((int32_t)0x1ULL)) * 4u))))));
+    REX_STORE_U32(((uint32_t)((v3_ptr) + 8u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a1_arg1) + (uint32_t)(((int32_t)0x2ULL)) * 4u))))));
+    (void)(({ uint32_t _t1 = (((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v2_self) + 612u))))) + 12u))); uint32_t _t2 = (uint32_t)REX_LOAD_U32(_t1); uint32_t _t3 = (uint32_t)((uint32_t)(((uint32_t)(_t2)) | ((uint32_t)(((uint32_t)(((int32_t)0x1ULL))))))); REX_STORE_U32(_t1, (uint32_t)_t3); _t3; }));
+    if (((uint8_t)(((int32_t)(((int32_t)((((uint32_t)(((uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((v2_self) + 336u)))))) & ((uint32_t)(((uint32_t)(((int32_t)0x8000ULL)))))))))))) == ((int32_t)(((int32_t)0x0ULL))))))
+    {
+      (void)(({ uint32_t _c4 = ((uint32_t)REX_LOAD_U32(((uint32_t)((v2_self) + 328u)))); uint32_t _c5 = a0_arg0; ctx.r3.u64 = (uint64_t)_c4; ctx.r4.u64 = a0_arg0__raw; ctx.r1.u64 = sp0; ctx.lr = lr0; sub_82F2C5A8(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
 // Guest address 0x82F45438
 extern "C" void sub_82F45438(PPCContext& __restrict ctx, uint8_t* base) {
@@ -10979,6 +14882,50 @@ extern "C" void sub_82F48EF8(PPCContext& __restrict ctx, uint8_t* base) {
     REX_STORE_U32(((uint32_t)((a0_o) + 8u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a0_o) + 0u))))));
   }
 }
+// Guest address 0x82F49630
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82F49630(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82F49630(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  int32_t a0_arg0 = (int32_t)ctx.r3.u64;
+  const uint64_t a0_arg0__raw = ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 128u;  // original frame: stwu r1,-128(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  const uint32_t fp = (uint32_t)sp0 - 128u;  // r1 inside the body; frame objects live at fp+off
+  {
+    uint32_t v2_ptr = ({ uint32_t _c1 = ((uint32_t)(((uint32_t)(fp + 80)))); int32_t _c2 = a0_arg0; ctx.r3.u64 = (uint64_t)_c1; ctx.r4.u64 = a0_arg0__raw; ctx.lr = 0x82F49650u; sub_82F49208(ctx, base); ctx.fpscr.DisableFlushMode(); (uint32_t)ctx.r3.u64; });
+    REX_STORE_U32(((uint32_t)((a1_arg1) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_ptr) + 0u))))));
+    REX_STORE_U32(((uint32_t)((a1_arg1) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_ptr) + 4u))))));
+    REX_STORE_U32(((uint32_t)((a1_arg1) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_ptr) + 8u))))));
+    REX_STORE_U32(((uint32_t)((a1_arg1) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_ptr) + 12u))))));
+    REX_STORE_U32(((uint32_t)((a1_arg1) + (uint32_t)(((int32_t)0x4ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_ptr) + 16u))))));
+    REX_STORE_U32(((uint32_t)((a1_arg1) + (uint32_t)(((int32_t)0x5ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_ptr) + 20u))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82F61B70
+extern "C" void sub_82F61B70(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_a = (uint32_t)ctx.r3.u64;
+  uint32_t a1_b = (uint32_t)ctx.r4.u64;
+  const uint64_t a1_b__raw = ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v2_o = ((uint32_t)REX_LOAD_U32((((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x18ULL)))))));
+    double v3_f = ({ uint32_t _c1 = v2_o; uint32_t _f2 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(v2_o))) + (uint32_t)(((int32_t)0x30ULL)) * 4u)))); ctx.r3.u64 = (uint64_t)_c1; ctx.ctr.u64 = _f2; ctx.lr = 0x82F61BA0u; REX_CALL_INDIRECT_FUNC(_f2); ctx.fpscr.DisableFlushMode(); ctx.f1.f64; });
+    REX_STORE_U32((((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x6CULL))))), sw_stfs(v3_f));
+    (void)(({ uint32_t _c3 = ((uint32_t)((a0_a) + (uint32_t)(((int32_t)0xCULL)))); uint32_t _c4 = a1_b; int32_t _c5 = ((int32_t)REX_LOAD_U32((((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x4ULL))))))); ctx.r3.u64 = (uint64_t)_c3; ctx.r4.u64 = a1_b__raw; ctx.r5.s64 = (int64_t)_c5; ctx.lr = 0x82F61BB4u; sub_82F1CB50(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x82F63318
 extern "C" void sub_82F63318(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -11045,6 +14992,24 @@ extern "C" void sub_82F64698(PPCContext& __restrict ctx, uint8_t* base) {
   {
     { ctx.f1.f64 = sw_lfs(REX_LOAD_U32((((uint32_t)((a0_p) + (uint32_t)(((int32_t)0x2CULL))))))); return; }
   }
+}
+// Guest address 0x82F649C8
+extern "C" void sub_82F649C8(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_self__raw = ctx.r3.u64;
+  uint32_t a1_arg = (uint32_t)ctx.r4.u64;
+  const uint64_t a1_arg__raw = ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v2_f = ((uint32_t)REX_LOAD_U32((((uint32_t)((((uint32_t)REX_LOAD_U32(a0_self))) + (uint32_t)(((int32_t)0x24ULL)))))));
+    REX_STORE_U32((((uint32_t)((a1_arg) + (uint32_t)(((int32_t)0x40ULL))))), sw_stfs(({ uint32_t _c1 = a0_self; uint32_t _f2 = v2_f; ctx.r3.u64 = a0_self__raw; ctx.ctr.u64 = _f2; ctx.lr = 0x82F649F4u; REX_CALL_INDIRECT_FUNC(_f2); ctx.fpscr.DisableFlushMode(); ctx.f1.f64; })));
+    (void)(({ uint32_t _c3 = ((uint32_t)((a0_self) - (uint32_t)(((int32_t)0x48ULL)))); uint32_t _c4 = a1_arg; int32_t _c5 = ((int32_t)REX_LOAD_U32((((uint32_t)((a0_self) + (uint32_t)(((int32_t)0x4ULL))))))); ctx.r3.u64 = (uint64_t)_c3; ctx.r4.u64 = a1_arg__raw; ctx.r5.s64 = (int64_t)_c5; ctx.lr = 0x82F64A08u; sub_82F648A8(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
 // Guest address 0x82F65370
 extern "C" void sub_82F65370(PPCContext& __restrict ctx, uint8_t* base) {
@@ -11320,6 +15285,57 @@ extern "C" void sub_82F70C98(PPCContext& __restrict ctx, uint8_t* base) {
   {
     { ctx.f1.f64 = sw_lfs(REX_LOAD_U32((((uint32_t)((a0_p) + (uint32_t)(((int32_t)0x3CULL))))))); return; }
   }
+}
+// Guest address 0x82F70CC8
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82F70CC8(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82F70CC8(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  uint32_t a1_out = (uint32_t)ctx.r4.u64;
+  const uint64_t a1_out__raw = ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 96u;  // original frame: stwu r1,-96(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v2_obj = a0_self;
+    uint32_t v3_p = ((uint32_t)REX_LOAD_U32(((uint32_t)((v2_obj) + 24u))));
+    if (((uint8_t)(((uint32_t)(v3_p)) != ((uint32_t)(((uint32_t)(((int32_t)0x0ULL))))))))
+    {
+      (void)(({ uint32_t _c1 = v3_p; uint32_t _c2 = ((uint32_t)((a0_self) + (uint32_t)(((int32_t)0x8ULL)))); uint32_t _c3 = a1_out; ctx.r3.u64 = (uint64_t)_c1; ctx.r4.u64 = (uint64_t)_c2; ctx.r5.u64 = a1_out__raw; ctx.lr = 0x82F70CF4u; sub_82F70958(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    }
+    else
+    {
+      uint32_t v4_d = a1_out;
+      REX_STORE_U32(((uint32_t)((v4_d) + 0u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_obj) + 8u))))));
+      REX_STORE_U32(((uint32_t)((v4_d) + 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_obj) + 12u))))));
+      REX_STORE_U32(((uint32_t)((v4_d) + 8u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_obj) + 16u))))));
+    }
+    { int32_t _rv = ((int32_t)(((uint32_t)(((uint32_t)((sw_shru32((uint32_t)(((uint32_t)~(uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((v2_obj) + 32u))))))), (uint32_t)(((int32_t)0x1ULL)))))) & ((uint32_t)(((uint32_t)(((int32_t)0x1ULL))))))))); ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(_rv); return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82F71B20
+extern "C" void sub_82F71B20(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  int32_t a1_idx = (int32_t)ctx.r4.u64;
+  uint32_t a2_src = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  {
+    uint32_t v3_p = ((uint32_t)((a0_self) + (uint32_t)(((int32_t)((uint32_t)((int32_t)(a1_idx)) * (uint32_t)((int32_t)(((int32_t)0x10ULL))))))));
+    uint32_t v4_d = (((uint32_t)((v3_p) + (uint32_t)(((int32_t)0x6CULL)))));
+    REX_STORE_U32(((uint32_t)((v4_d) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a2_src) + (uint32_t)(((int32_t)0x0ULL)) * 4u))))));
+    REX_STORE_U32(((uint32_t)((v4_d) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a2_src) + (uint32_t)(((int32_t)0x1ULL)) * 4u))))));
+    REX_STORE_U32(((uint32_t)((v4_d) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a2_src) + (uint32_t)(((int32_t)0x2ULL)) * 4u))))));
+    REX_STORE_U32(((uint32_t)((v4_d) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a2_src) + (uint32_t)(((int32_t)0x3ULL)) * 4u))))));
+    (void)(({ ctx.r1.u64 = sp0; ctx.lr = lr0; sub_82F71138(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
 // Guest address 0x82F72AB0
 extern "C" void sub_82F72AB0(PPCContext& __restrict ctx, uint8_t* base) {
@@ -11758,6 +15774,84 @@ extern "C" void sub_82F7A500(PPCContext& __restrict ctx, uint8_t* base) {
     { ctx.f1.f64 = sw_lfs(REX_LOAD_U32(0x82005210U)); return; }
   }
 }
+// Guest address 0x82F7AA48
+extern "C" void sub_82F7AA48(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  {
+    uint32_t v2_ptr0 = a0_arg0;
+    uint32_t v3_ptr1 = a1_arg1;
+    if (sw_fne(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_ptr0) + 448u)))), sw_lfs(REX_LOAD_U32(0x82011EA0U))))
+    {
+      REX_STORE_U32(((uint32_t)((v3_ptr1) + 0u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_ptr0) + 364u))))));
+      REX_STORE_U32(((uint32_t)((v3_ptr1) + 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_ptr0) + 368u))))));
+      REX_STORE_U32(((uint32_t)((v3_ptr1) + 8u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_ptr0) + 372u))))));
+      REX_STORE_U32(((uint32_t)((v3_ptr1) + 12u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_ptr0) + 376u))))));
+      REX_STORE_U32(((uint32_t)((v3_ptr1) + 16u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_ptr0) + 380u))))));
+      REX_STORE_U32(((uint32_t)((v3_ptr1) + 20u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_ptr0) + 384u))))));
+      REX_STORE_U32(((uint32_t)((v3_ptr1) + 48u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_ptr0) + 412u))))));
+      REX_STORE_U16(((uint32_t)((v3_ptr1) + 68u)), (uint16_t)(uint16_t)(((uint16_t)REX_LOAD_U16(((uint32_t)((v2_ptr0) + 420u))))));
+      REX_STORE_U32(((uint32_t)((v3_ptr1) + 52u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_ptr0) + 424u))))));
+      REX_STORE_U32(((uint32_t)((v3_ptr1) + 56u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_ptr0) + 428u))))));
+      REX_STORE_U32(((uint32_t)((v3_ptr1) + 60u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_ptr0) + 436u))))));
+      REX_STORE_U32(((uint32_t)((v3_ptr1) + 64u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_ptr0) + 432u))))));
+      REX_STORE_U32(((uint32_t)((v3_ptr1) + 36u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_ptr0) + 388u))))));
+      REX_STORE_U32(((uint32_t)((v3_ptr1) + 40u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_ptr0) + 392u))))));
+      REX_STORE_U32(((uint32_t)((v3_ptr1) + 44u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_ptr0) + 396u))))));
+      REX_STORE_U32(((uint32_t)((v3_ptr1) + 24u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_ptr0) + 400u))))));
+      REX_STORE_U32(((uint32_t)((v3_ptr1) + 28u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_ptr0) + 404u))))));
+      REX_STORE_U32(((uint32_t)((v3_ptr1) + 32u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_ptr0) + 408u))))));
+      REX_STORE_U32(((uint32_t)((v3_ptr1) + 72u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_ptr0) + 448u))))));
+      { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v2_ptr0) + 416u))))); return; }
+    }
+    { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(((int32_t)0x0ULL)); return; }
+  }
+}
+// Guest address 0x82F7ABA8
+extern "C" void sub_82F7ABA8(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 96u;  // original frame: stwu r1,-96(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v1_self = a0_arg0;
+    uint32_t v2_ptr = ((uint32_t)REX_LOAD_U32(((uint32_t)((v1_self) + 296u))));
+    if (((uint8_t)((((uint8_t)(((int32_t)(((int32_t)(v2_ptr)))) != ((int32_t)(((int32_t)0x0ULL)))))) && (((uint8_t)(((int32_t)(((int32_t)(((uint8_t)REX_LOAD_U8(((uint32_t)((v2_ptr) + 84u)))))))) != ((int32_t)(((int32_t)0x0ULL)))))))))
+    {
+      (void)(({ uint32_t _c1 = ((uint32_t)((v1_self) + 364u)); uint32_t _c2 = ((uint32_t)((v1_self) + 464u)); ctx.r3.u64 = (uint64_t)_c1; ctx.r4.u64 = (uint64_t)_c2; ctx.lr = 0x82F7ABE0u; sub_82F7A978(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    }
+    REX_STORE_U32(((uint32_t)((v1_self) + 440u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v1_self) + 540u))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82F7B6C0
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82F7B6C0(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82F7B6C0(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_a = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_a__raw = ctx.r3.u64;
+  uint32_t a1_p = (uint32_t)ctx.r4.u64;
+  const uint64_t a1_p__raw = ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 128u;  // original frame: stwu r1,-128(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  const uint32_t fp = (uint32_t)sp0 - 128u;  // r1 inside the body; frame objects live at fp+off
+  {
+    (void)(({ uint32_t _c1 = a0_a; uint32_t _c2 = ((uint32_t)(fp + 80)); ctx.r3.u64 = a0_a__raw; ctx.r4.u64 = (uint64_t)_c2; ctx.lr = 0x82F7B6E0u; sub_82F7D518(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    double v2_f = sw_lfs(REX_LOAD_U32((((uint32_t)((a1_p) + (uint32_t)(((int32_t)0xCULL)))))));
+    double v3_r = ({ uint32_t _c3 = ((uint32_t)(fp + 80)); uint32_t _c4 = a1_p; int32_t _c5 = ((int32_t)0x0ULL); ctx.r3.u64 = (uint64_t)_c3; ctx.r4.u64 = a1_p__raw; ctx.r5.s64 = (int64_t)_c5; ctx.lr = 0x82F7B6F4u; sub_82ECF168(ctx, base); ctx.fpscr.DisableFlushMode(); ctx.f1.f64; });
+    { uint8_t _rv = ((uint8_t)((((sw_flt(v3_r, sw_rs((v2_f * v2_f)))) ? (int32_t)(((int32_t)0x1ULL)) : (int32_t)(((int32_t)0x0ULL)))))); ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.u64 = (uint64_t)(uint32_t)(uint8_t)(_rv); return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x82F7D6D0
 extern "C" void sub_82F7D6D0(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -11856,6 +15950,28 @@ extern "C" void sub_82F7D7C8(PPCContext& __restrict ctx, uint8_t* base) {
     REX_STORE_U32(((uint32_t)((v3_ptr) + 0u)), (uint32_t)(uint32_t)(0x8216EBC4U));
   }
 }
+// Guest address 0x82F7D800
+extern "C" void sub_82F7D800(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  {
+    uint32_t v2_ptr2 = a1_arg1;
+    uint32_t v3_ptr = a0_arg0;
+    double v4_v0 = sw_lfs(REX_LOAD_U32(((uint32_t)((v2_ptr2) + 696u))));
+    double v5_v1 = sw_lfs(REX_LOAD_U32(((uint32_t)((v2_ptr2) + 700u))));
+    double v6_v2 = sw_lfs(REX_LOAD_U32(((uint32_t)((v2_ptr2) + 704u))));
+    double v7_v3 = sw_lfs(REX_LOAD_U32(((uint32_t)((v2_ptr2) + 708u))));
+    double v8_v4 = sw_lfs(REX_LOAD_U32(((uint32_t)((v2_ptr2) + 712u))));
+    REX_STORE_U32(((uint32_t)((v3_ptr) + 0u)), (uint32_t)(uint32_t)(((uint32_t)(0x8216EBC4U))));
+    REX_STORE_U32(((uint32_t)((v3_ptr) + 4u)), sw_stfs(v4_v0));
+    REX_STORE_U32(((uint32_t)((v3_ptr) + 8u)), sw_stfs(v5_v1));
+    REX_STORE_U32(((uint32_t)((v3_ptr) + 12u)), sw_stfs(v6_v2));
+    REX_STORE_U32(((uint32_t)((v3_ptr) + 16u)), sw_stfs(v7_v3));
+    REX_STORE_U32(((uint32_t)((v3_ptr) + 20u)), sw_stfs(v8_v4));
+  }
+}
 // Guest address 0x82F7D838
 extern "C" void sub_82F7D838(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -11894,6 +16010,85 @@ extern "C" void sub_82F7D870(PPCContext& __restrict ctx, uint8_t* base) {
     REX_STORE_U32(((uint32_t)((v2_obj0) + 16u)), sw_stfs(v7_value3));
     REX_STORE_U32(((uint32_t)((v2_obj0) + 20u)), sw_stfs(v8_value4));
   }
+}
+// Guest address 0x82F7E470
+extern "C" void sub_82F7E470(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_a = (uint32_t)ctx.r3.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    double v1_f = sw_rs(({ ctx.lr = 0x82F7E488u; sub_82DD6AA8(ctx, base); ctx.fpscr.DisableFlushMode(); ctx.f1.f64; }));
+    int32_t v2_lim = ((int32_t)((uint32_t)((int32_t)(((int32_t)REX_LOAD_U32((((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x8ULL))))))))) - (uint32_t)((int32_t)(((int32_t)0x2ULL)))));
+    int32_t v3_t = ((int32_t)sw_fctiwz(v1_f));
+    if (((uint8_t)(((int32_t)(v3_t)) <= ((int32_t)(v2_lim)))))
+    {
+      { int32_t _rv = ((((uint8_t)(((int32_t)(v3_t)) < ((int32_t)(((int32_t)0x0ULL)))))) ? (int32_t)(((int32_t)0x0ULL)) : (int32_t)(v3_t)); ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(_rv); return; } }
+    }
+    { int32_t _rv = v2_lim; ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(_rv); return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82F7E4C8
+extern "C" void sub_82F7E4C8(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_a = (uint32_t)ctx.r3.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    double v1_f = sw_rs(({ ctx.lr = 0x82F7E4E0u; sub_82DD6A48(ctx, base); ctx.fpscr.DisableFlushMode(); ctx.f1.f64; }));
+    int32_t v2_n = ((int32_t)((uint32_t)((int32_t)(((int32_t)REX_LOAD_U32((((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x8ULL))))))))) - (uint32_t)((int32_t)(((int32_t)0x1ULL)))));
+    int32_t v3_x = ((int32_t)sw_fctiwz(v1_f));
+    if (((uint8_t)(((int32_t)(v3_x)) <= ((int32_t)(v2_n)))))
+    {
+      { int32_t _rv = ((((uint8_t)(((int32_t)(v3_x)) >= ((int32_t)(((int32_t)0x0ULL)))))) ? (int32_t)(v3_x) : (int32_t)(((int32_t)0x0ULL))); ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(_rv); return; } }
+    }
+    { int32_t _rv = v2_n; ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(_rv); return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82F7E520
+extern "C" void sub_82F7E520(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_a = (uint32_t)ctx.r3.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    double v1_d = sw_rs(({ ctx.lr = 0x82F7E538u; sub_82DD6AA8(ctx, base); ctx.fpscr.DisableFlushMode(); ctx.f1.f64; }));
+    int32_t v2_n = ((int32_t)((uint32_t)((int32_t)(((int32_t)REX_LOAD_U32((((uint32_t)((a0_a) + (uint32_t)(((int32_t)0xCULL))))))))) - (uint32_t)((int32_t)(((int32_t)0x2ULL)))));
+    int32_t v3_c = ((int32_t)sw_fctiwz(v1_d));
+    if (((uint8_t)(((int32_t)(v3_c)) <= ((int32_t)(v2_n)))))
+    {
+      { int32_t _rv = ((((uint8_t)(((int32_t)(v3_c)) >= ((int32_t)(((int32_t)0x0ULL)))))) ? (int32_t)(v3_c) : (int32_t)(((int32_t)0x0ULL))); ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(_rv); return; } }
+    }
+    { int32_t _rv = v2_n; ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(_rv); return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82F7E578
+extern "C" void sub_82F7E578(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  double a1_x = ctx.f1.f64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    double v2_f = sw_rs(({ double _c1 = a1_x; ctx.f1.f64 = _c1; ctx.lr = 0x82F7E590u; sub_82DD6A48(ctx, base); ctx.fpscr.DisableFlushMode(); ctx.f1.f64; }));
+    int32_t v3_v = ((int32_t)sw_fctiwz(v2_f));
+    int32_t v4_hi = ((int32_t)((uint32_t)((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 12u)))))) - (uint32_t)((int32_t)(((int32_t)0x1ULL)))));
+    if (((uint8_t)(((int32_t)(v3_v)) > ((int32_t)(v4_hi)))))
+      { int32_t _rv = v4_hi; ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(_rv); return; } }
+    { int32_t _rv = ((((uint8_t)(((int32_t)(v3_v)) < ((int32_t)(((int32_t)0x0ULL)))))) ? (int32_t)(((int32_t)0x0ULL)) : (int32_t)(v3_v)); ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(_rv); return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
 // Guest address 0x82F84CB8
 extern "C" void sub_82F84CB8(PPCContext& __restrict ctx, uint8_t* base) {
@@ -12021,6 +16216,35 @@ extern "C" void sub_82F8B300(PPCContext& __restrict ctx, uint8_t* base) {
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
+// Guest address 0x82F8C220
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82F8C220(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82F8C220(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  int32_t a0_a = (int32_t)ctx.r3.u64;
+  const uint64_t a0_a__raw = ctx.r3.u64;
+  uint32_t a1_b = (uint32_t)ctx.r4.u64;
+  const uint64_t a1_b__raw = ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 160u;  // original frame: stwu r1,-160(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  const uint32_t fp = (uint32_t)sp0 - 160u;  // r1 inside the body; frame objects live at fp+off
+  {
+    (void)(({ int32_t _c1 = a0_a; uint32_t _c2 = ((uint32_t)(((uint32_t)((((uint32_t)(fp + 80))) + 0u)))); ctx.r3.u64 = a0_a__raw; ctx.r4.u64 = (uint64_t)_c2; ctx.lr = 0x82F8C23Cu; sub_82EB1068(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    double v2_f = ({ uint32_t _c3 = a1_b; uint32_t _c4 = ((uint32_t)(((uint32_t)((((uint32_t)(fp + 80))) + 0u)))); uint32_t _c5 = ((uint32_t)(((uint32_t)((((uint32_t)(fp + 80))) + 12u)))); uint32_t _c6 = ((uint32_t)(((uint32_t)((((uint32_t)(fp + 80))) + 24u)))); int32_t _c7 = ((int32_t)0x0ULL); int32_t _c8 = ((int32_t)0x0ULL); ctx.r3.u64 = a1_b__raw; ctx.r4.u64 = (uint64_t)_c4; ctx.r5.u64 = (uint64_t)_c5; ctx.r6.u64 = (uint64_t)_c6; ctx.r7.s64 = (int64_t)_c7; ctx.r8.s64 = (int64_t)_c8; ctx.lr = 0x82F8C258u; sub_82FF0418(ctx, base); ctx.fpscr.DisableFlushMode(); ctx.f1.f64; });
+    double v3_t = sw_lfs(REX_LOAD_U32((((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x18ULL)))))));
+    int32_t v4_r = ((int32_t)0x1ULL);
+    if (((uint8_t)!((sw_flt(v2_f, sw_rs((v3_t * v3_t)))))))
+    {
+      (void)((v4_r = (int32_t)(((int32_t)0x0ULL))));
+    }
+    { uint8_t _rv = ((uint8_t)(v4_r)); ctx.r1.u64 = sp0; ctx.lr = lr0; { ctx.r3.u64 = (uint64_t)(uint32_t)(uint8_t)(_rv); return; } }
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x82F8CBF0
 extern "C" void sub_82F8CBF0(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -12033,6 +16257,102 @@ extern "C" void sub_82F8CBF0(PPCContext& __restrict ctx, uint8_t* base) {
     REX_STORE_U32(((uint32_t)((a1_out) + 0u)), sw_stfs(sw_rs(0x0.0p+0)));
     REX_STORE_U32(((uint32_t)((a1_out) + 12u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((((uint32_t)((a0_self) + 364u))) + 0u))))));
   }
+}
+// Guest address 0x82F8CCB0
+extern "C" void sub_82F8CCB0(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  uint32_t a1_out = (uint32_t)ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v2_p = ((uint32_t)((({ ctx.lr = 0x82F8CCD0u; sub_82EB0FC0(ctx, base); ctx.fpscr.DisableFlushMode(); (uint32_t)ctx.r3.u64; })) + (uint32_t)(((int32_t)0x9ULL)) * 4u));
+    REX_STORE_U32(((uint32_t)((a1_out) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_p) + (uint32_t)(((int32_t)0x0ULL)) * 4u))))));
+    REX_STORE_U32(((uint32_t)((a1_out) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_p) + (uint32_t)(((int32_t)0x1ULL)) * 4u))))));
+    REX_STORE_U32(((uint32_t)((a1_out) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_p) + (uint32_t)(((int32_t)0x2ULL)) * 4u))))));
+    REX_STORE_U32(((uint32_t)((a1_out) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a0_self) + (uint32_t)(sw_divs32((int32_t)(((int32_t)0x16CULL)), (int32_t)(((int32_t)0x4ULL)))) * 4u))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82F8CF98
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82F8CF98(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82F8CF98(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  int32_t a1_a = (int32_t)ctx.r4.u64;
+  const uint64_t a1_a__raw = ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 128u;  // original frame: stwu r1,-128(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  const uint32_t fp = (uint32_t)sp0 - 128u;  // r1 inside the body; frame objects live at fp+off
+  {
+    uint32_t v2_p = ((uint32_t)((({ ctx.lr = 0x82F8CFB8u; sub_82EB0FC0(ctx, base); ctx.fpscr.DisableFlushMode(); (uint32_t)ctx.r3.u64; })) + (uint32_t)(((int32_t)0x24ULL))));
+    double v3_t = sw_lfs(REX_LOAD_U32((((uint32_t)((a0_self) + (uint32_t)(((int32_t)0x16CULL)))))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(v2_p))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32((((uint32_t)((v2_p) + (uint32_t)(((int32_t)0x4ULL)))))))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32((((uint32_t)((v2_p) + (uint32_t)(((int32_t)0x8ULL)))))))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), sw_stfs(v3_t));
+    (void)(({ int32_t _c1 = a1_a; uint32_t _c2 = ((uint32_t)(fp + 80)); ctx.r3.u64 = a1_a__raw; ctx.r4.u64 = (uint64_t)_c2; ctx.lr = 0x82F8CFE8u; sub_82FAB068(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82F8D000
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82F8D000(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82F8D000(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_self__raw = ctx.r3.u64;
+  int32_t a1_a = (int32_t)ctx.r4.u64;
+  const uint64_t a1_a__raw = ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 128u;  // original frame: stwu r1,-128(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  const uint32_t fp = (uint32_t)sp0 - 128u;  // r1 inside the body; frame objects live at fp+off
+  {
+    uint32_t v2_p = ((uint32_t)((((uint32_t)(({ uint32_t _c1 = a0_self; ctx.r3.u64 = a0_self__raw; ctx.lr = 0x82F8D020u; sub_82EB0FC0(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; })))) + (uint32_t)(((int32_t)0x24ULL))));
+    double v3_f0 = sw_lfs(REX_LOAD_U32((((uint32_t)((a0_self) + (uint32_t)(((int32_t)0x16CULL)))))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(v2_p))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32((((uint32_t)((v2_p) + (uint32_t)(((int32_t)0x4ULL)))))))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32((((uint32_t)((v2_p) + (uint32_t)(((int32_t)0x8ULL)))))))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), sw_stfs(v3_f0));
+    (void)(({ uint32_t _c2 = ((uint32_t)(fp + 80)); int32_t _c3 = a1_a; ctx.r3.u64 = (uint64_t)_c2; ctx.r4.u64 = a1_a__raw; ctx.lr = 0x82F8D050u; sub_82FAAE38(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82F8D160
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82F8D160(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82F8D160(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  uint32_t a1_a = (uint32_t)ctx.r4.u64;
+  const uint64_t a1_a__raw = ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 128u;  // original frame: stwu r1,-128(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  const uint32_t fp = (uint32_t)sp0 - 128u;  // r1 inside the body; frame objects live at fp+off
+  {
+    uint32_t v2_q = (((uint32_t)((({ ctx.lr = 0x82F8D180u; sub_82EB0FC0(ctx, base); ctx.fpscr.DisableFlushMode(); (uint32_t)ctx.r3.u64; })) + (uint32_t)(((int32_t)0x24ULL)))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + 0u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_q) + 0u))))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_q) + 4u))))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + 8u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_q) + 8u))))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + 12u)), sw_stfs(sw_lfs(REX_LOAD_U32((((uint32_t)((a0_self) + (uint32_t)(((int32_t)0x16CULL)))))))));
+    (void)(({ uint32_t _c1 = ((uint32_t)(((uint32_t)(fp + 80)))); uint32_t _c2 = a1_a; ctx.r3.u64 = (uint64_t)_c1; ctx.r4.u64 = a1_a__raw; ctx.lr = 0x82F8D1B0u; sub_82FAA8F0(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
 // Guest address 0x82F8D470
 extern "C" void sub_82F8D470(PPCContext& __restrict ctx, uint8_t* base) {
@@ -12063,6 +16383,26 @@ extern "C" void sub_82F8D498(PPCContext& __restrict ctx, uint8_t* base) {
     REX_STORE_U32(((uint32_t)((a1_out) + 0u)), sw_stfs(v2_a));
     REX_STORE_U32(((uint32_t)((a1_out) + 12u)), sw_stfs(v3_b));
   }
+}
+// Guest address 0x82F8D4C0
+extern "C" void sub_82F8D4C0(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 96u;  // original frame: stwu r1,-96(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v2_ptr = ({ ctx.lr = 0x82F8D4D8u; sub_82F26318(ctx, base); ctx.fpscr.DisableFlushMode(); (uint32_t)ctx.r3.u64; });
+    REX_STORE_U32(((uint32_t)((a1_arg1) + 0u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_ptr) + 0u))))));
+    REX_STORE_U32(((uint32_t)((a1_arg1) + 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_ptr) + 4u))))));
+    REX_STORE_U32(((uint32_t)((a1_arg1) + 8u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_ptr) + 8u))))));
+    REX_STORE_U32(((uint32_t)((a1_arg1) + 12u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_ptr) + 12u))))));
+    REX_STORE_U32(((uint32_t)((a1_arg1) + 16u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_ptr) + 16u))))));
+    REX_STORE_U32(((uint32_t)((a1_arg1) + 20u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v2_ptr) + 20u))))));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
 }
 // Guest address 0x82F8DCA8
 extern "C" void sub_82F8DCA8(PPCContext& __restrict ctx, uint8_t* base) {
@@ -12346,6 +16686,26 @@ extern "C" void sub_82F9C578(PPCContext& __restrict ctx, uint8_t* base) {
     { ctx.f1.f64 = sw_lfs(REX_LOAD_U32(((uint32_t)((v1_obj) + 564u)))); return; }
   }
 }
+// Guest address 0x82F9C698
+extern "C" void sub_82F9C698(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_arg0__raw = ctx.r3.u64;
+  uint32_t a1_arg1 = (uint32_t)ctx.r4.u64;
+  uint32_t a2_arg2 = (uint32_t)ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  {
+    uint32_t v3_elem = (((uint32_t)((a0_arg0) + (uint32_t)(((uint32_t)(((uint32_t)(a1_arg1)) * ((uint32_t)(((uint32_t)(((int32_t)0x10ULL)))))))))));
+    uint32_t v4_slot = ((uint32_t)(((uint32_t)((v3_elem) + 408u))));
+    REX_STORE_U32(((uint32_t)((v4_slot) + 0u)), (uint32_t)(uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((a2_arg2) + 0u))))));
+    REX_STORE_U32(((uint32_t)((v4_slot) + 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a2_arg2) + 4u))))));
+    REX_STORE_U32(((uint32_t)((v4_slot) + 8u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a2_arg2) + 8u))))));
+    REX_STORE_U32(((uint32_t)((v4_slot) + 12u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a2_arg2) + 12u))))));
+    (void)(({ uint32_t _c1 = a0_arg0; uint32_t _f2 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((a0_arg0) + 0u))))) + (uint32_t)(sw_divs32((int32_t)(((int32_t)0x1DCULL)), (int32_t)(((int32_t)0x4ULL)))) * 4u)))); ctx.r3.u64 = a0_arg0__raw; ctx.ctr.u64 = _f2; ctx.r1.u64 = sp0; ctx.lr = lr0; REX_CALL_INDIRECT_FUNC(_f2); ctx.fpscr.DisableFlushMode(); (void)0; }));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x82F9C6D8
 extern "C" void sub_82F9C6D8(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -12514,6 +16874,114 @@ extern "C" void sub_82FC7740(PPCContext& __restrict ctx, uint8_t* base) {
     }
   }
 }
+// Guest address 0x82FC7918
+extern "C" void sub_82FC7918(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_self__raw = ctx.r3.u64;
+  uint32_t a1_arg_1 = (uint32_t)ctx.r4.u64;
+  const uint64_t a1_arg_1__raw = ctx.r4.u64;
+  uint32_t a2_arg_2 = (uint32_t)ctx.r5.u64;
+  const uint64_t a2_arg_2__raw = ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v3_ptr = a0_self;
+    if (((uint8_t)(((uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((v3_ptr) + 876u)))))) == ((uint32_t)(((uint32_t)(((int32_t)0x0ULL))))))))
+    {
+      uint32_t v4_ptr2 = ((uint32_t)REX_LOAD_U32(0x83913488U));
+      uint32_t v5_value = ({ uint32_t _c1 = v4_ptr2; int32_t _c2 = ((int32_t)0xA4ULL); int32_t _c3 = ((int32_t)0x127ULL); uint32_t _f4 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v4_ptr2) + 0u))))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)))); ctx.r3.u64 = (uint64_t)_c1; ctx.r4.s64 = (int64_t)_c2; ctx.r5.s64 = (int64_t)_c3; ctx.ctr.u64 = _f4; ctx.lr = 0x82FC795Cu; REX_CALL_INDIRECT_FUNC(_f4); ctx.fpscr.DisableFlushMode(); (uint32_t)ctx.r3.u64; });
+      REX_STORE_U32(((uint32_t)((v3_ptr) + 876u)), (uint32_t)(uint32_t)(((((uint8_t)((v5_value) != 0))) ? (uint32_t)(({ uint32_t _c5 = v5_value; ctx.r3.u64 = (uint64_t)_c5; ctx.lr = 0x82FC7968u; sub_82FFD6A0(ctx, base); ctx.fpscr.DisableFlushMode(); (uint32_t)ctx.r3.u64; })) : (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))))));
+    }
+    int32_t v6_count = sw_shrs32((int32_t)((((int32_t)((uint32_t)((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v3_ptr) + 480u)))))) - (uint32_t)((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v3_ptr) + 476u)))))))))), (uint32_t)(((int32_t)0x4ULL)));
+    (void)(({ uint32_t _c6 = ((uint32_t)REX_LOAD_U32(((uint32_t)((v3_ptr) + 876u)))); uint32_t _c7 = a1_arg_1; int32_t _c8 = v6_count; uint32_t _c9 = a2_arg_2; uint32_t _c10 = ((uint32_t)((v3_ptr) + 660u)); ctx.r3.u64 = (uint64_t)_c6; ctx.r4.u64 = a1_arg_1__raw; ctx.r5.s64 = (int64_t)_c8; ctx.r6.u64 = a2_arg_2__raw; ctx.r7.u64 = (uint64_t)_c10; ctx.lr = 0x82FC7998u; sub_82FFE0C8(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    (void)(({ uint32_t _c11 = a0_self; double _c12 = sw_lfs(REX_LOAD_U32(((uint32_t)((v3_ptr) + 128u)))); uint32_t _f13 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v3_ptr) + 0u))))) + (uint32_t)(((int32_t)0x5DULL)) * 4u)))); ctx.r3.u64 = a0_self__raw; ctx.f1.f64 = _c12; ctx.ctr.u64 = _f13; ctx.lr = 0x82FC79B0u; REX_CALL_INDIRECT_FUNC(_f13); ctx.fpscr.DisableFlushMode(); (void)0; }));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82FC79B8
+extern "C" void sub_82FC79B8(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_self__raw = ctx.r3.u64;
+  uint32_t a1_arg_1 = (uint32_t)ctx.r4.u64;
+  const uint64_t a1_arg_1__raw = ctx.r4.u64;
+  uint32_t a2_arg_2 = (uint32_t)ctx.r5.u64;
+  const uint64_t a2_arg_2__raw = ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v3_ptr = a0_self;
+    if (((uint8_t)(((uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((v3_ptr) + 876u)))))) == ((uint32_t)(((uint32_t)(((int32_t)0x0ULL))))))))
+    {
+      uint32_t v4_ptr2 = ((uint32_t)REX_LOAD_U32(0x83913488U));
+      uint32_t v5_value = ({ uint32_t _c1 = v4_ptr2; int32_t _c2 = ((int32_t)0xA4ULL); int32_t _c3 = ((int32_t)0x127ULL); uint32_t _f4 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v4_ptr2) + 0u))))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)))); ctx.r3.u64 = (uint64_t)_c1; ctx.r4.s64 = (int64_t)_c2; ctx.r5.s64 = (int64_t)_c3; ctx.ctr.u64 = _f4; ctx.lr = 0x82FC79FCu; REX_CALL_INDIRECT_FUNC(_f4); ctx.fpscr.DisableFlushMode(); (uint32_t)ctx.r3.u64; });
+      REX_STORE_U32(((uint32_t)((v3_ptr) + 876u)), (uint32_t)(uint32_t)(((((uint8_t)((v5_value) != 0))) ? (uint32_t)(({ uint32_t _c5 = v5_value; ctx.r3.u64 = (uint64_t)_c5; ctx.lr = 0x82FC7A08u; sub_82FFD6A0(ctx, base); ctx.fpscr.DisableFlushMode(); (uint32_t)ctx.r3.u64; })) : (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))))));
+    }
+    int32_t v6_count = sw_shrs32((int32_t)((((int32_t)((uint32_t)((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v3_ptr) + 480u)))))) - (uint32_t)((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v3_ptr) + 476u)))))))))), (uint32_t)(((int32_t)0x4ULL)));
+    (void)(({ uint32_t _c6 = ((uint32_t)REX_LOAD_U32(((uint32_t)((v3_ptr) + 876u)))); uint32_t _c7 = a1_arg_1; int32_t _c8 = v6_count; uint32_t _c9 = a2_arg_2; uint32_t _c10 = ((uint32_t)((v3_ptr) + 660u)); ctx.r3.u64 = (uint64_t)_c6; ctx.r4.u64 = a1_arg_1__raw; ctx.r5.s64 = (int64_t)_c8; ctx.r6.u64 = a2_arg_2__raw; ctx.r7.u64 = (uint64_t)_c10; ctx.lr = 0x82FC7A38u; sub_82FFE178(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    (void)(({ uint32_t _c11 = a0_self; double _c12 = sw_lfs(REX_LOAD_U32(((uint32_t)((v3_ptr) + 128u)))); uint32_t _f13 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v3_ptr) + 0u))))) + (uint32_t)(((int32_t)0x5DULL)) * 4u)))); ctx.r3.u64 = a0_self__raw; ctx.f1.f64 = _c12; ctx.ctr.u64 = _f13; ctx.lr = 0x82FC7A50u; REX_CALL_INDIRECT_FUNC(_f13); ctx.fpscr.DisableFlushMode(); (void)0; }));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82FC7A58
+extern "C" void sub_82FC7A58(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_self__raw = ctx.r3.u64;
+  uint32_t a1_arg_1 = (uint32_t)ctx.r4.u64;
+  const uint64_t a1_arg_1__raw = ctx.r4.u64;
+  uint32_t a2_arg_2 = (uint32_t)ctx.r5.u64;
+  const uint64_t a2_arg_2__raw = ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v3_ptr = a0_self;
+    if (((uint8_t)(((uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((v3_ptr) + 876u)))))) == ((uint32_t)(((uint32_t)(((int32_t)0x0ULL))))))))
+    {
+      uint32_t v4_ptr2 = ((uint32_t)REX_LOAD_U32(0x83913488U));
+      uint32_t v5_value = ({ uint32_t _c1 = v4_ptr2; int32_t _c2 = ((int32_t)0xA4ULL); int32_t _c3 = ((int32_t)0x127ULL); uint32_t _f4 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v4_ptr2) + 0u))))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)))); ctx.r3.u64 = (uint64_t)_c1; ctx.r4.s64 = (int64_t)_c2; ctx.r5.s64 = (int64_t)_c3; ctx.ctr.u64 = _f4; ctx.lr = 0x82FC7A9Cu; REX_CALL_INDIRECT_FUNC(_f4); ctx.fpscr.DisableFlushMode(); (uint32_t)ctx.r3.u64; });
+      REX_STORE_U32(((uint32_t)((v3_ptr) + 876u)), (uint32_t)(uint32_t)(((((uint8_t)((v5_value) != 0))) ? (uint32_t)(({ uint32_t _c5 = v5_value; ctx.r3.u64 = (uint64_t)_c5; ctx.lr = 0x82FC7AA8u; sub_82FFD6A0(ctx, base); ctx.fpscr.DisableFlushMode(); (uint32_t)ctx.r3.u64; })) : (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))))));
+    }
+    int32_t v6_count = sw_shrs32((int32_t)((((int32_t)((uint32_t)((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v3_ptr) + 480u)))))) - (uint32_t)((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v3_ptr) + 476u)))))))))), (uint32_t)(((int32_t)0x4ULL)));
+    (void)(({ uint32_t _c6 = ((uint32_t)REX_LOAD_U32(((uint32_t)((v3_ptr) + 876u)))); uint32_t _c7 = a1_arg_1; int32_t _c8 = v6_count; uint32_t _c9 = a2_arg_2; uint32_t _c10 = ((uint32_t)((v3_ptr) + 660u)); ctx.r3.u64 = (uint64_t)_c6; ctx.r4.u64 = a1_arg_1__raw; ctx.r5.s64 = (int64_t)_c8; ctx.r6.u64 = a2_arg_2__raw; ctx.r7.u64 = (uint64_t)_c10; ctx.lr = 0x82FC7AD8u; sub_82FFE230(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    (void)(({ uint32_t _c11 = a0_self; double _c12 = sw_lfs(REX_LOAD_U32(((uint32_t)((v3_ptr) + 128u)))); uint32_t _f13 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v3_ptr) + 0u))))) + (uint32_t)(((int32_t)0x5DULL)) * 4u)))); ctx.r3.u64 = a0_self__raw; ctx.f1.f64 = _c12; ctx.ctr.u64 = _f13; ctx.lr = 0x82FC7AF0u; REX_CALL_INDIRECT_FUNC(_f13); ctx.fpscr.DisableFlushMode(); (void)0; }));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x82FC7AF8
+extern "C" void sub_82FC7AF8(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  const uint64_t a0_self__raw = ctx.r3.u64;
+  uint32_t a1_arg_1 = (uint32_t)ctx.r4.u64;
+  const uint64_t a1_arg_1__raw = ctx.r4.u64;
+  uint32_t a2_arg_2 = (uint32_t)ctx.r5.u64;
+  const uint64_t a2_arg_2__raw = ctx.r5.u64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v3_ptr = a0_self;
+    if (((uint8_t)(((uint32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((v3_ptr) + 876u)))))) == ((uint32_t)(((uint32_t)(((int32_t)0x0ULL))))))))
+    {
+      uint32_t v4_ptr2 = ((uint32_t)REX_LOAD_U32(0x83913488U));
+      uint32_t v5_value = ({ uint32_t _c1 = v4_ptr2; int32_t _c2 = ((int32_t)0xA4ULL); int32_t _c3 = ((int32_t)0x127ULL); uint32_t _f4 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v4_ptr2) + 0u))))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)))); ctx.r3.u64 = (uint64_t)_c1; ctx.r4.s64 = (int64_t)_c2; ctx.r5.s64 = (int64_t)_c3; ctx.ctr.u64 = _f4; ctx.lr = 0x82FC7B3Cu; REX_CALL_INDIRECT_FUNC(_f4); ctx.fpscr.DisableFlushMode(); (uint32_t)ctx.r3.u64; });
+      REX_STORE_U32(((uint32_t)((v3_ptr) + 876u)), (uint32_t)(uint32_t)(((((uint8_t)((v5_value) != 0))) ? (uint32_t)(({ uint32_t _c5 = v5_value; ctx.r3.u64 = (uint64_t)_c5; ctx.lr = 0x82FC7B48u; sub_82FFD6A0(ctx, base); ctx.fpscr.DisableFlushMode(); (uint32_t)ctx.r3.u64; })) : (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))))));
+    }
+    int32_t v6_count = sw_shrs32((int32_t)((((int32_t)((uint32_t)((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v3_ptr) + 480u)))))) - (uint32_t)((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v3_ptr) + 476u)))))))))), (uint32_t)(((int32_t)0x4ULL)));
+    (void)(({ uint32_t _c6 = ((uint32_t)REX_LOAD_U32(((uint32_t)((v3_ptr) + 876u)))); uint32_t _c7 = a1_arg_1; int32_t _c8 = v6_count; uint32_t _c9 = a2_arg_2; uint32_t _c10 = ((uint32_t)((v3_ptr) + 660u)); ctx.r3.u64 = (uint64_t)_c6; ctx.r4.u64 = a1_arg_1__raw; ctx.r5.s64 = (int64_t)_c8; ctx.r6.u64 = a2_arg_2__raw; ctx.r7.u64 = (uint64_t)_c10; ctx.lr = 0x82FC7B78u; sub_82FFE328(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+    (void)(({ uint32_t _c11 = a0_self; double _c12 = sw_lfs(REX_LOAD_U32(((uint32_t)((v3_ptr) + 128u)))); uint32_t _f13 = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v3_ptr) + 0u))))) + (uint32_t)(((int32_t)0x5DULL)) * 4u)))); ctx.r3.u64 = a0_self__raw; ctx.f1.f64 = _c12; ctx.ctr.u64 = _f13; ctx.lr = 0x82FC7B90u; REX_CALL_INDIRECT_FUNC(_f13); ctx.fpscr.DisableFlushMode(); (void)0; }));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x82FCA8A0
 extern "C" void sub_82FCA8A0(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -12579,11 +17047,7 @@ extern "C" void sub_82FCA948(PPCContext& __restrict ctx, uint8_t* base) {
   }
 }
 // Guest address 0x82FD1000
-#if defined(KID_RESNAP2_SHADOW)
-extern "C" void kid_resnap2_plain_82FD1000(PPCContext& __restrict ctx, uint8_t* base) {
-#else
 extern "C" void sub_82FD1000(PPCContext& __restrict ctx, uint8_t* base) {
-#endif
 #pragma clang fp contract(off)
   ctx.fpscr.DisableFlushMode();
   uint32_t a0_a = (uint32_t)ctx.r3.u64;
@@ -12732,10 +17196,11 @@ extern "C" void sub_82FE0218(PPCContext& __restrict ctx, uint8_t* base) {
 extern "C" void sub_82FE0220(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
   ctx.fpscr.DisableFlushMode();
-  uint32_t a0_p = (uint32_t)ctx.r3.u64;
-  double a1_f = ctx.f1.f64;
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  double a1_arg1 = ctx.f1.f64;
   {
-    REX_STORE_U32((((uint32_t)((a0_p) + (uint32_t)(((int32_t)0x40ULL))))), sw_stfs(a1_f));
+    uint32_t v2_self = a0_arg0;
+    REX_STORE_U32(((uint32_t)((v2_self) + 64u)), sw_stfs(a1_arg1));
   }
 }
 // Guest address 0x82FE0228
@@ -12970,6 +17435,23 @@ extern "C" void sub_82FE0398(PPCContext& __restrict ctx, uint8_t* base) {
     REX_STORE_U32(((uint32_t)((v2_self) + 84u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a1_arg1) + (uint32_t)(((int32_t)0x2ULL)) * 4u))))));
   }
 }
+// Guest address 0x82FE03B8
+extern "C" void sub_82FE03B8(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_d = (uint32_t)ctx.r3.u64;
+  uint32_t a1_s = (uint32_t)ctx.r4.u64;
+  const uint64_t sp0 = ctx.r1.u64;
+  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
+  {
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -2064))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a1_s) + 76u))))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -2064))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a1_s) + 80u))))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -2064))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((a1_s) + 84u))))));
+    REX_STORE_U32(((uint32_t)((a0_d) + 0u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((((uint32_t)(fp + -2064))) + (uint32_t)(((int32_t)0x0ULL)) * 4u))))));
+    REX_STORE_U32(((uint32_t)((a0_d) + 4u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((((uint32_t)(fp + -2064))) + (uint32_t)(((int32_t)0x1ULL)) * 4u))))));
+    REX_STORE_U32(((uint32_t)((a0_d) + 8u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((((uint32_t)(fp + -2064))) + (uint32_t)(((int32_t)0x2ULL)) * 4u))))));
+  }
+}
 // Guest address 0x82FE03D8
 extern "C" void sub_82FE03D8(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -13030,6 +17512,40 @@ extern "C" void sub_82FE4220(PPCContext& __restrict ctx, uint8_t* base) {
     double v3_y = sw_rs((sw_lfs(REX_LOAD_U32(((uint32_t)((a0_a) + (uint32_t)(a2_i) * 4u)))) - sw_lfs(REX_LOAD_U32(((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x1ULL)) * 4u))))));
     double v4_x = sw_rs((sw_lfs(REX_LOAD_U32(((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x0ULL)) * 4u)))) - sw_lfs(REX_LOAD_U32(((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x0ULL)) * 4u))))));
     { ctx.f1.f64 = sw_rs(std::fma(v4_x, v4_x, (sw_rs((v3_y * v3_y))))); return; }
+  }
+}
+// Guest address 0x82FE43D0
+extern "C" void sub_82FE43D0(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_a = (uint32_t)ctx.r3.u64;
+  uint32_t a1_b = (uint32_t)ctx.r4.u64;
+  int32_t a2_k = (int32_t)ctx.r5.u64;
+  {
+    { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(((int32_t)(((uint8_t)(((((uint8_t)(((((uint8_t)!sw_flt(sw_lfs(REX_LOAD_U32(((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x2ULL)) * 4u)))), sw_lfs(REX_LOAD_U32(((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x0ULL)) * 4u)))))))) && ((((uint8_t)!sw_flt(sw_lfs(REX_LOAD_U32(((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x3ULL)) * 4u)))), sw_lfs(REX_LOAD_U32(((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x0ULL)) * 4u)))))))))))) && ((((uint8_t)(((((uint8_t)!sw_flt(sw_lfs(REX_LOAD_U32(((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x3ULL)) * 4u)))), sw_lfs(REX_LOAD_U32(((uint32_t)((a0_a) + (uint32_t)(a2_k) * 4u)))))))) && ((((uint8_t)!sw_flt(sw_lfs(REX_LOAD_U32(((uint32_t)((a0_a) + (uint32_t)(((int32_t)((uint32_t)((int32_t)(a2_k)) + (uint32_t)((int32_t)(((int32_t)0x3ULL)))))) * 4u)))), sw_lfs(REX_LOAD_U32(((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x1ULL)) * 4u))))))))))))))))); return; }
+  }
+}
+// Guest address 0x82FE4FB8
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_82FE4FB8(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_82FE4FB8(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_a = (uint32_t)ctx.r3.u64;
+  uint32_t a1_b = (uint32_t)ctx.r4.u64;
+  int32_t a2_idx = (int32_t)ctx.r5.u64;
+  {
+    if (sw_fgt(sw_lfs(REX_LOAD_U32(((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x0ULL)) * 4u)))), sw_lfs(REX_LOAD_U32(((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x0ULL)) * 4u))))))
+      { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(((int32_t)0x0ULL)); return; }
+    if (sw_fgt(sw_lfs(REX_LOAD_U32(((uint32_t)((a1_b) + (uint32_t)(a2_idx) * 4u)))), sw_lfs(REX_LOAD_U32(((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x1ULL)) * 4u))))))
+      { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(((int32_t)0x0ULL)); return; }
+    if (sw_flt(sw_lfs(REX_LOAD_U32(((uint32_t)((a1_b) + (uint32_t)(((int32_t)0x3ULL)) * 4u)))), sw_lfs(REX_LOAD_U32(((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x2ULL)) * 4u))))))
+      { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(((int32_t)0x0ULL)); return; }
+    if (sw_flt(sw_lfs(REX_LOAD_U32(((uint32_t)((a1_b) + (uint32_t)(((int32_t)((uint32_t)((int32_t)(a2_idx)) + (uint32_t)((int32_t)(((int32_t)0x3ULL)))))) * 4u)))), sw_lfs(REX_LOAD_U32(((uint32_t)((a0_a) + (uint32_t)(((int32_t)0x3ULL)) * 4u))))))
+      { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(((int32_t)0x0ULL)); return; }
+    { ctx.r3.s64 = (int64_t)(int32_t)(int32_t)(((int32_t)0x1ULL)); return; }
   }
 }
 // Guest address 0x82FE5CD0
@@ -13247,11 +17763,7 @@ extern "C" void sub_82FF5700(PPCContext& __restrict ctx, uint8_t* base) {
   }
 }
 // Guest address 0x82FF94E0
-#if defined(KID_RESNAP2_SHADOW)
-extern "C" void kid_resnap2_plain_82FF94E0(PPCContext& __restrict ctx, uint8_t* base) {
-#else
 extern "C" void sub_82FF94E0(PPCContext& __restrict ctx, uint8_t* base) {
-#endif
 #pragma clang fp contract(off)
   ctx.fpscr.DisableFlushMode();
   uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
@@ -13605,9 +18117,9 @@ extern "C" void sub_83013868(PPCContext& __restrict ctx, uint8_t* base) {
 extern "C" void sub_83013880(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
   ctx.fpscr.DisableFlushMode();
-  uint32_t a0_p = (uint32_t)ctx.r3.u64;
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
   {
-    { ctx.f1.f64 = sw_lfs(REX_LOAD_U32(((((uint32_t)((a0_p) + (uint32_t)(((int32_t)0x334ULL)))))))); return; }
+    { ctx.f1.f64 = sw_lfs(REX_LOAD_U32(((uint32_t)((a0_arg0) + 820u)))); return; }
   }
 }
 // Guest address 0x83013888
@@ -13862,6 +18374,21 @@ extern "C" void sub_83014A40(PPCContext& __restrict ctx, uint8_t* base) {
     REX_STORE_U32(((uint32_t)((a0_p) + (uint32_t)(((int32_t)0x12ULL)) * 4u)), sw_stfs(a1_v));
   }
 }
+// Guest address 0x83016560
+extern "C" void sub_83016560(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  {
+    uint32_t v1_obj = a0_arg0;
+    REX_STORE_U32(((uint32_t)((v1_obj) + 32u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v1_obj) + 0u))))));
+    REX_STORE_U32(((uint32_t)((v1_obj) + 36u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v1_obj) + 4u))))));
+    REX_STORE_U32(((uint32_t)((v1_obj) + 40u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v1_obj) + 8u))))));
+    REX_STORE_U32(((uint32_t)((v1_obj) + 48u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v1_obj) + 16u))))));
+    REX_STORE_U32(((uint32_t)((v1_obj) + 52u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v1_obj) + 20u))))));
+    REX_STORE_U32(((uint32_t)((v1_obj) + 56u)), sw_stfs(sw_lfs(REX_LOAD_U32(((uint32_t)((v1_obj) + 24u))))));
+  }
+}
 // Guest address 0x83017948
 extern "C" void sub_83017948(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -13875,9 +18402,10 @@ extern "C" void sub_83017948(PPCContext& __restrict ctx, uint8_t* base) {
 extern "C" void sub_83017978(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
   ctx.fpscr.DisableFlushMode();
-  uint32_t a0_p = (uint32_t)ctx.r3.u64;
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
   {
-    { ctx.f1.f64 = sw_lfs(REX_LOAD_U32((((uint32_t)((a0_p) + (uint32_t)(((int32_t)0xA4ULL))))))); return; }
+    uint32_t v1_self = a0_arg0;
+    { ctx.f1.f64 = sw_lfs(REX_LOAD_U32(((uint32_t)((v1_self) + 164u)))); return; }
   }
 }
 // Guest address 0x83022CD8
@@ -14132,10 +18660,11 @@ extern "C" void sub_830246A0(PPCContext& __restrict ctx, uint8_t* base) {
 extern "C" void sub_830246A8(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
   ctx.fpscr.DisableFlushMode();
-  uint32_t a0_p = (uint32_t)ctx.r3.u64;
-  double a1_v = ctx.f1.f64;
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  double a1_farg0 = ctx.f1.f64;
   {
-    REX_STORE_U32(((uint32_t)((a0_p) + (uint32_t)(((int32_t)(0 - (uint32_t)(((int32_t)0x2ULL))))) * 4u)), sw_stfs(a1_v));
+    uint32_t v2_obj = (((uint32_t)((a0_arg0) - (uint32_t)(((int32_t)0x8ULL)))));
+    REX_STORE_U32(((uint32_t)((v2_obj) + 0u)), sw_stfs(a1_farg0));
   }
 }
 // Guest address 0x830246B0
@@ -14856,6 +19385,221 @@ extern "C" void sub_830443C8(PPCContext& __restrict ctx, uint8_t* base) {
     }
   }
 }
+// Guest address 0x83045A68
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_83045A68(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_83045A68(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  double a1_arg1 = ctx.f1.f64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    if (((uint8_t)(((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((a0_arg0) + 12u)))))) < ((int32_t)(((int32_t)0x0ULL))))))
+    {
+      REX_STORE_U32(((uint32_t)((a0_arg0) + 12u)), (uint32_t)(int32_t)(({ int32_t _c1 = ((int32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((a0_arg0) + 4u)))))); int32_t _c2 = ((int32_t)REX_LOAD_U32(((uint32_t)((a0_arg0) + 16u)))); ctx.r3.s64 = (int64_t)_c1; ctx.r4.s64 = (int64_t)_c2; ctx.lr = 0x83045A9Cu; sub_83045370(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; })));
+    }
+    uint32_t v2_obj = ((uint32_t)REX_LOAD_U32(((uint32_t)((a0_arg0) + 4u))));
+    uint32_t v3_entry = (((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v2_obj) + 56u))))) + (uint32_t)(((int32_t)((uint32_t)((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((a0_arg0) + 12u)))))) * (uint32_t)((int32_t)(((int32_t)0x88ULL)))))))));
+    REX_STORE_U32(((uint32_t)((v3_entry) + 104u)), sw_stfs(a1_arg1));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x83045AD0
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_83045AD0(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_83045AD0(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  int32_t a0_arg0 = (int32_t)ctx.r3.u64;
+  double a1_arg1 = ctx.f1.f64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v2_self = ((uint32_t)(a0_arg0));
+    if (((uint8_t)(((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v2_self) + 12u)))))) < ((int32_t)(((int32_t)0x0ULL))))))
+    {
+      REX_STORE_U32(((uint32_t)((v2_self) + 12u)), (uint32_t)(int32_t)(((int32_t)(({ uint32_t _c1 = ((uint32_t)REX_LOAD_U32(((uint32_t)((v2_self) + 4u)))); uint32_t _c2 = ((uint32_t)REX_LOAD_U32(((uint32_t)((v2_self) + 16u)))); ctx.r3.u64 = (uint64_t)_c1; ctx.r4.u64 = (uint64_t)_c2; ctx.lr = 0x83045B04u; sub_83045370(ctx, base); ctx.fpscr.DisableFlushMode(); (uint32_t)ctx.r3.u64; })))));
+    }
+    uint32_t v3_ptr = ((uint32_t)REX_LOAD_U32(((uint32_t)((v2_self) + 4u))));
+    uint32_t v4_ptr2 = ((uint32_t)REX_LOAD_U32(((uint32_t)((v3_ptr) + 56u))));
+    uint32_t v5_ptr3 = (((uint32_t)((v4_ptr2) + (uint32_t)(((int32_t)((uint32_t)((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v2_self) + 12u)))))) * (uint32_t)((int32_t)(((int32_t)0x88ULL)))))))));
+    REX_STORE_U32(((uint32_t)((v5_ptr3) + 100u)), sw_stfs(a1_arg1));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x83045B38
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_83045B38(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_83045B38(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  double a1_arg1 = ctx.f1.f64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v2_obj = a0_self;
+    if (((uint8_t)(((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v2_obj) + 12u)))))) < ((int32_t)(((int32_t)0x0ULL))))))
+    {
+      REX_STORE_U32(((uint32_t)((v2_obj) + 12u)), (uint32_t)(int32_t)(({ int32_t _c1 = ((int32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((v2_obj) + 4u)))))); int32_t _c2 = ((int32_t)REX_LOAD_U32(((uint32_t)((v2_obj) + 16u)))); ctx.r3.s64 = (int64_t)_c1; ctx.r4.s64 = (int64_t)_c2; ctx.lr = 0x83045B6Cu; sub_83045370(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; })));
+    }
+    uint32_t v3_base = ((uint32_t)REX_LOAD_U32(((uint32_t)((v2_obj) + 4u))));
+    uint32_t v4_entry = ((uint32_t)(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((v3_base) + 56u))))) + (uint32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v2_obj) + 12u))))) * 136u))));
+    REX_STORE_U32(((uint32_t)((v4_entry) + 80u)), sw_stfs(a1_arg1));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x83045BA0
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_83045BA0(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_83045BA0(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  double a1_arg1 = ctx.f1.f64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    if (((uint8_t)(((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((a0_arg0) + 12u)))))) < ((int32_t)(((int32_t)0x0ULL))))))
+    {
+      REX_STORE_U32(((uint32_t)((a0_arg0) + 12u)), (uint32_t)(int32_t)(({ int32_t _c1 = ((int32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((a0_arg0) + 4u)))))); int32_t _c2 = ((int32_t)REX_LOAD_U32(((uint32_t)((a0_arg0) + 16u)))); ctx.r3.s64 = (int64_t)_c1; ctx.r4.s64 = (int64_t)_c2; ctx.lr = 0x83045BD4u; sub_83045370(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; })));
+    }
+    uint32_t v2_entry = (((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((a0_arg0) + 4u))))) + 56u))))) + (uint32_t)(((int32_t)((uint32_t)((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((a0_arg0) + 12u)))))) * (uint32_t)((int32_t)(((int32_t)0x88ULL)))))))));
+    REX_STORE_U32(((uint32_t)((v2_entry) + 84u)), sw_stfs(a1_arg1));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x83045C08
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_83045C08(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_83045C08(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  double a1_arg1 = ctx.f1.f64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    if (((uint8_t)(((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 12u)))))) < ((int32_t)(((int32_t)0x0ULL))))))
+    {
+      REX_STORE_U32(((uint32_t)((a0_self) + 12u)), (uint32_t)(int32_t)(({ uint32_t _c1 = ((uint32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 4u)))); int32_t _c2 = ((int32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 16u)))); ctx.r3.u64 = (uint64_t)_c1; ctx.r4.s64 = (int64_t)_c2; ctx.lr = 0x83045C3Cu; sub_83045370(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; })));
+    }
+    REX_STORE_U32(((uint32_t)((((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 4u))))) + 56u))))) + (uint32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 12u))))) * 136u))) + 88u)), sw_stfs(a1_arg1));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x83045C70
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_83045C70(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_83045C70(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  double a1_arg1 = ctx.f1.f64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    if (((uint8_t)(((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 12u)))))) < ((int32_t)(((int32_t)0x0ULL))))))
+    {
+      REX_STORE_U32(((uint32_t)((a0_self) + 12u)), (uint32_t)(int32_t)(({ uint32_t _c1 = ((uint32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 4u)))); uint32_t _c2 = ((uint32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 16u)))); ctx.r3.u64 = (uint64_t)_c1; ctx.r4.u64 = (uint64_t)_c2; ctx.lr = 0x83045CA4u; sub_83045370(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; })));
+    }
+    uint32_t v2_ptr = ((uint32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 4u))));
+    uint32_t v3_base = ((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)((v2_ptr) + 56u))) + (uint32_t)(((int32_t)0x0ULL)) * 4u))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)((v3_base) + (uint32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 12u))))) * 136u))) + 92u)), sw_stfs(a1_arg1));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x83045CD8
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_83045CD8(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_83045CD8(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  double a1_arg1 = ctx.f1.f64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v2_self = a0_arg0;
+    if (((uint8_t)(((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v2_self) + 12u)))))) < ((int32_t)(((int32_t)0x0ULL))))))
+    {
+      REX_STORE_U32(((uint32_t)((v2_self) + 12u)), (uint32_t)(int32_t)(({ int32_t _c1 = ((int32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((v2_self) + 4u)))))); int32_t _c2 = ((int32_t)REX_LOAD_U32(((uint32_t)((v2_self) + 16u)))); ctx.r3.s64 = (int64_t)_c1; ctx.r4.s64 = (int64_t)_c2; ctx.lr = 0x83045D0Cu; sub_83045370(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; })));
+    }
+    uint32_t v3_ptr = ((uint32_t)REX_LOAD_U32(((uint32_t)((v2_self) + 4u))));
+    uint32_t v4_entry = (((uint32_t)((((uint32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v3_ptr) + 56u))))))) + (uint32_t)(((int32_t)((uint32_t)((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((v2_self) + 12u)))))) * (uint32_t)((int32_t)(((int32_t)0x88ULL)))))))));
+    REX_STORE_U32(((uint32_t)((v4_entry) + 96u)), sw_stfs(a1_arg1));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x83045DA8
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_83045DA8(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_83045DA8(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_arg0 = (uint32_t)ctx.r3.u64;
+  double a1_arg1 = ctx.f1.f64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v2_elem;
+    if (((uint8_t)(((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((a0_arg0) + 12u)))))) < ((int32_t)(((int32_t)0x0ULL))))))
+    {
+      REX_STORE_U32(((uint32_t)((a0_arg0) + 12u)), (uint32_t)(int32_t)(({ int32_t _c1 = ((int32_t)(((uint32_t)REX_LOAD_U32(((uint32_t)((a0_arg0) + 4u)))))); int32_t _c2 = ((int32_t)REX_LOAD_U32(((uint32_t)((a0_arg0) + 16u)))); ctx.r3.s64 = (int64_t)_c1; ctx.r4.s64 = (int64_t)_c2; ctx.lr = 0x83045DDCu; sub_83045370(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; })));
+    }
+    (void)((v2_elem = (uint32_t)(((uint32_t)(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((a0_arg0) + 4u))))) + 56u))))) + (uint32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((a0_arg0) + 12u))))) * 136u)))))));
+    REX_STORE_U32(((uint32_t)((v2_elem) + 108u)), sw_stfs(a1_arg1));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x83045E10
+#if defined(KID_RESNAP2_SHADOW)
+extern "C" void kid_resnap2_plain_83045E10(PPCContext& __restrict ctx, uint8_t* base) {
+#else
+extern "C" void sub_83045E10(PPCContext& __restrict ctx, uint8_t* base) {
+#endif
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  uint32_t a0_self = (uint32_t)ctx.r3.u64;
+  double a1_arg1 = ctx.f1.f64;
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 112u;  // original frame: stwu r1,-112(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    if (((uint8_t)(((int32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 12u)))))) < ((int32_t)(((int32_t)0x0ULL))))))
+    {
+      REX_STORE_U32(((uint32_t)((a0_self) + 12u)), (uint32_t)(int32_t)(({ uint32_t _c1 = ((uint32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 4u)))); int32_t _c2 = ((int32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 16u)))); ctx.r3.u64 = (uint64_t)_c1; ctx.r4.s64 = (int64_t)_c2; ctx.lr = 0x83045E44u; sub_83045370(ctx, base); ctx.fpscr.DisableFlushMode(); (int32_t)ctx.r3.u64; })));
+    }
+    REX_STORE_U32(((uint32_t)((((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((((uint32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 4u))))) + 56u))))) + (uint32_t)(((int32_t)REX_LOAD_U32(((uint32_t)((a0_self) + 12u))))) * 136u))) + 112u)), sw_stfs(a1_arg1));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
 // Guest address 0x830502C0
 extern "C" void sub_830502C0(PPCContext& __restrict ctx, uint8_t* base) {
 #pragma clang fp contract(off)
@@ -15268,11 +20012,7 @@ extern "C" void sub_83071138(PPCContext& __restrict ctx, uint8_t* base) {
   }
 }
 // Guest address 0x83071158
-#if defined(KID_RESNAP2_SHADOW)
-extern "C" void kid_resnap2_plain_83071158(PPCContext& __restrict ctx, uint8_t* base) {
-#else
 extern "C" void sub_83071158(PPCContext& __restrict ctx, uint8_t* base) {
-#endif
   {
     PPCVRegister v0_value{};
     (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
@@ -15283,11 +20023,7 @@ extern "C" void sub_83071158(PPCContext& __restrict ctx, uint8_t* base) {
   }
 }
 // Guest address 0x83071188
-#if defined(KID_RESNAP2_SHADOW)
-extern "C" void kid_resnap2_plain_83071188(PPCContext& __restrict ctx, uint8_t* base) {
-#else
 extern "C" void sub_83071188(PPCContext& __restrict ctx, uint8_t* base) {
-#endif
   {
     PPCVRegister v0_value{};
     (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
@@ -15298,11 +20034,7 @@ extern "C" void sub_83071188(PPCContext& __restrict ctx, uint8_t* base) {
   }
 }
 // Guest address 0x830711D0
-#if defined(KID_RESNAP2_SHADOW)
-extern "C" void kid_resnap2_plain_830711D0(PPCContext& __restrict ctx, uint8_t* base) {
-#else
 extern "C" void sub_830711D0(PPCContext& __restrict ctx, uint8_t* base) {
-#endif
   {
     PPCVRegister v0_value{};
     (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
@@ -15457,24 +20189,6 @@ extern "C" void sub_83071A48(PPCContext& __restrict ctx, uint8_t* base) {
     sw_stvx(base, 0x8398B3A0U, sw_lvx(base, 0x821F8550U));
   }
 }
-// Guest address 0x83071A68
-extern "C" void sub_83071A68(PPCContext& __restrict ctx, uint8_t* base) {
-  {
-    sw_stvx(base, 0x8398B370U, sw_lvx(base, 0x821F8710U));
-  }
-}
-// Guest address 0x83071A88
-extern "C" void sub_83071A88(PPCContext& __restrict ctx, uint8_t* base) {
-  {
-    sw_stvx(base, 0x8398B350U, sw_lvx(base, 0x821F8720U));
-  }
-}
-// Guest address 0x83071AA8
-extern "C" void sub_83071AA8(PPCContext& __restrict ctx, uint8_t* base) {
-  {
-    sw_stvx(base, 0x8398B3D0U, sw_lvx(base, 0x821F8730U));
-  }
-}
 // Guest address 0x83071AC8
 extern "C" void sub_83071AC8(PPCContext& __restrict ctx, uint8_t* base) {
   {
@@ -15535,11 +20249,7 @@ extern "C" void sub_83071BB8(PPCContext& __restrict ctx, uint8_t* base) {
   }
 }
 // Guest address 0x83071C00
-#if defined(KID_RESNAP2_SHADOW)
-extern "C" void kid_resnap2_plain_83071C00(PPCContext& __restrict ctx, uint8_t* base) {
-#else
 extern "C" void sub_83071C00(PPCContext& __restrict ctx, uint8_t* base) {
-#endif
   {
     PPCVRegister v0_value{};
     (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
@@ -15562,11 +20272,7 @@ extern "C" void sub_83071C68(PPCContext& __restrict ctx, uint8_t* base) {
   }
 }
 // Guest address 0x83071EE8
-#if defined(KID_RESNAP2_SHADOW)
-extern "C" void kid_resnap2_plain_83071EE8(PPCContext& __restrict ctx, uint8_t* base) {
-#else
 extern "C" void sub_83071EE8(PPCContext& __restrict ctx, uint8_t* base) {
-#endif
   {
     PPCVRegister v0_value{};
     (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
@@ -15595,11 +20301,7 @@ extern "C" void sub_83071F70(PPCContext& __restrict ctx, uint8_t* base) {
   }
 }
 // Guest address 0x83071F90
-#if defined(KID_RESNAP2_SHADOW)
-extern "C" void kid_resnap2_plain_83071F90(PPCContext& __restrict ctx, uint8_t* base) {
-#else
 extern "C" void sub_83071F90(PPCContext& __restrict ctx, uint8_t* base) {
-#endif
   {
     PPCVRegister v0_value{};
     (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
@@ -15864,18 +20566,6 @@ extern "C" void sub_8307D948(PPCContext& __restrict ctx, uint8_t* base) {
     sw_stvx(base, 0x8399D4E0U, sw_lvx(base, 0x821F8750U));
   }
 }
-// Guest address 0x8307D968
-extern "C" void sub_8307D968(PPCContext& __restrict ctx, uint8_t* base) {
-  {
-    sw_stvx(base, 0x8399D4D0U, sw_lvx(base, 0x821F8760U));
-  }
-}
-// Guest address 0x8307D988
-extern "C" void sub_8307D988(PPCContext& __restrict ctx, uint8_t* base) {
-  {
-    sw_stvx(base, 0x8399D4C0U, sw_lvx(base, 0x821F8770U));
-  }
-}
 // Guest address 0x8307DA58
 extern "C" void sub_8307DA58(PPCContext& __restrict ctx, uint8_t* base) {
   {
@@ -16008,11 +20698,7 @@ extern "C" void sub_8307DD38(PPCContext& __restrict ctx, uint8_t* base) {
   }
 }
 // Guest address 0x8307E0B8
-#if defined(KID_RESNAP2_SHADOW)
-extern "C" void kid_resnap2_plain_8307E0B8(PPCContext& __restrict ctx, uint8_t* base) {
-#else
 extern "C" void sub_8307E0B8(PPCContext& __restrict ctx, uint8_t* base) {
-#endif
   {
     PPCVRegister v0_value{};
     (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0xFFULL)))));
@@ -16071,11 +20757,7 @@ extern "C" void sub_8307E268(PPCContext& __restrict ctx, uint8_t* base) {
   }
 }
 // Guest address 0x8307E288
-#if defined(KID_RESNAP2_SHADOW)
-extern "C" void kid_resnap2_plain_8307E288(PPCContext& __restrict ctx, uint8_t* base) {
-#else
 extern "C" void sub_8307E288(PPCContext& __restrict ctx, uint8_t* base) {
-#endif
   {
     PPCVRegister v0_value{};
     (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
@@ -16104,11 +20786,7 @@ extern "C" void sub_8307E930(PPCContext& __restrict ctx, uint8_t* base) {
   }
 }
 // Guest address 0x8307E950
-#if defined(KID_RESNAP2_SHADOW)
-extern "C" void kid_resnap2_plain_8307E950(PPCContext& __restrict ctx, uint8_t* base) {
-#else
 extern "C" void sub_8307E950(PPCContext& __restrict ctx, uint8_t* base) {
-#endif
   {
     PPCVRegister v0_value{};
     (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
@@ -16119,11 +20797,7 @@ extern "C" void sub_8307E950(PPCContext& __restrict ctx, uint8_t* base) {
   }
 }
 // Guest address 0x83080218
-#if defined(KID_RESNAP2_SHADOW)
-extern "C" void kid_resnap2_plain_83080218(PPCContext& __restrict ctx, uint8_t* base) {
-#else
 extern "C" void sub_83080218(PPCContext& __restrict ctx, uint8_t* base) {
-#endif
   {
     PPCVRegister v0_value{};
     (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
@@ -16255,14 +20929,13 @@ extern "C" void sub_83085100(PPCContext& __restrict ctx, uint8_t* base) {
 }
 // Guest address 0x83086480
 extern "C" void sub_83086480(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
-    sw_stvx(base, 0x8399FC00U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
+    sw_stvx(base, 0x8399FC00U, v0_value);
   }
 }
 // Guest address 0x8308A660
@@ -16333,62 +21006,57 @@ extern "C" void sub_8308A8E8(PPCContext& __restrict ctx, uint8_t* base) {
 }
 // Guest address 0x8308A908
 extern "C" void sub_8308A908(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)0xFFFFFFFFULL)));
-    sw_stvx(base, 0x839A3980U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
+    sw_stvx(base, 0x839A3980U, v0_value);
   }
 }
 // Guest address 0x8308AC38
 extern "C" void sub_8308AC38(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)0xFFFFFFFFULL)));
-    sw_stvx(base, 0x839A3A60U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
+    sw_stvx(base, 0x839A3A60U, v0_value);
   }
 }
 // Guest address 0x8308AD68
 extern "C" void sub_8308AD68(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
-    sw_stvx(base, 0x839A3B00U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
+    sw_stvx(base, 0x839A3B00U, v0_value);
   }
 }
 // Guest address 0x8308ADB0
 extern "C" void sub_8308ADB0(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)0xFFFFFFFFULL)));
-    sw_stvx(base, 0x839A3AF0U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
+    sw_stvx(base, 0x839A3AF0U, v0_value);
   }
 }
 // Guest address 0x8308B2B8
 extern "C" void sub_8308B2B8(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)0xFFFFFFFFULL)));
-    sw_stvx(base, 0x839A3D80U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_values{};
+    (v0_values.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_values.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_values.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_values.u32[0] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
+    sw_stvx(base, 0x839A3D80U, v0_values);
   }
 }
 // Guest address 0x8308B2E8
@@ -16412,116 +21080,111 @@ extern "C" void sub_8308B328(PPCContext& __restrict ctx, uint8_t* base) {
 // Guest address 0x830A4CC8
 extern "C" void sub_830A4CC8(PPCContext& __restrict ctx, uint8_t* base) {
   {
-    PPCVRegister v0_v{};
-    (v0_v.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    (v0_v.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    (v0_v.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    (v0_v.u32[0] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
-    sw_stvx(base, 0x839A3DA0U, v0_v);
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
+    sw_stvx(base, 0x839A3DA0U, v0_value);
   }
 }
 // Guest address 0x830A4CF8
 extern "C" void sub_830A4CF8(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
-    sw_stvx(base, 0x839A3D90U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
+    sw_stvx(base, 0x839A3D90U, v0_value);
   }
 }
 // Guest address 0x830A4DB0
 extern "C" void sub_830A4DB0(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
-    sw_stvx(base, 0x839A5880U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
+    sw_stvx(base, 0x839A5880U, v0_value);
   }
 }
 // Guest address 0x830A4DF8
 extern "C" void sub_830A4DF8(PPCContext& __restrict ctx, uint8_t* base) {
   {
-    PPCVRegister v0_v{};
-    (v0_v.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    (v0_v.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    (v0_v.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    (v0_v.u32[0] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
-    sw_stvx(base, 0x839A5870U, v0_v);
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
+    sw_stvx(base, 0x839A5870U, v0_value);
   }
 }
 // Guest address 0x830A4E28
 extern "C" void sub_830A4E28(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
-    sw_stvx(base, 0x839A5860U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
+    sw_stvx(base, 0x839A5860U, v0_value);
   }
 }
 // Guest address 0x830A4E80
 extern "C" void sub_830A4E80(PPCContext& __restrict ctx, uint8_t* base) {
   {
-    PPCVRegister v0_v{};
-    (v0_v.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    (v0_v.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    (v0_v.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    (v0_v.u32[0] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
-    sw_stvx(base, 0x839A5890U, v0_v);
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
+    sw_stvx(base, 0x839A5890U, v0_value);
   }
 }
 // Guest address 0x830A4EB0
 extern "C" void sub_830A4EB0(PPCContext& __restrict ctx, uint8_t* base) {
   {
-    PPCVRegister v0_v{};
-    (v0_v.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    (v0_v.u32[2] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
-    (v0_v.u32[1] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
-    (v0_v.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    sw_stvx(base, 0x839A58C0U, v0_v);
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    sw_stvx(base, 0x839A58C0U, v0_value);
   }
 }
 // Guest address 0x830A4EE0
 extern "C" void sub_830A4EE0(PPCContext& __restrict ctx, uint8_t* base) {
   {
-    PPCVRegister v0_v{};
-    (v0_v.u32[3] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
-    (v0_v.u32[2] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
-    (v0_v.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    (v0_v.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    sw_stvx(base, 0x839A58D0U, v0_v);
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    sw_stvx(base, 0x839A58D0U, v0_value);
   }
 }
 // Guest address 0x830A4F10
 extern "C" void sub_830A4F10(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)(0 - (uint32_t)(((int32_t)0x1ULL))))))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)(0 - (uint32_t)(((int32_t)0x1ULL))))))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)(0 - (uint32_t)(((int32_t)0x1ULL))))))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    sw_stvx(base, 0x839A58E0U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_values{};
+    (v0_values.u32[3] = (uint32_t)(((uint32_t)(((int32_t)(0 - (uint32_t)(((int32_t)0x1ULL))))))));
+    (v0_values.u32[2] = (uint32_t)(((uint32_t)(((int32_t)(0 - (uint32_t)(((int32_t)0x1ULL))))))));
+    (v0_values.u32[1] = (uint32_t)(((uint32_t)(((int32_t)(0 - (uint32_t)(((int32_t)0x1ULL))))))));
+    (v0_values.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    sw_stvx(base, 0x839A58E0U, v0_values);
   }
 }
 // Guest address 0x830A4F40
 extern "C" void sub_830A4F40(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)(0 - (uint32_t)(((int32_t)0x1ULL))))))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)(0 - (uint32_t)(((int32_t)0x1ULL))))))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)(0 - (uint32_t)(((int32_t)0x1ULL))))))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    sw_stvx(base, 0x839A58F0U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    sw_stvx(base, 0x839A58F0U, v0_value);
   }
 }
 // Guest address 0x830A4F70
@@ -16635,50 +21298,46 @@ extern "C" void sub_830A5208(PPCContext& __restrict ctx, uint8_t* base) {
 }
 // Guest address 0x830A53B0
 extern "C" void sub_830A53B0(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)0xFFFFFFFFULL)));
-    sw_stvx(base, 0x839A5AB0U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
+    sw_stvx(base, 0x839A5AB0U, v0_value);
   }
 }
 // Guest address 0x830A5420
 extern "C" void sub_830A5420(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)0xFFFFFFFFULL)));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)0xFFFFFFFFULL)));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)0xFFFFFFFFULL)));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    sw_stvx(base, 0x839A5B60U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    sw_stvx(base, 0x839A5B60U, v0_value);
   }
 }
 // Guest address 0x830A5568
 extern "C" void sub_830A5568(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x4ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x4ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x4ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    sw_stvx(base, 0x839A5B70U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x4ULL)))));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x4ULL)))));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x4ULL)))));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    sw_stvx(base, 0x839A5B70U, v0_value);
   }
 }
 // Guest address 0x830A5598
 extern "C" void sub_830A5598(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x2ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x2ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x2ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    sw_stvx(base, 0x839A5B80U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_vec{};
+    (v0_vec.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x2ULL)))));
+    (v0_vec.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x2ULL)))));
+    (v0_vec.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x2ULL)))));
+    (v0_vec.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    sw_stvx(base, 0x839A5B80U, v0_vec);
   }
 }
 // Guest address 0x830A55C8
@@ -16686,11 +21345,11 @@ extern "C" void sub_830A55C8(PPCContext& __restrict ctx, uint8_t* base) {
   const uint64_t sp0 = ctx.r1.u64;
   const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    sw_stvx(base, 0x839A5B90U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)((((uint32_t)(fp + -16))) + 0u))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1ULL)))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)((((uint32_t)(fp + -16))) + 0u))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1ULL)))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)((((uint32_t)(fp + -16))) + 0u))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1ULL)))));
+    REX_STORE_U32(((uint32_t)((((uint32_t)((((uint32_t)(fp + -16))) + 0u))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    sw_stvx(base, 0x839A5B90U, sw_lvx(base, ((uint32_t)((((uint32_t)(fp + -16))) + 0u))));
   }
 }
 // Guest address 0x830A5770
@@ -16774,30 +21433,12 @@ extern "C" void sub_830A67D0(PPCContext& __restrict ctx, uint8_t* base) {
 // Guest address 0x830A6818
 extern "C" void sub_830A6818(PPCContext& __restrict ctx, uint8_t* base) {
   {
-    PPCVRegister v0_v{};
-    (v0_v.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    (v0_v.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    (v0_v.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    (v0_v.u32[0] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
-    sw_stvx(base, 0x839A5FB0U, v0_v);
-  }
-}
-// Guest address 0x830A6878
-extern "C" void sub_830A6878(PPCContext& __restrict ctx, uint8_t* base) {
-  {
-    sw_stvx(base, 0x839A6080U, sw_lvx(base, 0x821F8740U));
-  }
-}
-// Guest address 0x830A6898
-extern "C" void sub_830A6898(PPCContext& __restrict ctx, uint8_t* base) {
-  {
-    sw_stvx(base, 0x839A6070U, sw_lvx(base, 0x821F8750U));
-  }
-}
-// Guest address 0x830A68B8
-extern "C" void sub_830A68B8(PPCContext& __restrict ctx, uint8_t* base) {
-  {
-    sw_stvx(base, 0x839A6060U, sw_lvx(base, 0x821F8760U));
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
+    sw_stvx(base, 0x839A5FB0U, v0_value);
   }
 }
 // Guest address 0x830A68D8
@@ -16821,12 +21462,12 @@ extern "C" void sub_830A6918(PPCContext& __restrict ctx, uint8_t* base) {
 // Guest address 0x830A6938
 extern "C" void sub_830A6938(PPCContext& __restrict ctx, uint8_t* base) {
   {
-    PPCVRegister v0_v{};
-    (v0_v.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    (v0_v.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    (v0_v.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    (v0_v.u32[0] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
-    sw_stvx(base, 0x839A6020U, v0_v);
+    PPCVRegister v0_vec{};
+    (v0_vec.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_vec.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_vec.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_vec.u32[0] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
+    sw_stvx(base, 0x839A6020U, v0_vec);
   }
 }
 // Guest address 0x830A7668
@@ -16873,38 +21514,35 @@ extern "C" void sub_830A7728(PPCContext& __restrict ctx, uint8_t* base) {
 }
 // Guest address 0x830A7748
 extern "C" void sub_830A7748(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
-    sw_stvx(base, 0x839A6160U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_vec{};
+    (v0_vec.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
+    (v0_vec.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
+    (v0_vec.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
+    (v0_vec.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
+    sw_stvx(base, 0x839A6160U, v0_vec);
   }
 }
 // Guest address 0x830A7790
 extern "C" void sub_830A7790(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)~(uint32_t)(((uint32_t)0x0ULL)))));
-    sw_stvx(base, 0x839A6150U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_vec{};
+    (v0_vec.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_vec.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_vec.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_vec.u32[0] = (uint32_t)(((uint32_t)~(uint32_t)(((uint32_t)0x0ULL)))));
+    sw_stvx(base, 0x839A6150U, v0_vec);
   }
 }
 // Guest address 0x830A77C0
 extern "C" void sub_830A77C0(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
-    sw_stvx(base, 0x839A62A0U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_vec{};
+    (v0_vec.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
+    (v0_vec.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
+    (v0_vec.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
+    (v0_vec.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
+    sw_stvx(base, 0x839A62A0U, v0_vec);
   }
 }
 // Guest address 0x830A7808
@@ -16929,42 +21567,6 @@ extern "C" void sub_830A7848(PPCContext& __restrict ctx, uint8_t* base) {
 extern "C" void sub_830A7868(PPCContext& __restrict ctx, uint8_t* base) {
   {
     sw_stvx(base, 0x839A6260U, sw_lvx(base, 0x821F8770U));
-  }
-}
-// Guest address 0x830A7888
-extern "C" void sub_830A7888(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
-  {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
-    sw_stvx(base, 0x839A6250U, sw_lvx(base, ((uint32_t)(fp + -16))));
-  }
-}
-// Guest address 0x830A78D0
-extern "C" void sub_830A78D0(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
-  {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)0xFFFFFFFFULL)));
-    sw_stvx(base, 0x839A6240U, sw_lvx(base, ((uint32_t)(fp + -16))));
-  }
-}
-// Guest address 0x830A7910
-extern "C" void sub_830A7910(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
-  {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
-    sw_stvx(base, 0x839A6360U, sw_lvx(base, ((uint32_t)(fp + -16))));
   }
 }
 // Guest address 0x830A7958
@@ -16993,74 +21595,68 @@ extern "C" void sub_830A79B8(PPCContext& __restrict ctx, uint8_t* base) {
 }
 // Guest address 0x830A79D8
 extern "C" void sub_830A79D8(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
-    sw_stvx(base, 0x839A62C0U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)0x1F1F1F0FULL)));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)0x1F1F1F0EULL)));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)0x1F1F1F0DULL)));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)0x1F1F1F0CULL)));
+    sw_stvx(base, 0x839A62C0U, v0_value);
   }
 }
 // Guest address 0x830A7A20
 extern "C" void sub_830A7A20(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)0xFFFFFFFFULL)));
-    sw_stvx(base, 0x839A62B0U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
+    sw_stvx(base, 0x839A62B0U, v0_value);
   }
 }
 // Guest address 0x830A7A50
 extern "C" void sub_830A7A50(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
-    sw_stvx(base, 0x839A6390U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)0x1F1F1F0CULL)));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)0x1F1F1F0DULL)));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)0x1F1F1F0EULL)));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)0x1F1F1F0FULL)));
+    sw_stvx(base, 0x839A6390U, v0_value);
   }
 }
 // Guest address 0x830A7A98
 extern "C" void sub_830A7A98(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)0xFFFFFFFFULL)));
-    sw_stvx(base, 0x839A6380U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
+    sw_stvx(base, 0x839A6380U, v0_value);
   }
 }
 // Guest address 0x830A7AC8
 extern "C" void sub_830A7AC8(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
-    sw_stvx(base, 0x839A6370U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)0x1F1F1F0FULL)));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)0x1F1F1F0EULL)));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)0x1F1F1F0DULL)));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)0x1F1F1F0CULL)));
+    sw_stvx(base, 0x839A6370U, v0_value);
   }
 }
 // Guest address 0x830A7C88
 extern "C" void sub_830A7C88(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)0xFFFFFFFFULL)));
-    sw_stvx(base, 0x839A6430U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_values{};
+    (v0_values.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_values.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_values.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_values.u32[0] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
+    sw_stvx(base, 0x839A6430U, v0_values);
   }
 }
 // Guest address 0x830A7DF8
@@ -17101,26 +21697,13 @@ extern "C" void sub_830A7E98(PPCContext& __restrict ctx, uint8_t* base) {
 }
 // Guest address 0x830A7EB8
 extern "C" void sub_830A7EB8(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)0xFFFFFFFFULL)));
-    sw_stvx(base, 0x839A65D0U, sw_lvx(base, ((uint32_t)(fp + -16))));
-  }
-}
-// Guest address 0x830A83A8
-extern "C" void sub_830A83A8(PPCContext& __restrict ctx, uint8_t* base) {
-  {
-    sw_stvx(base, 0x839A66C0U, sw_lvx(base, 0x821F8740U));
-  }
-}
-// Guest address 0x830A83C8
-extern "C" void sub_830A83C8(PPCContext& __restrict ctx, uint8_t* base) {
-  {
-    sw_stvx(base, 0x839A66B0U, sw_lvx(base, 0x821F8750U));
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
+    sw_stvx(base, 0x839A65D0U, v0_value);
   }
 }
 // Guest address 0x830A83E8
@@ -17137,133 +21720,123 @@ extern "C" void sub_830A8408(PPCContext& __restrict ctx, uint8_t* base) {
 }
 // Guest address 0x830A8428
 extern "C" void sub_830A8428(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)0xFFFFFFFFULL)));
-    sw_stvx(base, 0x839A6680U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
+    sw_stvx(base, 0x839A6680U, v0_value);
   }
 }
 // Guest address 0x830A8458
 extern "C" void sub_830A8458(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
-    sw_stvx(base, 0x839A6650U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
+    sw_stvx(base, 0x839A6650U, v0_value);
   }
 }
 // Guest address 0x830A84D0
 extern "C" void sub_830A84D0(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
-    sw_stvx(base, 0x839A66E0U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
+    sw_stvx(base, 0x839A66E0U, v0_value);
   }
 }
 // Guest address 0x830A8518
 extern "C" void sub_830A8518(PPCContext& __restrict ctx, uint8_t* base) {
   {
-    PPCVRegister v0_v{};
-    (v0_v.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    (v0_v.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    (v0_v.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    (v0_v.u32[0] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
-    sw_stvx(base, 0x839A66D0U, v0_v);
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
+    sw_stvx(base, 0x839A66D0U, v0_value);
   }
 }
 // Guest address 0x830A85C0
 extern "C" void sub_830A85C0(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
-    sw_stvx(base, 0x839A66F0U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
+    sw_stvx(base, 0x839A66F0U, v0_value);
   }
 }
 // Guest address 0x830AD298
 extern "C" void sub_830AD298(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
-    sw_stvx(base, 0x839A6B60U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
+    sw_stvx(base, 0x839A6B60U, v0_value);
   }
 }
 // Guest address 0x830AFBA0
 extern "C" void sub_830AFBA0(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)0xFFFFFFFFULL)));
-    sw_stvx(base, 0x839A83C0U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
+    sw_stvx(base, 0x839A83C0U, v0_value);
   }
 }
 // Guest address 0x830AFBD0
 extern "C" void sub_830AFBD0(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
-    sw_stvx(base, 0x839A7710U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
+    sw_stvx(base, 0x839A7710U, v0_value);
   }
 }
 // Guest address 0x830B19F0
 extern "C" void sub_830B19F0(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
-    sw_stvx(base, 0x839A83D0U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_vec{};
+    (v0_vec.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
+    (v0_vec.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
+    (v0_vec.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
+    (v0_vec.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
+    sw_stvx(base, 0x839A83D0U, v0_vec);
   }
 }
 // Guest address 0x830B2A70
 extern "C" void sub_830B2A70(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
-    sw_stvx(base, 0x839AC2E0U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_vec{};
+    (v0_vec.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
+    (v0_vec.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
+    (v0_vec.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
+    (v0_vec.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
+    sw_stvx(base, 0x839AC2E0U, v0_vec);
   }
 }
 // Guest address 0x830B3008
 extern "C" void sub_830B3008(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
-    sw_stvx(base, 0x839AD450U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
+    sw_stvx(base, 0x839AD450U, v0_value);
   }
 }
 // Guest address 0x830B30C8
@@ -17290,38 +21863,35 @@ extern "C" void sub_830B32C8(PPCContext& __restrict ctx, uint8_t* base) {
 }
 // Guest address 0x830B36E8
 extern "C" void sub_830B36E8(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)0xFFFFFFFFULL)));
-    sw_stvx(base, 0x839AD8E0U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_vec{};
+    (v0_vec.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_vec.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_vec.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_vec.u32[0] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
+    sw_stvx(base, 0x839AD8E0U, v0_vec);
   }
 }
 // Guest address 0x830B3E10
 extern "C" void sub_830B3E10(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
-    sw_stvx(base, 0x839ADA20U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_vec{};
+    (v0_vec.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
+    (v0_vec.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
+    (v0_vec.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
+    (v0_vec.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
+    sw_stvx(base, 0x839ADA20U, v0_vec);
   }
 }
 // Guest address 0x830B3E58
 extern "C" void sub_830B3E58(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
-    sw_stvx(base, 0x839ADF00U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_vec{};
+    (v0_vec.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
+    (v0_vec.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
+    (v0_vec.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
+    (v0_vec.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
+    sw_stvx(base, 0x839ADF00U, v0_vec);
   }
 }
 // Guest address 0x830B3EE0
@@ -17506,26 +22076,24 @@ extern "C" void sub_830B5900(PPCContext& __restrict ctx, uint8_t* base) {
 }
 // Guest address 0x830B5930
 extern "C" void sub_830B5930(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
-    sw_stvx(base, 0x839AEA40U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_values{};
+    (v0_values.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
+    (v0_values.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
+    (v0_values.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
+    (v0_values.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
+    sw_stvx(base, 0x839AEA40U, v0_values);
   }
 }
 // Guest address 0x830B5978
 extern "C" void sub_830B5978(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
-    sw_stvx(base, 0x839AE990U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_values{};
+    (v0_values.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
+    (v0_values.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
+    (v0_values.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
+    (v0_values.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
+    sw_stvx(base, 0x839AE990U, v0_values);
   }
 }
 // Guest address 0x830B59C0
@@ -17602,38 +22170,35 @@ extern "C" void sub_830B6DE0(PPCContext& __restrict ctx, uint8_t* base) {
 }
 // Guest address 0x830B6E00
 extern "C" void sub_830B6E00(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)0xFFFFFFFFULL)));
-    sw_stvx(base, 0x839AEE40U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_values{};
+    (v0_values.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_values.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_values.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_values.u32[0] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
+    sw_stvx(base, 0x839AEE40U, v0_values);
   }
 }
 // Guest address 0x830B6E30
 extern "C" void sub_830B6E30(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
-    sw_stvx(base, 0x839AEE60U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_values{};
+    (v0_values.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
+    (v0_values.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
+    (v0_values.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
+    (v0_values.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
+    sw_stvx(base, 0x839AEE60U, v0_values);
   }
 }
 // Guest address 0x830B6E78
 extern "C" void sub_830B6E78(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
-    sw_stvx(base, 0x839AED90U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_values{};
+    (v0_values.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
+    (v0_values.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
+    (v0_values.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
+    (v0_values.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
+    sw_stvx(base, 0x839AED90U, v0_values);
   }
 }
 // Guest address 0x830B6EC0
@@ -17710,38 +22275,35 @@ extern "C" void sub_830B9180(PPCContext& __restrict ctx, uint8_t* base) {
 }
 // Guest address 0x830B91A0
 extern "C" void sub_830B91A0(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)0xFFFFFFFFULL)));
-    sw_stvx(base, 0x839AEFD0U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
+    sw_stvx(base, 0x839AEFD0U, v0_value);
   }
 }
 // Guest address 0x830B91D0
 extern "C" void sub_830B91D0(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
-    sw_stvx(base, 0x839AEFE0U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
+    sw_stvx(base, 0x839AEFE0U, v0_value);
   }
 }
 // Guest address 0x830B9218
 extern "C" void sub_830B9218(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
-    sw_stvx(base, 0x839AEFC0U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
+    sw_stvx(base, 0x839AEFC0U, v0_value);
   }
 }
 // Guest address 0x830B9260
@@ -17811,14 +22373,13 @@ extern "C" void sub_830B9410(PPCContext& __restrict ctx, uint8_t* base) {
 }
 // Guest address 0x830B9458
 extern "C" void sub_830B9458(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
-    sw_stvx(base, 0x839AF140U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_values{};
+    (v0_values.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
+    (v0_values.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
+    (v0_values.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
+    (v0_values.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
+    sw_stvx(base, 0x839AF140U, v0_values);
   }
 }
 // Guest address 0x830B94A0
@@ -17896,24 +22457,23 @@ extern "C" void sub_830C6130(PPCContext& __restrict ctx, uint8_t* base) {
 // Guest address 0x830C6150
 extern "C" void sub_830C6150(PPCContext& __restrict ctx, uint8_t* base) {
   {
-    PPCVRegister v0_v{};
-    (v0_v.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    (v0_v.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    (v0_v.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    (v0_v.u32[0] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
-    sw_stvx(base, 0x839AF2B0U, v0_v);
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
+    sw_stvx(base, 0x839AF2B0U, v0_value);
   }
 }
 // Guest address 0x830C6180
 extern "C" void sub_830C6180(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
-    sw_stvx(base, 0x839AF2C0U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
+    sw_stvx(base, 0x839AF2C0U, v0_value);
   }
 }
 // Guest address 0x830C61C8
@@ -18001,38 +22561,35 @@ extern "C" void sub_830C63E0(PPCContext& __restrict ctx, uint8_t* base) {
 }
 // Guest address 0x830C6400
 extern "C" void sub_830C6400(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)0xFFFFFFFFULL)));
-    sw_stvx(base, 0x839AF640U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_vec{};
+    (v0_vec.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_vec.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_vec.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_vec.u32[0] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
+    sw_stvx(base, 0x839AF640U, v0_vec);
   }
 }
 // Guest address 0x830C6430
 extern "C" void sub_830C6430(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
-    sw_stvx(base, 0x839AF650U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_vec{};
+    (v0_vec.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
+    (v0_vec.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
+    (v0_vec.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
+    (v0_vec.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
+    sw_stvx(base, 0x839AF650U, v0_vec);
   }
 }
 // Guest address 0x830C6478
 extern "C" void sub_830C6478(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
-    sw_stvx(base, 0x839AF620U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_vec{};
+    (v0_vec.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
+    (v0_vec.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
+    (v0_vec.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
+    (v0_vec.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
+    sw_stvx(base, 0x839AF620U, v0_vec);
   }
 }
 // Guest address 0x830C64C0
@@ -18157,17 +22714,13 @@ extern "C" void sub_830C69C8(PPCContext& __restrict ctx, uint8_t* base) {
 // Guest address 0x830C69E8
 extern "C" void sub_830C69E8(PPCContext& __restrict ctx, uint8_t* base) {
   {
-    uint32_t v0_s = ((uint32_t)(0x821F8770U));
-    uint32_t v1_d = ((uint32_t)(0x839AF9D0U));
-    sw_stvx(base, v1_d, sw_lvx(base, v0_s));
+    sw_stvx(base, 0x839AF9D0U, sw_lvx(base, 0x821F8770U));
   }
 }
 // Guest address 0x830C6A08
 extern "C" void sub_830C6A08(PPCContext& __restrict ctx, uint8_t* base) {
   {
-    uint32_t v0_s = ((uint32_t)(0x821F8780U));
-    uint32_t v1_d = ((uint32_t)(0x839AFA30U));
-    sw_stvx(base, v1_d, sw_lvx(base, v0_s));
+    sw_stvx(base, 0x839AFA30U, sw_lvx(base, 0x821F8780U));
   }
 }
 // Guest address 0x830C6A28
@@ -18183,26 +22736,24 @@ extern "C" void sub_830C6A28(PPCContext& __restrict ctx, uint8_t* base) {
 }
 // Guest address 0x830C6A58
 extern "C" void sub_830C6A58(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)0x1F1F1F0CULL)));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)0x1F1F1F0DULL)));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)0x1F1F1F0EULL)));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)0x1F1F1F0FULL)));
-    sw_stvx(base, 0x839AFA60U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)0x1F1F1F0CULL)));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)0x1F1F1F0DULL)));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)0x1F1F1F0EULL)));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)0x1F1F1F0FULL)));
+    sw_stvx(base, 0x839AFA60U, v0_value);
   }
 }
 // Guest address 0x830C6AA0
 extern "C" void sub_830C6AA0(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
-    sw_stvx(base, 0x839AFA40U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
+    sw_stvx(base, 0x839AFA40U, v0_value);
   }
 }
 // Guest address 0x830C6AE8
@@ -18284,36 +22835,34 @@ extern "C" void sub_830C6C48(PPCContext& __restrict ctx, uint8_t* base) {
 // Guest address 0x830C6C68
 extern "C" void sub_830C6C68(PPCContext& __restrict ctx, uint8_t* base) {
   {
-    PPCVRegister v0_v{};
-    (v0_v.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    (v0_v.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    (v0_v.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    (v0_v.u32[0] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
-    sw_stvx(base, 0x839AFB80U, v0_v);
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)0xFFFFFFFFULL)));
+    sw_stvx(base, 0x839AFB80U, v0_value);
   }
 }
 // Guest address 0x830C6C98
 extern "C" void sub_830C6C98(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)0x1F1F1F0CULL)));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)0x1F1F1F0DULL)));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)0x1F1F1F0EULL)));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)0x1F1F1F0FULL)));
-    sw_stvx(base, 0x839AFB90U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)0x1F1F1F0CULL)));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)0x1F1F1F0DULL)));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)0x1F1F1F0EULL)));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)0x1F1F1F0FULL)));
+    sw_stvx(base, 0x839AFB90U, v0_value);
   }
 }
 // Guest address 0x830C6CE0
 extern "C" void sub_830C6CE0(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
-    sw_stvx(base, 0x839AFB70U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
+    sw_stvx(base, 0x839AFB70U, v0_value);
   }
 }
 // Guest address 0x830C6D28
@@ -18378,26 +22927,24 @@ extern "C" void sub_830C6EB8(PPCContext& __restrict ctx, uint8_t* base) {
 }
 // Guest address 0x830C6EE8
 extern "C" void sub_830C6EE8(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
-    sw_stvx(base, 0x839AFF20U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_values{};
+    (v0_values.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
+    (v0_values.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
+    (v0_values.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
+    (v0_values.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
+    sw_stvx(base, 0x839AFF20U, v0_values);
   }
 }
 // Guest address 0x830C6F30
 extern "C" void sub_830C6F30(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
-    sw_stvx(base, 0x839AFE00U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_values{};
+    (v0_values.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
+    (v0_values.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
+    (v0_values.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
+    (v0_values.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
+    sw_stvx(base, 0x839AFE00U, v0_values);
   }
 }
 // Guest address 0x830C6F78
@@ -18485,26 +23032,24 @@ extern "C" void sub_830C9568(PPCContext& __restrict ctx, uint8_t* base) {
 }
 // Guest address 0x830C9598
 extern "C" void sub_830C9598(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)0x1F1F1F0CULL)));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)0x1F1F1F0DULL)));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)0x1F1F1F0EULL)));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)0x1F1F1F0FULL)));
-    sw_stvx(base, 0x839B01F0U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)0x1F1F1F0CULL)));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)0x1F1F1F0DULL)));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)0x1F1F1F0EULL)));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)0x1F1F1F0FULL)));
+    sw_stvx(base, 0x839B01F0U, v0_value);
   }
 }
 // Guest address 0x830C95E0
 extern "C" void sub_830C95E0(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
-    sw_stvx(base, 0x839B01D0U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
+    sw_stvx(base, 0x839B01D0U, v0_value);
   }
 }
 // Guest address 0x830C9628
@@ -18569,26 +23114,24 @@ extern "C" void sub_830C9888(PPCContext& __restrict ctx, uint8_t* base) {
 }
 // Guest address 0x830C98B8
 extern "C" void sub_830C98B8(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
-    sw_stvx(base, 0x839B02E0U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
+    sw_stvx(base, 0x839B02E0U, v0_value);
   }
 }
 // Guest address 0x830C9900
 extern "C" void sub_830C9900(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
-    sw_stvx(base, 0x839B02C0U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0FULL)))));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0EULL)))));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0DULL)))));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)(((int32_t)0x1F1F1F0CULL)))));
+    sw_stvx(base, 0x839B02C0U, v0_value);
   }
 }
 // Guest address 0x830C9948
@@ -18665,14 +23208,13 @@ extern "C" void sub_830C9B58(PPCContext& __restrict ctx, uint8_t* base) {
 }
 // Guest address 0x830C9B78
 extern "C" void sub_830C9B78(PPCContext& __restrict ctx, uint8_t* base) {
-  const uint64_t sp0 = ctx.r1.u64;
-  const uint32_t fp = (uint32_t)sp0 - 0u;  // r1 inside the body; frame objects live at fp+off
   {
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x0ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
-    REX_STORE_U32(((uint32_t)((((uint32_t)(fp + -16))) + (uint32_t)(((int32_t)0x3ULL)) * 4u)), (uint32_t)(uint32_t)(((uint32_t)(((int32_t)(0 - (uint32_t)(((int32_t)0x1ULL))))))));
-    sw_stvx(base, 0x839B0A60U, sw_lvx(base, ((uint32_t)(fp + -16))));
+    PPCVRegister v0_value{};
+    (v0_value.u32[3] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[2] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[1] = (uint32_t)(((uint32_t)(((int32_t)0x0ULL)))));
+    (v0_value.u32[0] = (uint32_t)(((uint32_t)(((int32_t)(0 - (uint32_t)(((int32_t)0x1ULL))))))));
+    sw_stvx(base, 0x839B0A60U, v0_value);
   }
 }
 // Guest address 0x830C9BA8
@@ -18714,6 +23256,25 @@ extern "C" void sub_830D6248(PPCContext& __restrict ctx, uint8_t* base) {
     REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x1ULL)) * 4u)), sw_stfs(v0_a));
     REX_STORE_U32(((uint32_t)((((uint32_t)(fp + 80))) + (uint32_t)(((int32_t)0x2ULL)) * 4u)), sw_stfs(v1_b));
     (void)(({ uint32_t _c1 = 0x839B08A4U; uint32_t _c2 = ((uint32_t)(fp + 80)); ctx.r3.u64 = (uint64_t)_c1; ctx.r4.u64 = (uint64_t)_c2; ctx.lr = 0x830D6280u; sub_823177E0(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
+  }
+  ctx.r1.u64 = sp0; ctx.lr = lr0;
+}
+// Guest address 0x830D7108
+extern "C" void sub_830D7108(PPCContext& __restrict ctx, uint8_t* base) {
+#pragma clang fp contract(off)
+  ctx.fpscr.DisableFlushMode();
+  const uint64_t sp0 = ctx.r1.u64, lr0 = ctx.lr;
+  ctx.r1.u32 = (uint32_t)sp0 - 96u;  // original frame: stwu r1,-96(r1)
+  REX_STORE_U32(ctx.r1.u32, (uint32_t)sp0);  // back chain
+  {
+    uint32_t v0_obj = 0x838FF528U;
+    double v1_value = ({ ctx.lr = 0x830D711Cu; sub_82B62728(ctx, base); ctx.fpscr.DisableFlushMode(); ctx.f1.f64; });
+    REX_STORE_U8(((uint32_t)((v0_obj) + 0u)), (uint8_t)(uint8_t)(((uint8_t)(((int32_t)0x3ULL)))));
+    REX_STORE_U64(((uint32_t)((v0_obj) + 8u)), sw_stfd(v1_value));
+    (void)((v1_value = (({ ctx.lr = 0x830D711Cu; sub_82B62728(ctx, base); ctx.fpscr.DisableFlushMode(); ctx.f1.f64; }))));
+    REX_STORE_U64(((uint32_t)((v0_obj) + 24u)), sw_stfd(v1_value));
+    REX_STORE_U8(((uint32_t)((v0_obj) + 16u)), (uint8_t)(uint8_t)(((uint8_t)(((int32_t)0x3ULL)))));
+    (void)(({ uint32_t _c1 = 0x830F37E0U; ctx.r3.u64 = (uint64_t)_c1; ctx.lr = 0x830D714Cu; sub_82DD6348(ctx, base); ctx.fpscr.DisableFlushMode(); (void)0; }));
   }
   ctx.r1.u64 = sp0; ctx.lr = lr0;
 }

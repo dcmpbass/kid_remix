@@ -22,8 +22,8 @@ Use the same sysroot and LLVM runtimes. The installer defaults to the
 Set `CXX` to a Clang 21 executable name or path to override `clang++-21`.
 
 ```bash
-bash kid_remix/installer/install_v1_12.sh --iso ./owned.iso --verify-only
-bash kid_remix/installer/install_v1_12.sh --iso ./owned.iso \
+bash kid_remix/installer/install_v1_13.sh --iso ./owned.iso --verify-only
+bash kid_remix/installer/install_v1_13.sh --iso ./owned.iso \
   --sdk ./sdk-release-jammy-v1.06 --overrides-dir ./decomp \
   --output ./local-install
 ./local-install/launch.sh
@@ -31,7 +31,7 @@ bash kid_remix/installer/install_v1_12.sh --iso ./owned.iso \
 
 ## Settings
 
-Place the preset selector first when launching.
+Place launcher options before any game options.
 
 ```bash
 ./local-install/launch.sh --preset original
@@ -43,12 +43,27 @@ Place the preset selector first when launching.
 `performance` selects 1x rendering and 4x anisotropic filtering.
 `quality` selects 2x rendering and 16x anisotropic filtering. Both opt-in
 presets enable VSync. The runtime’s 2x Vulkan scaling is experimental.
-The presets leave the guest frame cap and aspect ratio in place. Support
-for 60 fps and widescreen is still pending.
+The presets leave the guest frame cap in place.
 
 The opt-in presets load a versioned TOML from `local-install/presets/`.
 If you use a custom TOML, merge the preset’s `[gpu]` keys into it and
 launch with the `original` preset and your existing `--config_file` flag.
+`--print-command` shows the full command without starting the game.
+
+## Ultrawide and 60 fps
+
+Ultrawide and 60 fps are still being tested for this title and are not
+offered in this release. The launcher keeps a reserved entry for them, and
+`--wide 21:9` or `--wide 32:9` reports that the mode is not available.
+
+## Maintainers / contributors wanted
+
+The native port in this repository is open for an outside developer to take
+over or co-maintain. The matching decompilation continues in the background,
+and its verified functions keep arriving here as new override sets in
+`decomp/`. Progress and the project claim are tracked in the [killerisdead_remix](https://github.com/dcmpbass/killerisdead_remix) repository.
+See [CONTRIBUTING](CONTRIBUTING.md) for how to build, where the decompiled C
+lives, how override rounds land and how to propose taking over.
 
 ## Legal and credits
 

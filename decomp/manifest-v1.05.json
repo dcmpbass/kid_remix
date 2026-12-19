@@ -1,0 +1,75 @@
+{
+  "version": "v1.05",
+  "title": "kid_remix",
+  "layout": "decomp/",
+  "counts": {
+    "integer": 20150,
+    "float": 1666
+  },
+  "total_functions": 21816,
+  "address_overlap": 0,
+  "generated_bodies_compared": 21816,
+  "generated_equivalents": 0,
+  "excluded_after_validation": [
+    "82654BE8",
+    "829CABA8",
+    "82BE52C0",
+    "82C1BD80",
+    "82E2A2F0",
+    "82FF6F38",
+    "830E5E70"
+  ],
+  "validation": "600 s gameplay, exit 0, 18164 presents and 40 frame dumps.",
+  "files": [
+    {
+      "file": "LICENSE",
+      "bytes": 168,
+      "sha256": "84ffa02896c22b53cde588ddf41e147fd3992f4d3c21f8c95884160164231cd4"
+    },
+    {
+      "file": "PROVENANCE-v1.05.txt",
+      "bytes": 762,
+      "sha256": "e6aba955c4a6480de06b9d188f14a05d49c9a7333cfbfa79f4725148890bdd6b"
+    },
+    {
+      "file": "kid-float-names-v1.01.json",
+      "bytes": 55163,
+      "sha256": "2a37c2eb95adf882b8941fae44f117aace8ae89c53402b957d94bc6fbd67b7ff"
+    },
+    {
+      "file": "kid-integer-names-v1.01.json",
+      "bytes": 665129,
+      "sha256": "cd6ae92c8ba9787080ff714bb27b063c338615ad02cd04dd7e045c2791f5209d"
+    },
+    {
+      "file": "kid_overrides_float_v1_08.cpp",
+      "bytes": 1272852,
+      "sha256": "9a83084188255907781043901b04b0edbd5e7bba0d0283a84a64ff54b3270936"
+    },
+    {
+      "file": "kid_overrides_float_v1_08.json",
+      "bytes": 1383581,
+      "sha256": "4049c33088e3b677374b1d3de5045c573bc92edaa355689f0e67ffd96c815cef"
+    },
+    {
+      "file": "kid_overrides_v1_11.cpp",
+      "bytes": 16952281,
+      "sha256": "ed58fc97c72e45d03bc559464b6cf909f75d45fe5b14873176d3b555b902ab05"
+    },
+    {
+      "file": "kid_overrides_v1_11.json",
+      "bytes": 14248621,
+      "sha256": "f6c0189dbbb5903e18f1de50cd5734d6ed5c3931cff1101713223f8d68cd7838"
+    }
+  ],
+  "cpp_equivalence": [
+    {
+      "source": "kid_overrides_v1_11.cpp",
+      "comment_stripped_sha256": "81292439f7ecb6a7c957d116625dd2c899b58044f086cffc42234b4f5c666c80"
+    },
+    {
+      "source": "kid_overrides_float_v1_08.cpp",
+      "comment_stripped_sha256": "e45bbd3f880a30c073d88f6f1a3c215d07684fc799a534baba58f0767d1f586e"
+    }
+  ]
+}

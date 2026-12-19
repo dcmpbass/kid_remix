@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# v1.10 — Local regeneration from a title-specific, hash-pinned retail input.
+# v1.12 — Local regeneration from a title-specific, hash-pinned retail input, with optional ultrawide hooks.
 set -euo pipefail
 die() { printf '%s\n' "$*" >&2; exit 1; }
 resolve_tool() {
@@ -17,9 +17,9 @@ integer=$4
 floating=$5
 shift 5
 case $title in
-    kid) override_checksums=$installer/override-sha256-v1.04.txt ;;
-    capam) override_checksums=$installer/override-sha256-v1.01.txt ;;
-    im2) override_checksums=$installer/override-sha256-v1.01.txt ;;
+    kid) override_checksums=$installer/override-sha256-v1.05.txt; template_version=v1.04 ;;
+    capam) override_checksums=$installer/override-sha256-v1.03.txt; template_version=v1.06 ;;
+    im2) override_checksums=$installer/override-sha256-v1.02.txt; template_version=v1.06 ;;
     *) die "Unknown title: $title" ;;
 esac
 root=$(cd -- "$installer/../.." && pwd -P)
@@ -28,19 +28,21 @@ descriptor=$installer/supported-disc-v1.00.json
 usage() {
     local entrypoint
     case $title in
-        capam) entrypoint=install_v1_10.sh ;;
-        im2) entrypoint=install_v1_11.sh ;;
-        kid) entrypoint=install_v1_12.sh ;;
+        capam) entrypoint=install_v1_12.sh ;;
+        im2) entrypoint=install_v1_12.sh ;;
+        kid) entrypoint=install_v1_13.sh ;;
     esac
-    printf 'Usage: %s (--disc-dir DIR | --iso FILE) [--verify-only | --output NEW_DIR] [--sdk %s] [--overrides-dir DIR]\n' "$entrypoint" SDK_PREFIX
+    printf 'Usage: %s (--disc-dir DIR | --iso FILE) [--verify-only | --output NEW_DIR] [--sdk %s] [--overrides-dir DIR] [--no-wide-hooks]\n' "$entrypoint" SDK_PREFIX
     printf 'Title: %s. With --verify-only, writes no files.\n' "$public"
+    printf 'Optional ultrawide hooks are built in where the title offers them (off at launch unless --wide is used).\n'
 }
 
-kind='' input='' output='' sdk='' overrides='' verify=0
+kind='' input='' output='' sdk='' overrides='' verify=0 wide_hooks=1
 while (($#)); do
     case "$1" in
         -h|--help) usage; exit 0 ;;
         --verify-only) verify=1; shift ;;
+        --no-wide-hooks) wide_hooks=0; shift ;;
         --disc-dir|--iso|--output|--sdk|--overrides-dir)
             if (($# < 2)) || [[ -z $2 || $2 = --* ]]; then usage >&2; exit 2; fi
             case "$1" in
@@ -73,7 +75,7 @@ disc=("$python" -I "$root/common/extract_owned_disc_v1_02.py"
 "$nice" -n 19 "${disc[@]}" "$kind" "$input"
 if ((verify)); then exit 0; fi
 [[ $(uname -s) = Linux && $(uname -m) = x86_64 ]] || die 'Local generation currently targets Linux x86-64.'
-template=$root/$public/source-template-v1.04/recomp
+template=$root/$public/source-template-$template_version/recomp
 [[ -f $template/CMakeLists.txt ]] || die 'The approved source template is required.'
 # SDK v1.06 records the release patch set in its ABI manifest.
 sdk=${sdk:-"${REXGLUE_PREFIX:-$root/sdk-release-jammy-v1.06}"}
@@ -139,6 +141,14 @@ if [[ -n $overrides ]]; then
              "-D${option}_SWAPIN_FLOAT=ON" "-D${option}_SWAPIN_FLOAT_FILE=$src/src/$floating.cpp")
 fi
 "$nice" -n 19 "$sdk/bin/rexglue" codegen "$src/${title}_manifest.toml"
+# Optional ultrawide hooks: each hooked function must match its pinned digest before and after editing.
+wide_spec=$installer/wide-hooks-v1.00.json
+hooks=("$python" -I "$root/common/apply_wide_hooks_v1_00.py" "$wide_spec" "$src")
+if ((wide_hooks)) && [[ -f $wide_spec ]]; then
+    "$nice" -n 19 "${hooks[@]}" --apply
+else
+    wide_hooks=0
+fi
 export JAMMY_SDK_PREFIX="$sdk"
 flags=''
 for pair in "$output=." "$sdk=./sdk-prefix" "${JAMMY_SYSROOT:-}=./sysroot" "${JAMMY_LIBCXX_PREFIX:-}=./cxx-runtime"; do
@@ -153,6 +163,10 @@ CXXFLAGS="$flags" "$nice" -n 19 "$cmake" -S "$src" -B "$build" -G Ninja "${toolc
     -DCMAKE_FIND_USE_PACKAGE_REGISTRY=OFF -DCMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY=OFF
 "$nice" -n 19 "$cmake" --build "$build" --parallel "$jobs" --target "$title"
 [[ -x $output/$title ]] || die 'The locally generated executable is missing.'
+if ((wide_hooks)); then
+    "$nice" -n 19 "${hooks[@]}" --verify --executable "$output/$title"
+    printf 'ultrawide hooks v1.00\n' > "$output/.wide-hooks"
+fi
 # Include modules and transitive SDK runtimes under their loader-facing names.
 while IFS= read -r library; do
     if [[ $runtime = "$archive_runtime" ]]; then
@@ -164,7 +178,8 @@ while IFS= read -r library; do
         cp -L -- "$runtime/$library" "$output/$library"
     fi
 done < "$root/common/runtime-files-v1.00.txt"
-install -m 700 -- "$root/common/launch_v1_01.sh" "$output/launch.sh"
+install -m 700 -- "$root/common/launch_v1_02.sh" "$output/launch.sh"
+install -m 600 -- "$installer/launch-capabilities-v1.00.txt" "$output/launch-capabilities-v1.00.txt"
 mkdir -- "$output/presets"
 for preset in performance quality; do
     file=$title-$preset-v1.00.toml
