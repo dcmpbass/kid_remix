@@ -7,23 +7,22 @@ it over or co-maintain it.
 
 ## Build from source
 
-Follow the README: build the v1.06 ReXGlue SDK with the
-[Jammy recipe](common/BUILD-JAMMY-v1.05.md), then run
-`bash kid_remix/installer/install_v1_13.sh --iso ./owned.iso --sdk SDK --overrides-dir ./decomp --output NEW_DIR`.
+Follow the README: build the v1.07 ReXGlue SDK with the
+[Jammy recipe](common/BUILD-JAMMY-v1.08.md), then run
+`bash kid_remix/installer/install_v1_18.sh --iso ./owned.iso --sdk SDK --overrides-dir ./decomp --output NEW_DIR`.
 The installer verifies the disc, generates the title code locally, builds it
-with Clang 21 and LLD 20.1.8, and writes a launcher. Without
-`--overrides-dir` it builds the translated code only. Keep generated code,
+with Clang 21 and LLD 20.1.8, and writes a launcher. The default override directory is `decomp/`. Keep generated code,
 game files and built executables out of commits and issues.
 
 ## Where things live
 
-- `decomp/` holds the matched decompiled C. `kid_overrides_v1_11.cpp` has
-  20,150 integer functions and `kid_overrides_float_v1_08.cpp` has 1,666
-  floating-point functions (21,816 in total). Each function is an
+- `decomp/` holds the matched decompiled C. `kid_overrides_v1_13.cpp` has
+  20,555 integer functions and `kid_overrides_float_v1_09.cpp` has 1,715
+  floating-point functions (22,270 in total). Each function is an
   `extern "C" void sub_XXXXXXXX(PPCContext& ctx, uint8_t* base)` definition
   preceded by a `// Guest address 0x...` comment.
 - Next to each `.cpp`, the `.json` inventory lists the addresses. The
-  `kid-*-names-v1.01.json` sidecars map each address to a name, `fn_<address>` until
+  `kid-*-names-v1.02.json` sidecars map each address to a name, `fn_<address>` until
   a name is proven. `manifest-*.json`, `override-sha256-*.txt` and
   `PROVENANCE-*.txt` record counts, validation and hashes.
   `decomp/LICENSE` applies to everything in `decomp/`.

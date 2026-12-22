@@ -1,40 +1,40 @@
 {
   "files": [
     {
-      "bytes": 546,
+      "bytes": 564,
       "mode": "0644",
       "path": ".recomp.json",
-      "sha256": "8b2ff770c0c23faa9338db53070f267258f46f6ffa62d2280f38b32d910355fe"
+      "sha256": "9c491f9fc99ebabe8cdfd0a6e139c02772509a6446444cd0ce8eb5c543707b27"
     },
     {
-      "bytes": 728,
+      "bytes": 2745,
       "mode": "0644",
       "path": "CHANGELOG.md",
-      "sha256": "b6e4bc0c03736fcd90a10f224ba2c2ddd978e48e60dfa603801ddae224200dae"
+      "sha256": "ca23f301811d75597d74a5baea4d9bcf00bcaf536afe0b564a55d8854cd7e1b7"
     },
     {
-      "bytes": 2984,
+      "bytes": 2967,
       "mode": "0644",
       "path": "CONTRIBUTING.md",
-      "sha256": "8952527e317ffb6ffa5264be4834b2bc2e9a1dbf380d528613c3d5c0b1a37948"
+      "sha256": "d90a95f9e4b39d730872ac1bbf5f3c571429279485fcd4952c1757127c24403e"
     },
     {
       "bytes": 1768,
       "mode": "0644",
       "path": "LICENSE",
-      "sha256": "9ec51d38a4f27989152e38a71750cb2d1f48fc8188bceac906ac867c81224d4a"
+      "sha256": "e8966068e8e5755e1689bcfa0d6fed10775856a330f700acd2001166b2a63571"
     },
     {
-      "bytes": 375,
+      "bytes": 583,
       "mode": "0644",
       "path": "NOTICE",
-      "sha256": "64b198ba6a691118ff8315d63106b9b1020c5806306c9faec86bbf1a55ba9926"
+      "sha256": "8f7fd3fa84579a00920d882c50ffb9786f283ce8e1c958e15459648f5114ae99"
     },
     {
-      "bytes": 3222,
+      "bytes": 6437,
       "mode": "0644",
       "path": "README.md",
-      "sha256": "8cc4333f5b86b0c17f5c3c0fdd77e709344536931dd5f55f33a7fd22f11974af"
+      "sha256": "7db097d49d77dec736e14f191202b1eee304baedc9c0f0683f9bd4440c0d1b65"
     },
     {
       "bytes": 4102,
@@ -43,10 +43,10 @@
       "sha256": "298bfd5c59b9312df6830e2b0a270c14bd2e4e6ec53f764a87adaa64014adc62"
     },
     {
-      "bytes": 2315,
+      "bytes": 7597,
       "mode": "0644",
-      "path": "common/BUILD-JAMMY-v1.05.md",
-      "sha256": "4a3bdcd8529d7215dd45a3cc7bbce1e89456043fc88e7df13befea744a3fc91d"
+      "path": "common/BUILD-JAMMY-v1.08.md",
+      "sha256": "882b9d979c8b264cd81633724fdd73ea15ad4d5a9f9785f2274d0629d2820e3d"
     },
     {
       "bytes": 50184,
@@ -61,10 +61,10 @@
       "sha256": "a0280d6041971ab35c7596e511e0ce5b00e1bcf05a71f150e9b32a60a77b3b7f"
     },
     {
-      "bytes": 332947,
+      "bytes": 333330,
       "mode": "0644",
-      "path": "common/THIRD-PARTY-NOTICES-v1.05.md",
-      "sha256": "27f23a5df70a4c87110a6badeb80880a0632656c5c2c7e55a9ad79ee2030145e"
+      "path": "common/THIRD-PARTY-NOTICES-v1.08.md",
+      "sha256": "0c77f4dd94c894dfaf67773e4a200fbc08f57f5f19e747204989e4b6f371f715"
     },
     {
       "bytes": 8268,
@@ -73,28 +73,40 @@
       "sha256": "c8675c20bac8a7789d6fdd57e1b520d320231765ca0cf8cfa9ead3bc207d4ab9"
     },
     {
+      "bytes": 328,
+      "mode": "0644",
+      "path": "common/build-kit-v1.00.json",
+      "sha256": "e0fe6ce84866260d5f5e8536e3c8b2e4983ddae2d49bff9f8ad296f4bd42fc2d"
+    },
+    {
       "bytes": 9963,
       "mode": "0755",
       "path": "common/extract_owned_disc_v1_02.py",
       "sha256": "c1e3fdb88638726d32b353748fb967fc2da5c68eeb00367c4fae617c38dadb57"
     },
     {
-      "bytes": 1609,
+      "bytes": 1275,
       "mode": "0644",
-      "path": "common/ffmpeg-lgpl-v1.00/source-manifest-v1.02.json",
-      "sha256": "7634ef018112424773cf407b6cb6088f6c0dd5f9eded701cc1752d5164ebcdf6"
+      "path": "common/ffmpeg-lgpl-v1.00/source-manifest-v1.04.json",
+      "sha256": "f5f599529868a2077f71a7e52e7574a47dc0301db463f5ade8e2d90b7c85eb56"
     },
     {
-      "bytes": 8578,
-      "mode": "0755",
-      "path": "common/install_owned_disc_v1_12.sh",
-      "sha256": "11c81607e1088a945507398ced75f72d0080593a2adbfba57a7c788056a87efb"
+      "bytes": 9360,
+      "mode": "0644",
+      "path": "common/get_build_kit_v1_01.py",
+      "sha256": "7a8c4815c7273f1244946185752d425addafd4010e3afaeb923101003c92b1d1"
     },
     {
-      "bytes": 3574,
+      "bytes": 9207,
       "mode": "0755",
-      "path": "common/launch_v1_02.sh",
-      "sha256": "9686c5f2a28e990a7805b96bd1c998cc3316c1488899ea9931db90cad76375e6"
+      "path": "common/install_owned_disc_v1_20.sh",
+      "sha256": "8afcebf7541ce1a6834d747dd46aa2b339a996d1d1010e1874cb8feeb4ce55f7"
+    },
+    {
+      "bytes": 4503,
+      "mode": "0755",
+      "path": "common/launch_v1_03.sh",
+      "sha256": "3bb6bb2cb58bed22498acc180834f48bbaad45df77953d17923e763306a416dd"
     },
     {
       "bytes": 26430,
@@ -105,8 +117,14 @@
     {
       "bytes": 1193,
       "mode": "0644",
-      "path": "common/libmspack-lgpl-v1.00/source-manifest-v1.01.json",
-      "sha256": "94fae1951dace12c4c1272d7029873aa4312c2aef7e8e7cdfd39bdf472b76ddf"
+      "path": "common/libmspack-lgpl-v1.00/source-manifest-v1.03.json",
+      "sha256": "97f645ff8691880e5a8b18e69463c5114f365499734696de8ade48a6bf2c1fca"
+    },
+    {
+      "bytes": 212,
+      "mode": "0644",
+      "path": "common/program-sha256-v1.00.txt",
+      "sha256": "7655da29f35f66bc6fb272348f8a9b6388786176609056b0cb648f06062cbb1f"
     },
     {
       "bytes": 363,
@@ -115,10 +133,10 @@
       "sha256": "fd5c8b8d4e04f0014a84bc63d3aab666e85eb52f908b5a3345b25b011620187f"
     },
     {
-      "bytes": 7555,
+      "bytes": 8314,
       "mode": "0644",
-      "path": "common/sdk-source-manifest-v1.02.json",
-      "sha256": "4a3dd82f5a54a242a068c57c18d207629569b17e32540ef3736b0a30c2a49444"
+      "path": "common/sdk-source-manifest-v1.05.json",
+      "sha256": "6e7ff504244ddda2280e859cc03bc9c286a2e70f61d450904f028a9f61eccf1e"
     },
     {
       "bytes": 168,
@@ -129,74 +147,80 @@
     {
       "bytes": 762,
       "mode": "0644",
-      "path": "decomp/PROVENANCE-v1.05.txt",
-      "sha256": "e6aba955c4a6480de06b9d188f14a05d49c9a7333cfbfa79f4725148890bdd6b"
+      "path": "decomp/PROVENANCE-v1.06.txt",
+      "sha256": "9a18197a8195d86ead41d33e22a6199dcd1ec0f3177744e8a3060e4c157b76ac"
     },
     {
-      "bytes": 55163,
+      "bytes": 56780,
       "mode": "0644",
-      "path": "decomp/kid-float-names-v1.01.json",
-      "sha256": "2a37c2eb95adf882b8941fae44f117aace8ae89c53402b957d94bc6fbd67b7ff"
+      "path": "decomp/kid-float-names-v1.02.json",
+      "sha256": "086c8cd51df429b0ed6b1d44ceb5d766a81ddbbb3cfa5e92451b9618d191eb96"
     },
     {
-      "bytes": 665129,
+      "bytes": 678494,
       "mode": "0644",
-      "path": "decomp/kid-integer-names-v1.01.json",
-      "sha256": "cd6ae92c8ba9787080ff714bb27b063c338615ad02cd04dd7e045c2791f5209d"
+      "path": "decomp/kid-integer-names-v1.02.json",
+      "sha256": "ad23e6d60c84ff7c162cc69d2ec5f674f8a02d913f26b9a7f674110405a0b2d3"
     },
     {
-      "bytes": 1272852,
+      "bytes": 1350335,
       "mode": "0644",
-      "path": "decomp/kid_overrides_float_v1_08.cpp",
-      "sha256": "9a83084188255907781043901b04b0edbd5e7bba0d0283a84a64ff54b3270936"
+      "path": "decomp/kid_overrides_float_v1_09.cpp",
+      "sha256": "58de3c979a962bfce770e21a7598c6c1073597388e3a06f6f0b063b7b4987892"
     },
     {
-      "bytes": 1383581,
+      "bytes": 1416431,
       "mode": "0644",
-      "path": "decomp/kid_overrides_float_v1_08.json",
-      "sha256": "4049c33088e3b677374b1d3de5045c573bc92edaa355689f0e67ffd96c815cef"
+      "path": "decomp/kid_overrides_float_v1_09.json",
+      "sha256": "18680dd4e3ffec8b605085399ef3db7cf77a48c26137d7e85611c93f5d730638"
     },
     {
-      "bytes": 16952281,
+      "bytes": 17481953,
       "mode": "0644",
-      "path": "decomp/kid_overrides_v1_11.cpp",
-      "sha256": "ed58fc97c72e45d03bc559464b6cf909f75d45fe5b14873176d3b555b902ab05"
+      "path": "decomp/kid_overrides_v1_13.cpp",
+      "sha256": "8d2eb9c8ba4048fdf22dee8bfa99ea52758600e94b1bb337389e06a5beddf16a"
     },
     {
-      "bytes": 14248621,
+      "bytes": 14468152,
       "mode": "0644",
-      "path": "decomp/kid_overrides_v1_11.json",
-      "sha256": "f6c0189dbbb5903e18f1de50cd5734d6ed5c3931cff1101713223f8d68cd7838"
+      "path": "decomp/kid_overrides_v1_13.json",
+      "sha256": "c23d5e75d98e72d5e1b4558ae7a441051cc182abdc7f7a9b0005400576862301"
     },
     {
-      "bytes": 2122,
+      "bytes": 2215,
       "mode": "0644",
-      "path": "decomp/manifest-v1.05.json",
-      "sha256": "7b0fa31b98376852d93f0511d380fa09fdb17fa8aa3ae718ae36264b694a2249"
+      "path": "decomp/manifest-v1.06.json",
+      "sha256": "a5ed7bb7485f2526ba0ee3af118581110801e34e83b4242798fd519867a01bd3"
     },
     {
       "bytes": 809,
       "mode": "0644",
-      "path": "decomp/override-sha256-v1.05.txt",
-      "sha256": "42360e94d70e8fdddb2c1ad1f0fdb4960e83e5eae759648abbb30c35ba7bee81"
+      "path": "decomp/override-sha256-v1.06.txt",
+      "sha256": "d27b1457a6f020d09df157236c1f8049355e12e857fef1cee97b964b3dfd1e42"
+    },
+    {
+      "bytes": 11452,
+      "mode": "0644",
+      "path": "install.sh",
+      "sha256": "5594c928067b001f750c3de927c1a3e0dc26695d18b0c1d21f780cbd5471932b"
     },
     {
       "bytes": 480,
       "mode": "0755",
-      "path": "kid_remix/installer/install_v1_13.sh",
-      "sha256": "b0a3a422c9975c3a5c3b2220e46eb9b25da11aae1020df95d61d0b3c8898e242"
+      "path": "kid_remix/installer/install_v1_18.sh",
+      "sha256": "683514e301e0d58c111590d9c64a4093a8f1481e058760684884669e8987fdd8"
     },
     {
-      "bytes": 367,
+      "bytes": 741,
       "mode": "0644",
-      "path": "kid_remix/installer/launch-capabilities-v1.00.txt",
-      "sha256": "52770474e11d04eec2695f843e49572e379409eaf25bc5d6556dcd79e018c011"
+      "path": "kid_remix/installer/launch-capabilities-v1.01.txt",
+      "sha256": "e7a84a8201ebbd05b32d16039a060fc4f223f30bdde48c3bda548b05a1c7692f"
     },
     {
       "bytes": 809,
       "mode": "0644",
-      "path": "kid_remix/installer/override-sha256-v1.05.txt",
-      "sha256": "42360e94d70e8fdddb2c1ad1f0fdb4960e83e5eae759648abbb30c35ba7bee81"
+      "path": "kid_remix/installer/override-sha256-v1.06.txt",
+      "sha256": "d27b1457a6f020d09df157236c1f8049355e12e857fef1cee97b964b3dfd1e42"
     },
     {
       "bytes": 213,
@@ -265,10 +289,10 @@
     "exact_line_allows": [],
     "exception_lines": 0,
     "status": "clean",
-    "text_files": 43
+    "text_files": 47
   },
-  "source_commit_time": 1796428805,
-  "source_head": "3e86e3488fb55f63c93b95d9780954cc96846c13",
-  "toml_sha256": "5b04f99869f5e388cae4738eda0ead02e32ad63a1819b650fa16fa0f595cb28a",
+  "source_commit_time": 1796428807,
+  "source_head": "ac8938dce8ae108295ac4f6f0408bd6b570c6b53",
+  "toml_sha256": "ba0e8fc619b8511c528e25f338eb5da877291e2fc707ab22291489fc56013af8",
   "tool_version": "v1.06"
 }

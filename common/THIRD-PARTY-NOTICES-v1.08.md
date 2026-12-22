@@ -1,7 +1,7 @@
-# THIRD-PARTY-NOTICES v1.05
+# THIRD-PARTY-NOTICES v1.08
 
 Applies to the Linux x86-64 runtime from ReXGlue SDK release
-`sdk-release-jammy-v1.06` for captam_remix, im2_remix and kid_remix. The
+`sdk-release-jammy-v1.07` for captam_remix and kid_remix. The
 release targets Ubuntu 22.04 Jammy (glibc 2.35) and x86-64-v2 with LLVM
 21.1.8 C++ runtimes. The per-title LICENSE gives the scope of the MIT
 grant. Required upstream names, contacts and copyright notices are
@@ -10,15 +10,21 @@ preserved verbatim.
 ## Version and linkage evidence
 
 ReXGlue base is `f160828dc5e17be9bcb54c059794009bcaeb0514` (0.13.0).
-`sdk-source-manifest-v1.02.json` records the installed SDK ABI,
+`sdk-source-manifest-v1.05.json` records the installed SDK ABI,
 submodule pins, build inputs, and SHA-256 for each applied patch and source
-attachment. The v1.06 ABI records SDK patch set v1.02 changes 01–08, the PE32 reader
+attachment. The v1.07 ABI records SDK patch set v1.02 changes 01–08, the PE32 reader
 and shared FFmpeg integration v1.01. Release builds exclude developer-only
 WAV diagnostics. An explicit `--wavtee` enables patch 09 in a developer build,
 and `--wavtee --wavstats` enables patches 09 and 10.
 Patch 07 serializes SDK kernel-thread naming at startup and during renames.
 Patch 08 makes the SDK's `ThreadStop` type visible across shared libraries
 so the kernel catches the stop exception across module boundaries.
+
+The shipped `libunwind.so.1` is a modified version of LLVM libunwind 21.1.8.
+`llvm-patches-v1.00/libunwind-signal-row-v1.00.patch` changes
+`libunwind/src/UnwindCursor.hpp`: in a thread that was interrupted by a signal,
+the unwinder now uses the table row that starts at the interrupted instruction.
+libc++ and libc++abi are built from unmodified LLVM source.
 
 The installed ELF files confirm shared FFmpeg linkage and SONAMEs
 `libavcodec.so.58` and `libavutil.so.56`. The Release Ninja graph shows
@@ -48,7 +54,7 @@ The installed ELF files confirm shared FFmpeg linkage and SONAMEs
 | Vulkan-Headers | 1.4.367; `9fbc2a782ee3f8a4db64e7d991e23da75e893f44` | librexgpu-xenos-vulkan.so | Apache-2.0 AND MIT | Include applicable license and notices, retain attribution; mark modified files on source redistribution, include any upstream NOTICE. No trademark permission. |
 | SDL HIDAPI | vendored with SDL pin; `147a8ee32dbf9ac02f3794964490687b6bbda1bc` | libSDL3.so.0; choose BSD license alternative | BSD-3-Clause | Reproduce copyright, conditions and disclaimer in binary documentation; obey any no-endorsement clause. |
 | fmt (not compiled) | 12.1.0 bundled in spdlog; `79524ddd08a4ec981b7fea76afd08ee05f83755d` | excluded: spdlog uses std::format, verified in Release Ninja definitions | MIT with object-code exception | No fmt object is selected by this build. Exact notice is included conservatively because spdlog LICENSE references it. |
-| LLVM libc++, libc++abi and libunwind | LLVM 21.1.8, rebuilt against Jammy | libc++.so.1, libc++abi.so.1 and libunwind.so.1 | Apache-2.0 WITH LLVM-exception and included third-party notices | Supply the combined LLVM runtime license accompanying the matching runtime and preserve its notices. |
+| LLVM libc++, libc++abi and libunwind | LLVM 21.1.8, rebuilt against Jammy; libunwind is modified, see above | libc++.so.1, libc++abi.so.1 and libunwind.so.1 | Apache-2.0 WITH LLVM-exception and included third-party notices | Supply the combined LLVM runtime license accompanying the matching runtime and preserve its notices. |
 
 `ffmpeg-overlay` codec/parser/bitstream-filter lists are part of the SDK base
 revision and covered by the FFmpeg license. CMake actually builds only libavutil
@@ -92,7 +98,7 @@ fmt is not selected, and its exact notice is retained conservatively.
 ## Corresponding source and replacement
 
 FFmpeg is LGPL 2.1 or later. Attach the provider archive identified in
-`ffmpeg-lgpl-v1.00/source-manifest-v1.02.json`, the original licenses,
+`ffmpeg-lgpl-v1.00/source-manifest-v1.04.json`, the original licenses,
 the SDK FFmpeg overlay, applied SDK patches and the Jammy build materials
 identified in the SDK source manifest.
 The pinned SDK builds the two libraries with the checked-in configuration.

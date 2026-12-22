@@ -1,6 +1,6 @@
 {
-  "version": "v1.02",
-  "sdk": "sdk-release-jammy-v1.06",
+  "version": "v1.05",
+  "sdk": "sdk-release-jammy-v1.07",
   "sdk_repository": "https://github.com/rexglue/rexglue-sdk.git",
   "sdk_revision": "f160828dc5e17be9bcb54c059794009bcaeb0514",
   "submodules": {
@@ -31,7 +31,7 @@
     "ffmpeg_shared": true
   },
   "abi_record": {
-    "path": "sdk-release-jammy-v1.06/lib/REMIX-SDK-ABI-v1.00.txt",
+    "path": "sdk-release-jammy-v1.07/lib/REMIX-SDK-ABI-v1.00.txt",
     "sha256": "16ee1b13e9a61332a107277b383617eea4b6fb39dd5b0b999b93191b673b3d76"
   },
   "applied_patches": [
@@ -81,19 +81,22 @@
   "abi_inputs": {
     "cmake/toolchain-jammy-x86-64-v2_v1_04.cmake": "db6bbea54461fe3340bf4582bd94c15696cd3027149965e405de3eca701052ec",
     "sysroot-jammy/fetch_list_v1_00.tsv": "4b0580d67b70de96ee43dd80a949591f55e8c55eccc4f0c90166b8cb6d60ca22",
-    "sdk-release-jammy-v1.06/include/rex/version.h": "283165ff055e73c530c20ed634995c9d8b9ffd4f435565d21a5bad6fc8133f33"
+    "sdk-release-jammy-v1.07/include/rex/version.h": "283165ff055e73c530c20ed634995c9d8b9ffd4f435565d21a5bad6fc8133f33"
   },
   "build_and_relink_material": {
     "common/bootstrap_sdk_v1_09.sh": "1cf34330c4789e431e17ca00525784c09bdac8363a39181cad74f312e7fd2199",
-    "common/build_llvm_runtimes_v1_00.sh": "a20e966cf4f5fcac18542f3cf3ec55a92dce7a186b57189556d4037c95cc97f9",
-    "sysroot-jammy/fetch_debs_v1_01.sh": "15e9ae17fc69eabfbbf3e58f51cdd048fc11520ca66c10bbaa3e90a50db09ea0",
+    "common/build_llvm_runtimes_v1_02.sh": "9312f889db83773fc1078a6a55a3b0cea8078f38e3e1725862adc32c892c81f8",
+    "tools/check_glibc_ceiling_v1_00.py": "cabcaec8d18900db73344968a1cb41080e8da3e9b8642becc4c3b7bc4089e643",
+    "common/llvm-patches-v1.00/libunwind-signal-row-v1.00.patch": "56bd5ffc9a022874b69960cb1e2af4bf26dba5d03418a6aed64f6364c192eec1",
+    "sysroot-jammy/fetch_debs_v1_02.sh": "edc2f9ca83952f65ae66e9c35837e249b7d780c0a3fd5f1f1f759bced32ec7a7",
+    "tools/lld-wrapper-v1.00/ld.lld": "45c9cfa4c93ac738c425e841afa9e8095fe03eaa4b94bb7d9a30186c29b9e712",
     "sysroot-jammy/assemble_sysroot_v1_00.sh": "5c3878c9727ab51c1f12011a13a67bffc64469db24676510e3bd54f9495e5fe6",
     "tools/jammy_wayland_scanner_v1_00.sh": "a293cc69d1e34ee8b68782fe870001e2e6f659c70368f0b0f8c16a2c00a715d4",
     "common/ffmpeg-lgpl-v1.00/build_ffmpeg_v1_00.sh": "d5c5283ffb0fccb52f1ca46d77bf486e7ba67eb0a52834a03a2060c3948c0d09",
     "common/libmspack-lgpl-v1.00/relink_libmspack_v1_00.sh": "e166e15cbf018104a83841b1c36f86f5dc5e6eb4391a36064c2010479c492d83",
     "common/libmspack-lgpl-v1.00/COPYING.LIB-v1.00.txt": "a190dc9c8043755d90f8b0a75fa66b9e42d4af4c980bf5ddc633f0124db3cee7",
-    "common/ffmpeg-lgpl-v1.00/source-manifest-v1.02.json": "7634ef018112424773cf407b6cb6088f6c0dd5f9eded701cc1752d5164ebcdf6",
-    "common/libmspack-lgpl-v1.00/source-manifest-v1.01.json": "94fae1951dace12c4c1272d7029873aa4312c2aef7e8e7cdfd39bdf472b76ddf",
+    "common/ffmpeg-lgpl-v1.00/source-manifest-v1.04.json": "f5f599529868a2077f71a7e52e7574a47dc0301db463f5ade8e2d90b7c85eb56",
+    "common/libmspack-lgpl-v1.00/source-manifest-v1.03.json": "97f645ff8691880e5a8b18e69463c5114f365499734696de8ade48a6bf2c1fca",
     "common/ffmpeg-lgpl-v1.00/sdk-overlay-v1.01/bsf_list.c": "b80789c4ea547e3d10312127571e2fd19b0a0a992c76ab6d114253b60385073e",
     "common/ffmpeg-lgpl-v1.00/sdk-overlay-v1.01/codec_list.c": "39e40c6245e9451dd129d8c7a278ed984e822548e780defbee2fdee1f3ada583",
     "common/ffmpeg-lgpl-v1.00/sdk-overlay-v1.01/parser_list.c": "7d6bfcedfd21e786e7c07087073874d75df111d173a7e50feb65661d6badacab"
@@ -113,7 +116,7 @@
     }
   },
   "llvm_runtime_license": {
-    "path": "sdk-release-jammy-v1.06/lib/LLVM-RUNTIMES-LICENSE.txt",
+    "path": "sdk-release-jammy-v1.07/lib/LLVM-RUNTIMES-LICENSE.txt",
     "sha256": "fe5cb7d8100fc40b5a8d9200af4f9d188ac239ca9157e8e0444bb4f781399282"
   },
   "optional_developer_patches": [
@@ -137,7 +140,16 @@
   ],
   "pre_redaction_sha256": {
     "cmake/toolchain-jammy-x86-64-v2_v1_04.cmake": "6fc4f8240c204837d6b565a9da45716a1272eaffb45f980a7f1301d56360f034",
-    "common/bootstrap_sdk_v1_09.sh": "87b916f93270dfd3259772509d2ac26a913cdf25ad575b693a7a9d78fba8101f",
-    "sysroot-jammy/fetch_debs_v1_01.sh": "749729e93fd28e3a550cd90a254a6be574d67b7a495d3451ffc742dffa52ccd8"
-  }
+    "common/bootstrap_sdk_v1_09.sh": "87b916f93270dfd3259772509d2ac26a913cdf25ad575b693a7a9d78fba8101f"
+  },
+  "llvm_runtime_patches": [
+    {
+      "path": "common/llvm-patches-v1.00/libunwind-signal-row-v1.00.patch",
+      "sha256": "56bd5ffc9a022874b69960cb1e2af4bf26dba5d03418a6aed64f6364c192eec1",
+      "changes": "libunwind/src/UnwindCursor.hpp of LLVM 21.1.8",
+      "modification": "After a signal, libunwind uses the unwind table row that starts at the interrupted instruction.",
+      "library": "libunwind.so.1",
+      "library_sha256": "aa70bf4eb2c6dc43c856ab51a1cb2a7345ffa177b6685c5d37e8797d383ee97c"
+    }
+  ]
 }

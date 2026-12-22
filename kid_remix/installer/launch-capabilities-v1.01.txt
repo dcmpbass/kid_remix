@@ -1,0 +1,11 @@
+# v1.01 — kid_remix launcher capabilities, read by launch.sh v1.03. Lines starting with # are comments.
+# setting --name=value ...                         always passed to the game; the same option after launch.sh wins
+# fps RATE STATUS [--name=value ...]               passed only with launch.sh --fps RATE
+# wide RATIO STATUS [VARIABLE=VALUE WIDTHxHEIGHT [--name=value ...]]   only with launch.sh --wide RATIO
+# Only "enabled" entries launch.
+# Hide the mouse pointer after two seconds without movement. A movement or a click brings it back.
+setting --ui.cursor_timeout=2
+# RESERVED SLOT: ultrawide and 60 fps for this title are still under test. Nothing is offered in this release.
+fps 60 reserved
+wide 21:9 reserved
+wide 32:9 reserved

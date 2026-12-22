@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# v1.13 — Regenerate kid_remix locally.
+# v1.18 — Regenerate kid_remix locally.
 set -euo pipefail
 here=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)
 
@@ -10,5 +10,5 @@ for arg in "$@"; do
         break
     fi
 done
-exec bash "$here/../../common/install_owned_disc_v1_12.sh" kid kid_remix "$here" \
-    kid_overrides_v1_11 kid_overrides_float_v1_08 "${default_overrides[@]}" "$@"
+exec bash "$here/../../common/install_owned_disc_v1_20.sh" kid kid_remix "$here" \
+    kid_overrides_v1_13 kid_overrides_float_v1_09 "${default_overrides[@]}" "$@"

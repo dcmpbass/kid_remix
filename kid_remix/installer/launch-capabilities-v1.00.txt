@@ -1,5 +1,0 @@
-# v1.00 — kid_remix launcher capabilities, read by launch.sh v1.02. Lines starting with # are comments.
-# Format: wide RATIO STATUS [VARIABLE=VALUE WIDTHxHEIGHT [--setting=value ...]]. Only "enabled" entries launch.
-# RESERVED SLOT: ultrawide and 60 fps for this title are still under test. Nothing is offered in this release.
-wide 21:9 reserved
-wide 32:9 reserved

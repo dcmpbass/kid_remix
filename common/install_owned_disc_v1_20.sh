@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# v1.12 — Local regeneration from a title-specific, hash-pinned retail input, with optional ultrawide hooks.
+# v1.20 — Local regeneration from a title-specific, hash-pinned retail input, with optional ultrawide hooks.
 set -euo pipefail
 die() { printf '%s\n' "$*" >&2; exit 1; }
 resolve_tool() {
@@ -17,9 +17,9 @@ integer=$4
 floating=$5
 shift 5
 case $title in
-    kid) override_checksums=$installer/override-sha256-v1.05.txt; template_version=v1.04 ;;
-    capam) override_checksums=$installer/override-sha256-v1.03.txt; template_version=v1.06 ;;
-    im2) override_checksums=$installer/override-sha256-v1.02.txt; template_version=v1.06 ;;
+    kid) override_checksums=$installer/override-sha256-v1.06.txt; template_version=v1.04; capabilities_version=v1.01 ;;
+    capam) override_checksums=$installer/override-sha256-v1.03.txt; template_version=v1.07; capabilities_version=v1.02 ;;
+    im2) override_checksums=$installer/override-sha256-v1.02.txt; template_version=v1.06; capabilities_version=v1.00 ;;
     *) die "Unknown title: $title" ;;
 esac
 root=$(cd -- "$installer/../.." && pwd -P)
@@ -28,9 +28,9 @@ descriptor=$installer/supported-disc-v1.00.json
 usage() {
     local entrypoint
     case $title in
-        capam) entrypoint=install_v1_12.sh ;;
+        capam) entrypoint=install_v1_18.sh ;;
         im2) entrypoint=install_v1_12.sh ;;
-        kid) entrypoint=install_v1_13.sh ;;
+        kid) entrypoint=install_v1_18.sh ;;
     esac
     printf 'Usage: %s (--disc-dir DIR | --iso FILE) [--verify-only | --output NEW_DIR] [--sdk %s] [--overrides-dir DIR] [--no-wide-hooks]\n' "$entrypoint" SDK_PREFIX
     printf 'Title: %s. With --verify-only, writes no files.\n' "$public"
@@ -77,8 +77,8 @@ if ((verify)); then exit 0; fi
 [[ $(uname -s) = Linux && $(uname -m) = x86_64 ]] || die 'Local generation currently targets Linux x86-64.'
 template=$root/$public/source-template-$template_version/recomp
 [[ -f $template/CMakeLists.txt ]] || die 'The approved source template is required.'
-# SDK v1.06 records the release patch set in its ABI manifest.
-sdk=${sdk:-"${REXGLUE_PREFIX:-$root/sdk-release-jammy-v1.06}"}
+# SDK v1.07 records the release patch set in its ABI manifest.
+sdk=${sdk:-"${REXGLUE_PREFIX:-$root/sdk-release-jammy-v1.07}"}
 sdk=$(cd -- "$sdk" && pwd -P)
 [[ -x $sdk/bin/rexglue && -f $sdk/lib/cmake/rexglue/rexglueConfig.cmake ]] ||
     die 'The SDK prefix needs the rexglue tool, development package and runtime libraries.'
@@ -93,7 +93,7 @@ version=$("$cxx" --version) && [[ $version =~ clang\ version\ 21\. ]] ||
 version=$("$lld" --version) && [[ $version =~ (^|[[:space:]])LLD\ 20\.1\.8([[:space:]]|$) ]] ||
     die "LLD 20.1.8 is required: $lld"
 jobs=${REMIX_JOBS:-2}
-[[ $jobs = 1 || $jobs = 2 ]] || die 'REMIX_JOBS must be 1 or 2.'
+[[ $jobs =~ ^[1-9][0-9]?$ ]] || die 'REMIX_JOBS must be a number from 1 to 99.'
 output=$(cd -- "$(dirname -- "$output")" && printf '%s/%s\n' "$PWD" "$(basename -- "$output")")
 [[ ! -e $output && ! -L $output ]] || die 'The output directory must be new.'
 toolchain=()
@@ -109,7 +109,11 @@ while IFS= read -r library; do
 done < "$root/common/runtime-files-v1.00.txt"
 if [[ -d $archive_runtime ]]; then
     abi=REMIX-SDK-ABI-v1.00.txt
-    cmp -s -- "$archive_runtime/$abi" "$sdk/lib/$abi" ||
+    # The archived SDK was built with toolchain v1.01. BUILD-JAMMY uses its public copy v1.04, in which only comments differ.
+    # So this one line may stand for the archived one. Any other difference is refused.
+    archived_line='input_toolchain-jammy-x86-64-v2_v1_01.cmake=6fc4f8240c204837d6b565a9da45716a1272eaffb45f980a7f1301d56360f034'
+    guide_line='input_toolchain-jammy-x86-64-v2_v1_04.cmake=db6bbea54461fe3340bf4582bd94c15696cd3027149965e405de3eca701052ec'
+    cmp -s -- "$archive_runtime/$abi" <(sed "s/^${guide_line//./\\.}\$/$archived_line/" "$sdk/lib/$abi") ||
         die 'SDK build configuration differs from the archived runtime. Rebuild the matching release SDK.'
     (cd -- "$root" && "$grep" -F '  runtime-v1.00/' SHA256SUMS | "$nice" -n 19 "$sha256sum" --check --strict)
     runtime=$archive_runtime
@@ -178,8 +182,8 @@ while IFS= read -r library; do
         cp -L -- "$runtime/$library" "$output/$library"
     fi
 done < "$root/common/runtime-files-v1.00.txt"
-install -m 700 -- "$root/common/launch_v1_02.sh" "$output/launch.sh"
-install -m 600 -- "$installer/launch-capabilities-v1.00.txt" "$output/launch-capabilities-v1.00.txt"
+install -m 700 -- "$root/common/launch_v1_03.sh" "$output/launch.sh"
+install -m 600 -- "$installer/launch-capabilities-$capabilities_version.txt" "$output/launch-capabilities.txt"
 mkdir -- "$output/presets"
 for preset in performance quality; do
     file=$title-$preset-v1.00.toml

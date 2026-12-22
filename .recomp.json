@@ -16,5 +16,5 @@
   "original": {
     "region": "USA"
   },
-  "notes": "Reaches gameplay on Linux x86-64. A 60 fps option is in testing. Build from your own retail disc; v0.2.0 ships the runtime package."
+  "notes": "Reaches gameplay on Linux x86-64. A 60 fps option is in testing. Build from your own retail disc; the release archive includes the runtime libraries."
 }

@@ -1,0 +1,82 @@
+{
+  "version": "v1.06",
+  "title": "kid_remix",
+  "layout": "decomp/",
+  "counts": {
+    "integer": 20555,
+    "float": 1715
+  },
+  "total_functions": 22270,
+  "address_overlap": 0,
+  "generated_bodies_compared": 22270,
+  "generated_equivalents": 0,
+  "excluded_after_validation": [
+    "82293E68",
+    "822D9AB8",
+    "82654BE8",
+    "827B1E48",
+    "829CABA8",
+    "82BE52C0",
+    "82C1BD80",
+    "82E2A2F0",
+    "82FF6F38",
+    "8300DBE0",
+    "83021780",
+    "83046AA8",
+    "830C6578",
+    "830E5E70"
+  ],
+  "validation": "Gameplay reached, 18195 presents, PASS.",
+  "files": [
+    {
+      "file": "LICENSE",
+      "bytes": 168,
+      "sha256": "84ffa02896c22b53cde588ddf41e147fd3992f4d3c21f8c95884160164231cd4"
+    },
+    {
+      "file": "PROVENANCE-v1.06.txt",
+      "bytes": 762,
+      "sha256": "9a18197a8195d86ead41d33e22a6199dcd1ec0f3177744e8a3060e4c157b76ac"
+    },
+    {
+      "file": "kid-float-names-v1.02.json",
+      "bytes": 56780,
+      "sha256": "086c8cd51df429b0ed6b1d44ceb5d766a81ddbbb3cfa5e92451b9618d191eb96"
+    },
+    {
+      "file": "kid-integer-names-v1.02.json",
+      "bytes": 678494,
+      "sha256": "ad23e6d60c84ff7c162cc69d2ec5f674f8a02d913f26b9a7f674110405a0b2d3"
+    },
+    {
+      "file": "kid_overrides_float_v1_09.cpp",
+      "bytes": 1350335,
+      "sha256": "58de3c979a962bfce770e21a7598c6c1073597388e3a06f6f0b063b7b4987892"
+    },
+    {
+      "file": "kid_overrides_float_v1_09.json",
+      "bytes": 1416431,
+      "sha256": "18680dd4e3ffec8b605085399ef3db7cf77a48c26137d7e85611c93f5d730638"
+    },
+    {
+      "file": "kid_overrides_v1_13.cpp",
+      "bytes": 17481953,
+      "sha256": "8d2eb9c8ba4048fdf22dee8bfa99ea52758600e94b1bb337389e06a5beddf16a"
+    },
+    {
+      "file": "kid_overrides_v1_13.json",
+      "bytes": 14468152,
+      "sha256": "c23d5e75d98e72d5e1b4558ae7a441051cc182abdc7f7a9b0005400576862301"
+    }
+  ],
+  "cpp_equivalence": [
+    {
+      "source": "kid_overrides_v1_13.cpp",
+      "comment_stripped_sha256": "3c36c52272f6eeada46f2d0852f121690fc94c328043715a172554c0882c2158"
+    },
+    {
+      "source": "kid_overrides_float_v1_09.cpp",
+      "comment_stripped_sha256": "e901183dc5ee91d487201614fcbcd25caecbe8f4c813249ac6eca618712afa04"
+    }
+  ]
+}
